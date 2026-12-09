@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://kalyanhospital.com/robotic-knee-replacement-in-jalandhar/",
+    "slug": "robotic-knee-replacement-in-jalandhar",
+    "error": "fetch failed",
+    "retryError": "fetch failed",
+    "reason": "HTTP 301 self-redirect loop on origin server (Location points to same URL)",
+    "status": 301
+  }
+]

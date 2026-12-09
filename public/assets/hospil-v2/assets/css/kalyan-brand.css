@@ -1,0 +1,344 @@
+:root,
+:root[data-theme="light"] {
+  --accent-color: #db261d;
+  --gray2-color: #fff5f4;
+  --gray3-color: #f7d8d6;
+  --gray4-color: #fff1f0;
+  --gray5-color: #f5dddb;
+  --gray7-color: #fae5e3;
+}
+
+:root[data-theme="dark"] {
+  --accent-color: #db261d;
+  --gray2-color: #231719;
+  --gray3-color: #4d2423;
+  --gray4-color: #2d1a1a;
+  --gray5-color: #3f1f20;
+  --gray7-color: #552423;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --accent-color: #db261d;
+    --gray2-color: #231719;
+    --gray3-color: #4d2423;
+    --gray4-color: #2d1a1a;
+    --gray5-color: #3f1f20;
+    --gray7-color: #552423;
+  }
+}
+
+.cs_site_header .cs_site_brand .kalyan-site-logo {
+  display: block;
+  width: 68px;
+  height: 68px;
+  max-width: none;
+  object-fit: contain;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.cs_footer_logo .kalyan-site-logo {
+  display: block;
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.cs_feature_card_2.cs_color_2,
+.cs_featured_pricingbox.cs_color_2 {
+  background-color: var(--gray5-color);
+}
+
+.cs_team_style_2 .cs_team_info::before {
+  background: linear-gradient(180deg, rgba(245, 221, 219, 0) 50%, #f5dddb 87%);
+}
+
+.cs_team_style_2 .cs_team_info::after {
+  background: linear-gradient(180deg, rgba(219, 38, 29, 0) 50%, #db261d 100%);
+}
+
+@media (max-width: 991px) {
+  .cs_site_header .cs_site_brand .kalyan-site-logo {
+    width: 56px;
+    height: 56px;
+  }
+}
+
+/* Recolor homepage line-art icons to the Kalyan brand red. */
+.kalyan-icon-filter-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.kalyan-homepage img[src*="/img/icons/"]:not([src*="google.svg"]):not([src*="smile.svg"]):not([src*="star.svg"]):not([src*="phone.svg"]):not([src*="location-pin.svg"]):not([src*="emain.svg"]):not([src*="global.svg"]):not([src*="calendar.svg"]):not([src*="arrow-right.svg"]) {
+  filter: url(#kalyan-icon-red);
+}
+
+.kalyan-homepage i.fa-solid,
+.kalyan-homepage i.fa-regular,
+.kalyan-homepage i.fa-brands {
+  color: #db261d;
+}
+
+.kalyan-homepage .cs_white_color i.fa-solid,
+.kalyan-homepage .cs_white_color i.fa-regular,
+.kalyan-homepage .cs_white_color i.fa-brands,
+.kalyan-homepage .cs_btn_style_1 i.fa-solid,
+.kalyan-homepage .cs_btn_style_1 i.fa-regular,
+.kalyan-homepage .cs_btn_style_1 i.fa-brands {
+  color: #fff;
+}
+
+.kalyan-homepage .cs_social_btns_style_1 a i.fa-brands {
+  color: #fff;
+}
+
+.kalyan-homepage .cs_footer_style_1 .cs_footer_contact li {
+  padding-inline-start: 0;
+}
+
+/* ========================================================
+   Homepage Responsive Typography & Heading Scaling
+   Fixes oversized H2/H3 headings and titles on mobile/tablet
+   ======================================================== */
+@media (max-width: 991px) {
+  .cs_section_title,
+  h2.cs_section_title,
+  .cs_section_heading_style_1 h2,
+  .cs_section_heading_style_2 h2,
+  .kalyan-homepage .cs_section_title,
+  .kalyan-homepage h2.cs_section_title,
+  .cs_fs_40,
+  .cs_fs_38,
+  .cs_fs_36,
+  .specialist-heading {
+    font-size: 26px !important;
+    line-height: 1.3 !important;
+  }
+}
+
+@media (max-width: 767px) {
+  /* Section Main Headings (H2) */
+  .cs_section_title,
+  h2.cs_section_title,
+  .cs_section_heading_style_1 h2,
+  .cs_section_heading_style_2 h2,
+  .kalyan-homepage .cs_section_title,
+  .kalyan-homepage h2.cs_section_title,
+  .cs_fs_40,
+  .cs_fs_38,
+  .cs_fs_36,
+  .specialist-heading {
+    font-size: 22px !important;
+    line-height: 1.28 !important;
+    letter-spacing: -0.01em !important;
+    margin-bottom: 12px !important;
+  }
+
+  /* Subtitle Pill / Badge */
+  .cs_section_subtitle,
+  .kalyan-homepage .cs_section_subtitle {
+    font-size: 11.5px !important;
+    padding: 4px 10px !important;
+    margin-bottom: 10px !important;
+    letter-spacing: 0.03em !important;
+  }
+
+  /* Section Intro Description */
+  .cs_section_desc,
+  .kalyan-homepage .cs_section_desc {
+    font-size: 14.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Section Heading Wrapper spacing */
+  .cs_section_heading_style_1,
+  .kalyan-homepage .cs_section_heading_style_1,
+  .cs_mb_48,
+  .kalyan-homepage .cs_mb_48 {
+    margin-bottom: 24px !important;
+  }
+
+  /* Hero Section Title on Mobile */
+  .cs_hero_title,
+  .kalyan-homepage .cs_hero_title {
+    font-size: 25px !important;
+    line-height: 1.25 !important;
+  }
+
+  .cs_hero_award_headline,
+  .kalyan-homepage .cs_hero_award_headline {
+    font-size: 15px !important;
+    line-height: 1.45 !important;
+  }
+
+  .cs_hero_desc,
+  .kalyan-homepage .cs_hero_desc {
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+    margin-bottom: 20px !important;
+  }
+
+  /* Inner Card Headings (H3/H4) */
+  .cs_feature_title,
+  .kalyan-homepage .cs_feature_title {
+    font-size: 18px !important;
+  }
+
+  .cs_service_title,
+  .cs_work_title,
+  .kalyan-homepage .cs_service_title,
+  .kalyan-homepage .cs_work_title {
+    font-size: 18px !important;
+    line-height: 1.35 !important;
+  }
+
+  .kalyan-timing-title,
+  .kalyan-form-title,
+  .kalyan-homepage .kalyan-timing-title,
+  .kalyan-homepage .kalyan-form-title {
+    font-size: 18px !important;
+  }
+
+  /* Reviews section heading on mobile */
+  .kalyan-home-reviews-section h2,
+  .kalyan-homepage .kalyan-home-reviews-section h2 {
+    font-size: 22px !important;
+    line-height: 1.3 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .cs_section_title,
+  h2.cs_section_title,
+  .cs_section_heading_style_1 h2,
+  .cs_section_heading_style_2 h2,
+  .kalyan-homepage .cs_section_title,
+  .kalyan-homepage h2.cs_section_title,
+  .cs_fs_40,
+  .cs_fs_38,
+  .cs_fs_36,
+  .specialist-heading {
+    font-size: 20px !important;
+    line-height: 1.25 !important;
+  }
+
+  .cs_hero_title,
+  .kalyan-homepage .cs_hero_title {
+    font-size: 23px !important;
+  }
+}
+
+/* Accessibility & High Contrast: Section Subtitles */
+.kalyan-homepage .cs_section_subtitle,
+.cs_section_subtitle {
+  color: #c5221f !important;
+  font-weight: 700 !important;
+}
+
+/* Cumulative Layout Shift (CLS) Fix for Hero Graphic */
+.cs_hero_award_img {
+  width: 100%;
+  max-width: 474px;
+  height: auto;
+  aspect-ratio: 474 / 560;
+  display: block;
+}
+
+
+/* ==========================================================================
+   Responsive Fix for Reusable Dark "Get in Touch & Book Appointment" Section
+   ========================================================================== */
+@media (max-width: 991px) {
+    section[style*="#0f172a"],
+    section[style*="rgb(15, 23, 42)"],
+    section[style*="0f172a"],
+    .kalyan-reachout-section {
+        padding: 2.25rem 1.25rem !important;
+        margin: 2rem 1rem !important;
+        border-radius: 1.25rem !important;
+        max-width: calc(100% - 2rem) !important;
+        width: auto !important;
+        box-sizing: border-box !important;
+        overflow: hidden !important;
+    }
+
+    section[style*="#0f172a"] > div[style*="grid"],
+    section[style*="rgb(15, 23, 42)"] > div[style*="grid"],
+    section[style*="0f172a"] > div[style*="grid"],
+    .kalyan-reachout-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    section[style*="#0f172a"] > div[style*="grid"] > div:first-child,
+    section[style*="#0f172a"] > div[style*="grid"] > div:last-child,
+    section[style*="rgb(15, 23, 42)"] > div[style*="grid"] > div:first-child,
+    section[style*="rgb(15, 23, 42)"] > div[style*="grid"] > div:last-child,
+    section[style*="0f172a"] > div[style*="grid"] > div:first-child,
+    section[style*="0f172a"] > div[style*="grid"] > div:last-child,
+    .kalyan-reachout-left,
+    .kalyan-reachout-right {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 1.75rem 1.25rem !important;
+        border-radius: 1rem !important;
+        box-sizing: border-box !important;
+        height: auto !important;
+        min-height: auto !important;
+    }
+
+    section[style*="#0f172a"] form div[style*="grid"],
+    section[style*="rgb(15, 23, 42)"] form div[style*="grid"],
+    section[style*="0f172a"] form div[style*="grid"],
+    .kalyan-reachout-right form div[style*="grid"] {
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: 1fr !important;
+        gap: 0.85rem !important;
+        width: 100% !important;
+    }
+
+    section[style*="#0f172a"] form input,
+    section[style*="#0f172a"] form textarea,
+    section[style*="#0f172a"] form button,
+    section[style*="rgb(15, 23, 42)"] form input,
+    section[style*="rgb(15, 23, 42)"] form textarea,
+    section[style*="rgb(15, 23, 42)"] form button,
+    .kalyan-reachout-right form input,
+    .kalyan-reachout-right form textarea,
+    .kalyan-reachout-right form button {
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+}
+
+@media (max-width: 480px) {
+    section[style*="#0f172a"],
+    section[style*="rgb(15, 23, 42)"],
+    section[style*="0f172a"],
+    .kalyan-reachout-section {
+        padding: 1.5rem 0.85rem !important;
+        margin: 1.5rem 0.5rem !important;
+        border-radius: 1rem !important;
+        max-width: calc(100% - 1rem) !important;
+    }
+
+    section[style*="#0f172a"] > div[style*="grid"] > div:first-child,
+    section[style*="#0f172a"] > div[style*="grid"] > div:last-child,
+    .kalyan-reachout-left,
+    .kalyan-reachout-right {
+        padding: 1.25rem 1rem !important;
+    }
+}

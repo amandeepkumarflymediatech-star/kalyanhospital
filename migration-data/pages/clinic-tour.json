@@ -1,0 +1,447 @@
+{
+  "url": "https://kalyanhospital.com/clinic-tour/",
+  "finalUrl": "https://kalyanhospital.com/clinic-tour/",
+  "slug": "clinic-tour",
+  "route": "/clinic-tour/",
+  "status": 200,
+  "redirected": false,
+  "sitemap": {
+    "inSitemap": true,
+    "lastmod": "2026-11-18",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Kalyan Hospital Virtual Clinic Tour | Facilities in Ludhiana",
+    "description": "Take a virtual tour of Kalyan Hospital in Ludhiana and explore our modern hospital facilities, medical equipment, patient care areas and healthcare services.",
+    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, clinic tour",
+    "robots": "index, follow",
+    "canonical": "https://kalyanhospital.com/clinic-tour/",
+    "openGraph": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Kalyan Hospital Virtual Clinic Tour | Facilities in Ludhiana",
+      "description": "Take a virtual tour of Kalyan Hospital in Ludhiana and explore our modern hospital facilities, medical equipment, patient care areas and healthcare services.",
+      "url": "https://kalyanhospital.com/clinic-tour/",
+      "site_name": "Kalyan Hospital",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:type": "image/png",
+      "image:alt": "Kalyan Hospital"
+    },
+    "twitter": {
+      "card": "summary",
+      "title": "Kalyan Hospital Virtual Clinic Tour | Facilities in Ludhiana",
+      "description": "Take a virtual tour of Kalyan Hospital in Ludhiana and explore our modern hospital facilities, medical equipment, patient care areas and healthcare services.",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": "X-UA-Compatible",
+        "content": "ie=edge"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Hospital",
+        "@id": "https://kalyanhospital.com/#hospital",
+        "name": "Kalyan Hospital",
+        "alternateName": "Kalyan Hospital Ludhiana",
+        "description": "Premier NABH accredited orthopedic hospital in Ludhiana specializing in robotic knee replacement and endoscopic spine surgery.",
+        "url": "https://kalyanhospital.com/",
+        "logo": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "image": "https://kalyanhospital.com/assets/images/about/about-hospital-building.jpg",
+        "telephone": "+91-99150-48877",
+        "emergencyTelephone": "+91-99151-48877",
+        "email": "kalyanhospitalhelpline@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Div. No. 3 Chowk, Samrala Road, Ludhiana",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141008",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.9084,
+          "longitude": 75.8573
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "22:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/kalyanhospitalludhiana/",
+          "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+          "https://www.instagram.com/kalyan__hospital/"
+        ]
+      }
+    ]
+  },
+  "content": {
+    "h1": [
+      "Clinic Tour"
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Clinic Tour"
+      }
+    ],
+    "breadcrumbs": [],
+    "cleanText": "Home\n/\nClinic Tour\n\nClinic Tour",
+    "wordCount": 6,
+    "mainHtml": "\n    <style>\n        .font-title {\n            font-family: 'Montserrat', sans-serif;\n        }\n        h2, h3, h4, h5, h6, p, body {\n            font-family: 'Open Sans', sans-serif;\n        }\n        \n        /* Hero Animated Radial Gradient */\n        .hero-gradient {\n            background: radial-gradient(circle at 90% 50%, rgba(219, 38, 29, 0.35) 0%, rgba(15, 23, 42, 0) 65%), #0f172a;\n            background-size: 150% 150%;\n            animation: heroGlow 8s ease infinite alternate;\n        }\n\n        @keyframes heroGlow {\n            0% { background-position: 0% 50%; }\n            100% { background-position: 100% 50%; }\n        }\n\n        @keyframes fadeIn {\n            from { opacity: 0; transform: translateY(14px); }\n            to { opacity: 1; transform: translateY(0); }\n        }\n        .animate-fade-in {\n            animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;\n        }\n\n        /* Pure Image Card Hover */\n        .gallery-item {\n            position: relative;\n            overflow: hidden;\n            border-radius: 1rem;\n            box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.08);\n            border: 1px solid rgba(226, 232, 240, 0.9);\n            background-color: #0f172a;\n            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);\n        }\n        .gallery-item:hover {\n            transform: translateY(-4px);\n            border-color: rgba(219, 38, 29, 0.5);\n            box-shadow: 0 16px 24px -6px rgba(219, 38, 29, 0.16), 0 6px 12px -3px rgba(15, 23, 42, 0.06);\n        }\n        .gallery-item img {\n            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);\n        }\n        .gallery-item:hover img {\n            transform: scale(1.05);\n        }\n\n        /* Lightbox Overlay */\n        .lightbox-modal {\n            display: none;\n            position: fixed;\n            inset: 0;\n            background: rgba(15, 23, 42, 0.92);\n            backdrop-filter: blur(6px);\n            z-index: 9999;\n            align-items: center;\n            justify-content: center;\n            padding: 1.5rem;\n        }\n        .lightbox-modal.active {\n            display: flex;\n        }\n    </style>\n\n<main class=\"bg-slate-50/50 text-slate-800 antialiased min-h-screen selection:bg-brand selection:text-white\">\n\n    <!-- HERO SECTION (Identical 1300px Standard Grid Width) -->\n    <section class=\"hero-gradient text-white py-16 border-b border-slate-800 relative overflow-hidden\">\n        <div class=\"absolute -top-24 -left-24 w-96 h-96 bg-brand/20 rounded-full blur-3xl pointer-events-none animate-pulse\"></div>\n\n        <div class=\"max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-4 animate-fade-in\">\n            <!-- Breadcrumb Navigation -->\n            <nav class=\"text-sm font-medium tracking-wide flex items-center space-x-2\">\n                <a href=\"/\" class=\"text-slate-400 hover:text-white transition-colors cursor-pointer\">Home</a>\n                <span class=\"text-slate-500\">/</span>\n                <span class=\"text-brand font-medium\">Clinic Tour</span>\n            </nav>\n\n            <!-- Page Title -->\n            <h1 class=\"font-title text-3xl sm:text-4xl lg:text-5xl font-medium tracking-normal text-white leading-tight\">\n                Clinic Tour\n            </h1>\n        </div>\n    </section>\n\n    <!-- MAIN BODY CONTENT (4 Images Per Row x 3 Rows = 12 Images) -->\n    <div class=\"max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8 py-12\">\n\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5\">\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/1.jpg', 'Kalyan Hospital Inpatient Room')\">\n                    <img src=\"/assets/images/clinictour/1.jpg\" alt=\"Kalyan Hospital Inpatient Room\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+1'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/2.jpg', 'Kalyan Hospital OT Corridor &amp; Waiting')\">\n                    <img src=\"/assets/images/clinictour/2.jpg\" alt=\"Kalyan Hospital OT Corridor &amp; Waiting\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+2'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/3.jpg', 'Kalyan Hospital Patient Care Ward')\">\n                    <img src=\"/assets/images/clinictour/3.jpg\" alt=\"Kalyan Hospital Patient Care Ward\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+3'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/4.jpg', 'Kalyan Hospital Clinical Examination Room')\">\n                    <img src=\"/assets/images/clinictour/4.jpg\" alt=\"Kalyan Hospital Clinical Examination Room\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+4'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/5.jpg', 'Kalyan Hospital Doctor Consultation Chamber')\">\n                    <img src=\"/assets/images/clinictour/5.jpg\" alt=\"Kalyan Hospital Doctor Consultation Chamber\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+5'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/6.jpg', 'Kalyan Hospital Medical Staff Station')\">\n                    <img src=\"/assets/images/clinictour/6.jpg\" alt=\"Kalyan Hospital Medical Staff Station\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+6'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/7.jpg', 'Kalyan Hospital Building Front View')\">\n                    <img src=\"/assets/images/clinictour/7.jpg\" alt=\"Kalyan Hospital Building Front View\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+7'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/8.jpg', 'Kalyan Hospital Entrance &amp; Exterior')\">\n                    <img src=\"/assets/images/clinictour/8.jpg\" alt=\"Kalyan Hospital Entrance &amp; Exterior\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+8'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/9.jpg', 'Kalyan Hospital Main Reception Counter')\">\n                    <img src=\"/assets/images/clinictour/9.jpg\" alt=\"Kalyan Hospital Main Reception Counter\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+9'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/10.jpg', 'Kalyan Hospital Patient Waiting Hall')\">\n                    <img src=\"/assets/images/clinictour/10.jpg\" alt=\"Kalyan Hospital Patient Waiting Hall\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+10'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/11.jpg', 'Kalyan Hospital Pharmacy &amp; Waiting Lounge')\">\n                    <img src=\"/assets/images/clinictour/11.jpg\" alt=\"Kalyan Hospital Pharmacy &amp; Waiting Lounge\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+11'\">\n                </div>\n                            <div class=\"gallery-item aspect-[4/3] cursor-pointer\" onclick=\"openLightbox('/assets/images/clinictour/12.jpg', 'Kalyan Hospital Recovery Facility')\">\n                    <img src=\"/assets/images/clinictour/12.jpg\" alt=\"Kalyan Hospital Recovery Facility\" class=\"w-full h-full object-cover\" loading=\"lazy\" onerror=\"this.src='https://placehold.co/600x450/0f172a/ffffff?text=Clinic+Tour+12'\">\n                </div>\n                    </div>\n\n    </div>\n\n    <!-- LIGHTBOX PREVIEW MODAL -->\n    <div id=\"imageLightbox\" class=\"lightbox-modal\" onclick=\"closeLightbox(event)\">\n        <div class=\"relative max-w-5xl w-full bg-slate-900 rounded-2xl overflow-hidden border border-white/20 shadow-2xl p-3 sm:p-4\" onclick=\"event.stopPropagation()\">\n            <button type=\"button\" onclick=\"closeLightbox()\" class=\"absolute top-4 right-4 w-10 h-10 rounded-full bg-black/60 hover:bg-brand text-white flex items-center justify-center transition-colors z-20\" aria-label=\"Close Preview\">\n                <svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M6 18L18 6M6 6l12 12\"></path></svg>\n            </button>\n            <div class=\"rounded-xl overflow-hidden bg-slate-950 aspect-[16/10] max-h-[80vh] flex items-center justify-center\">\n                <img id=\"lightboxImage\" src=\"\" alt=\"Clinic Tour Preview\" class=\"w-full h-full object-contain\">\n            </div>\n        </div>\n    </div>\n\n</main>\n\n<script>\n    function openLightbox(src, alt) {\n        const modal = document.getElementById('imageLightbox');\n        const img = document.getElementById('lightboxImage');\n        img.src = src;\n        img.alt = alt;\n        modal.classList.add('active');\n        document.body.style.overflow = 'hidden';\n    }\n\n    function closeLightbox(e) {\n        if (!e || e.target.id === 'imageLightbox' || e.target.closest('button')) {\n            const modal = document.getElementById('imageLightbox');\n            modal.classList.remove('active');\n            document.body.style.overflow = 'auto';\n        }\n    }\n\n    document.addEventListener('keydown', function(e) {\n        if (e.key === 'Escape') {\n            closeLightbox({ target: { id: 'imageLightbox' } });\n        }\n    });\n</script>\n\n",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "hero-gradient text-white py-16 border-b border-slate-800 relative overflow-hidden",
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Clinic Tour"
+          }
+        ],
+        "text": "Home\n/\nClinic Tour\n\nClinic Tour",
+        "html": "<section class=\"hero-gradient text-white py-16 border-b border-slate-800 relative overflow-hidden\">\n        <div class=\"absolute -top-24 -left-24 w-96 h-96 bg-brand/20 rounded-full blur-3xl pointer-events-none animate-pulse\"></div>\n\n        <div class=\"max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-4 animate-fade-in\">\n            <!-- Breadcrumb Navigation -->\n            <nav class=\"text-sm font-medium tracking-wide flex items-center space-x-2\">\n                <a href=\"/\" class=\"text-slate-400 hover:text-white transition-colors cursor-pointer\">Home</a>\n                <span class=\"text-slate-500\">/</span>\n                <span class=\"text-brand font-medium\">Clinic Tour</span>\n            </nav>\n\n            <!-- Page Title -->\n            <h1 class=\"font-title text-3xl sm:text-4xl lg:text-5xl font-medium tracking-normal text-white leading-tight\">\n                Clinic Tour\n            </h1>\n        </div>\n    </section>"
+      }
+    ],
+    "forms": [],
+    "tables": [],
+    "internalLinks": [
+      "/",
+      "/about-hospital/",
+      "/dr-rajinder-singh/",
+      "/dr-vikas-anand/",
+      "/our-team/",
+      "/testimonials/",
+      "/press-release/",
+      "/facilities/",
+      "/equipment/",
+      "/orthopedic-services-and-treatments/",
+      "/endoscopic-spine-surgery/",
+      "/aclpcl-arthroscopy-surgery/",
+      "/arthritis/",
+      "/arthroscopy/",
+      "/backpain-treatment-in-ludhiana/",
+      "/truma-surgery/",
+      "/hip-replacement-surgery/",
+      "/pediatric-orthopedic-hospital/",
+      "/physiotherapy/",
+      "/revision-knee-replacement/",
+      "/shoulder-replacement-surgery/",
+      "/sports-injuries/",
+      "/total-joint-replacement/",
+      "/knee-replacement/",
+      "/robotic-knee-surgery-in-ludhiana/",
+      "/hi-tech-laboratory-and-diagnostic-centre/",
+      "/colour-doppler-test-in-ludhiana/",
+      "/ct-scan-centre-in-ludhiana/",
+      "/digital-x-ray-cost-in-ludhiana/",
+      "/echocardiography-test-in-punjab/",
+      "/fibro-scan-in-ludhiana/",
+      "/mammography-test-in-ludhiana/",
+      "/mri-scan-centre-in-ludhiana/",
+      "/ultrasound-scan-in-ludhiana/",
+      "/orthopedic-hospital-in-srinagar/",
+      "/spine-surgery-in-jammu/",
+      "/knee-replacement-in-srinagar/",
+      "/ortho-hospital-near-bathinda/",
+      "/ortho-hospital-near-firozpur/",
+      "/ortho-hospital-near-jagraon/",
+      "/ortho-hospital-near-moga/",
+      "/ortho-hospital-near-patiala/",
+      "/ortho-hospital-near-sangrur/",
+      "/robotic-knee-replacement-in-amritsar/",
+      "/robotic-knee-replacement-in-hoshiarpur/",
+      "/robotic-knee-replacement-in-patiala/",
+      "/robotic-knee-replacement-in-jalandhar/",
+      "/robotic-knee-replacement-in-phagwara/",
+      "/robotic-knee-replacement-in-sanaur/",
+      "/insurance/",
+      "/clinic-tour/",
+      "/video-gallery/",
+      "/contact-us/",
+      "/appointment/",
+      "/faqs/",
+      "/get-a-free-quote/",
+      "/blog/",
+      "/knee-health-assessment/"
+    ],
+    "externalLinks": [
+      {
+        "href": "https://www.facebook.com/kalyanhospitalludhiana/",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/kalyan__hospital/",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/919915048877",
+        "text": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital Logo",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited Hospital",
+        "title": null,
+        "width": "46",
+        "height": "46",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/1.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/1.jpg",
+        "localPublicPath": "/assets/images/clinictour/1.jpg",
+        "alt": "Kalyan Hospital Inpatient Room",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/2.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/2.jpg",
+        "localPublicPath": "/assets/images/clinictour/2.jpg",
+        "alt": "Kalyan Hospital OT Corridor & Waiting",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/3.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/3.jpg",
+        "localPublicPath": "/assets/images/clinictour/3.jpg",
+        "alt": "Kalyan Hospital Patient Care Ward",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/4.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/4.jpg",
+        "localPublicPath": "/assets/images/clinictour/4.jpg",
+        "alt": "Kalyan Hospital Clinical Examination Room",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/5.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/5.jpg",
+        "localPublicPath": "/assets/images/clinictour/5.jpg",
+        "alt": "Kalyan Hospital Doctor Consultation Chamber",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/6.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/6.jpg",
+        "localPublicPath": "/assets/images/clinictour/6.jpg",
+        "alt": "Kalyan Hospital Medical Staff Station",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/7.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/7.jpg",
+        "localPublicPath": "/assets/images/clinictour/7.jpg",
+        "alt": "Kalyan Hospital Building Front View",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/8.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/8.jpg",
+        "localPublicPath": "/assets/images/clinictour/8.jpg",
+        "alt": "Kalyan Hospital Entrance & Exterior",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/9.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/9.jpg",
+        "localPublicPath": "/assets/images/clinictour/9.jpg",
+        "alt": "Kalyan Hospital Main Reception Counter",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/10.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/10.jpg",
+        "localPublicPath": "/assets/images/clinictour/10.jpg",
+        "alt": "Kalyan Hospital Patient Waiting Hall",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/11.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/11.jpg",
+        "localPublicPath": "/assets/images/clinictour/11.jpg",
+        "alt": "Kalyan Hospital Pharmacy & Waiting Lounge",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/clinictour/12.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/clinictour/12.jpg",
+        "localPublicPath": "/assets/images/clinictour/12.jpg",
+        "alt": "Kalyan Hospital Recovery Facility",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital",
+        "title": null,
+        "width": "50",
+        "height": "50",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "localPublicPath": "/assets/images/logo/nabh-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      }
+    ],
+    "videos": [],
+    "iframes": [],
+    "documents": []
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "https://kalyanhospital.com/assets/css/style.css?v=1795000806"
+    ],
+    "scripts": [
+      "https://kalyanhospital.com/assets/js/tailwind.min.js",
+      "https://kalyanhospital.com/assets/js/script.js?v=1794994878",
+      "https://kalyanhospital.com/chatbot/chatbot.js",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=kalyanRenderAllTurnstiles"
+    ]
+  }
+}

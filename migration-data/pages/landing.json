@@ -1,0 +1,342 @@
+{
+  "url": "https://kalyanhospital.com/landing/",
+  "finalUrl": "https://kalyanhospital.com/landing/",
+  "slug": "landing",
+  "route": "/landing/",
+  "status": 200,
+  "redirected": false,
+  "sitemap": {
+    "inSitemap": true,
+    "lastmod": "2026-11-18",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Specialized Ortho Landing | Kalyan Hospital - Ludhiana",
+    "description": "Premier orthopedic hospital in Ludhiana specializing in robotic knee surgery and endoscopic spine surgery. Consult Dr. Rajinder Singh & Dr. Vikas Anand.",
+    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, specialized ortho landing",
+    "robots": "index, follow",
+    "canonical": "https://kalyanhospital.com/landing/",
+    "openGraph": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Specialized Ortho Landing | Kalyan Hospital - Ludhiana",
+      "description": "Premier orthopedic hospital in Ludhiana specializing in robotic knee surgery and endoscopic spine surgery. Consult Dr. Rajinder Singh & Dr. Vikas Anand.",
+      "url": "https://kalyanhospital.com/landing/",
+      "site_name": "Kalyan Hospital",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:type": "image/png",
+      "image:alt": "Kalyan Hospital"
+    },
+    "twitter": {
+      "card": "summary",
+      "title": "Specialized Ortho Landing | Kalyan Hospital - Ludhiana",
+      "description": "Premier orthopedic hospital in Ludhiana specializing in robotic knee surgery and endoscopic spine surgery. Consult Dr. Rajinder Singh & Dr. Vikas Anand.",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": "X-UA-Compatible",
+        "content": "ie=edge"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Hospital",
+        "@id": "https://kalyanhospital.com/#hospital",
+        "name": "Kalyan Hospital",
+        "alternateName": "Kalyan Hospital Ludhiana",
+        "description": "Premier NABH accredited orthopedic hospital in Ludhiana specializing in robotic knee replacement and endoscopic spine surgery.",
+        "url": "https://kalyanhospital.com/",
+        "logo": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "image": "https://kalyanhospital.com/assets/images/about/about-hospital-building.jpg",
+        "telephone": "+91-99150-48877",
+        "emergencyTelephone": "+91-99151-48877",
+        "email": "kalyanhospitalhelpline@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Div. No. 3 Chowk, Samrala Road, Ludhiana",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141008",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.9084,
+          "longitude": 75.8573
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "22:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/kalyanhospitalludhiana/",
+          "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+          "https://www.instagram.com/kalyan__hospital/"
+        ]
+      }
+    ]
+  },
+  "content": {
+    "h1": [
+      "Robotic Knee & Endoscopic Spine Surgery | Kalyan Hospital"
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Robotic Knee & Endoscopic Spine Surgery | Kalyan Hospital"
+      },
+      {
+        "tag": "h2",
+        "text": "Precision Robotic Knee & Spine Care in Ludhiana"
+      },
+      {
+        "tag": "h3",
+        "text": "Contact Hospital Directly"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Specialties",
+        "href": "/orthopedic-services-and-treatments/"
+      },
+      {
+        "text": "Robotic Knee & Endoscopic Spine Surgery | Kalyan Hospital",
+        "href": null
+      }
+    ],
+    "cleanText": "Robotic Knee & Endoscopic Spine Surgery | Kalyan Hospital\n\nSpecialized surgical consultation for robotic joint replacement and minimally invasive spine care in Ludhiana.\n\nHome\n\nSpecialties\n\nRobotic Knee & Endoscopic Spine Surgery | Kalyan Hospital\n\nCENTRE OF EXCELLENCE\n\nPrecision Robotic Knee & Spine Care in Ludhiana\n\n30+ years of surgical expertise led by Dr. Rajinder Singh. Dedicated modular OTs, rapid rehabilitation, and cashless insurance.\n\nRobotic-assisted joint alignment for lasting prosthetic performance\n\nMicroscopic & endoscopic discectomy for disc herniations\n\nCashless hospitalization support with leading TPAs\n\nBook Priority Consultation\n\nContact Hospital Directly\n\nAddress: Div. No. 3 Chowk, Samrala Road, Ludhiana\n\nDirect Helpline: +91-99150-48877\n\nOPD Timings: MON - SAT 09:00 - 22:00",
+    "wordCount": 108,
+    "mainHtml": "\n\n<!-- Page Hero -->\n<section class=\"page-hero\">\n    <div class=\"container\">\n        <h1 class=\"page-hero-title\">Robotic Knee &amp; Endoscopic Spine Surgery | Kalyan Hospital</h1>\n        <p class=\"page-hero-subtitle\">Specialized surgical consultation for robotic joint replacement and minimally invasive spine care in Ludhiana.</p>\n    </div>\n</section>\n\n<!-- Breadcrumbs -->\n<nav class=\"breadcrumbs-nav\" aria-label=\"Breadcrumb\"><div class=\"container\"><ol class=\"breadcrumbs-list\"><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item\"><a href=\"/orthopedic-services-and-treatments/\">Specialties</a></li><li class=\"breadcrumb-item active\" aria-current=\"page\">Robotic Knee &amp; Endoscopic Spine Surgery | Kalyan Hospital</li></ol></div></nav>\n<!-- Main Content -->\n<div class=\"container section\">\n    <div class=\"grid-2\" style=\"align-items:center;\">\n        <div>\n            <span style=\"color:var(--primary-red); font-weight:700; font-size:0.85rem; text-transform:uppercase;\">CENTRE OF EXCELLENCE</span>\n            <h2 class=\"section-title\">Precision Robotic Knee &amp; Spine Care in Ludhiana</h2>\n            <p class=\"section-lead\">30+ years of surgical expertise led by Dr. Rajinder Singh. Dedicated modular OTs, rapid rehabilitation, and cashless insurance.</p>\n            <ul style=\"list-style:disc; margin-left:20px; color:var(--text-muted); line-height:1.8; margin-bottom:24px;\">\n                <li>Robotic-assisted joint alignment for lasting prosthetic performance</li>\n                <li>Microscopic &amp; endoscopic discectomy for disc herniations</li>\n                <li>Cashless hospitalization support with leading TPAs</li>\n            </ul>\n            <a href=\"/appointment/\" class=\"btn btn-appointment\" style=\"padding:12px 24px;\">Book Priority Consultation</a>\n        </div>\n        <div class=\"card\" style=\"background:#f8fafc; border-left:4px solid var(--primary-red);\">\n            <h3 style=\"color:var(--secondary-dark); margin-bottom:12px;\">Contact Hospital Directly</h3>\n            <p style=\"font-size:0.9rem; color:var(--text-muted); margin-bottom:12px;\"><strong>Address:</strong> Div. No. 3 Chowk, Samrala Road, Ludhiana</p>\n            <p style=\"font-size:0.9rem; color:var(--text-muted); margin-bottom:12px;\"><strong>Direct Helpline:</strong> <a href=\"tel:+919915048877\" style=\"color:var(--primary-red); font-weight:700;\">+91-99150-48877</a></p>\n            <p style=\"font-size:0.9rem; color:var(--text-muted);\"><strong>OPD Timings:</strong> MON - SAT 09:00 - 22:00</p>\n        </div>\n    </div>\n</div>\n\n",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "page-hero",
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Robotic Knee & Endoscopic Spine Surgery | Kalyan Hospital"
+          }
+        ],
+        "text": "Robotic Knee & Endoscopic Spine Surgery | Kalyan Hospital\n\nSpecialized surgical consultation for robotic joint replacement and minimally invasive spine care in Ludhiana.",
+        "html": "<section class=\"page-hero\">\n    <div class=\"container\">\n        <h1 class=\"page-hero-title\">Robotic Knee &amp; Endoscopic Spine Surgery | Kalyan Hospital</h1>\n        <p class=\"page-hero-subtitle\">Specialized surgical consultation for robotic joint replacement and minimally invasive spine care in Ludhiana.</p>\n    </div>\n</section>"
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": null,
+        "className": "container section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Precision Robotic Knee & Spine Care in Ludhiana"
+          },
+          {
+            "tag": "h3",
+            "text": "Contact Hospital Directly"
+          }
+        ],
+        "text": "CENTRE OF EXCELLENCE\n\nPrecision Robotic Knee & Spine Care in Ludhiana\n\n30+ years of surgical expertise led by Dr. Rajinder Singh. Dedicated modular OTs, rapid rehabilitation, and cashless insurance.\n\nRobotic-assisted joint alignment for lasting prosthetic performance\n\nMicroscopic & endoscopic discectomy for disc herniations\n\nCashless hospitalization support with leading TPAs\n\nBook Priority Consultation\n\nContact Hospital Directly\n\nAddress: Div. No. 3 Chowk, Samrala Road, Ludhiana\n\nDirect Helpline: +91-99150-48877\n\nOPD Timings: MON - SAT 09:00 - 22:00",
+        "html": "<div class=\"container section\">\n    <div class=\"grid-2\" style=\"align-items:center;\">\n        <div>\n            <span style=\"color:var(--primary-red); font-weight:700; font-size:0.85rem; text-transform:uppercase;\">CENTRE OF EXCELLENCE</span>\n            <h2 class=\"section-title\">Precision Robotic Knee &amp; Spine Care in Ludhiana</h2>\n            <p class=\"section-lead\">30+ years of surgical expertise led by Dr. Rajinder Singh. Dedicated modular OTs, rapid rehabilitation, and cashless insurance.</p>\n            <ul style=\"list-style:disc; margin-left:20px; color:var(--text-muted); line-height:1.8; margin-bottom:24px;\">\n                <li>Robotic-assisted joint alignment for lasting prosthetic performance</li>\n                <li>Microscopic &amp; endoscopic discectomy for disc herniations</li>\n                <li>Cashless hospitalization support with leading TPAs</li>\n            </ul>\n            <a href=\"/appointment/\" class=\"btn btn-appointment\" style=\"padding:12px 24px;\">Book Priority Consultation</a>\n        </div>\n        <div class=\"card\" style=\"background:#f8fafc; border-left:4px solid var(--primary-red);\">\n            <h3 style=\"color:var(--secondary-dark); margin-bottom:12px;\">Contact Hospital Directly</h3>\n            <p style=\"font-size:0.9rem; color:var(--text-muted); margin-bottom:12px;\"><strong>Address:</strong> Div. No. 3 Chowk, Samrala Road, Ludhiana</p>\n            <p style=\"font-size:0.9rem; color:var(--text-muted); margin-bottom:12px;\"><strong>Direct Helpline:</strong> <a href=\"tel:+919915048877\" style=\"color:var(--primary-red); font-weight:700;\">+91-99150-48877</a></p>\n            <p style=\"font-size:0.9rem; color:var(--text-muted);\"><strong>OPD Timings:</strong> MON - SAT 09:00 - 22:00</p>\n        </div>\n    </div>\n</div>"
+      }
+    ],
+    "forms": [],
+    "tables": [],
+    "internalLinks": [
+      "/",
+      "/about-hospital/",
+      "/dr-rajinder-singh/",
+      "/dr-vikas-anand/",
+      "/our-team/",
+      "/testimonials/",
+      "/press-release/",
+      "/facilities/",
+      "/equipment/",
+      "/orthopedic-services-and-treatments/",
+      "/endoscopic-spine-surgery/",
+      "/aclpcl-arthroscopy-surgery/",
+      "/arthritis/",
+      "/arthroscopy/",
+      "/backpain-treatment-in-ludhiana/",
+      "/truma-surgery/",
+      "/hip-replacement-surgery/",
+      "/pediatric-orthopedic-hospital/",
+      "/physiotherapy/",
+      "/revision-knee-replacement/",
+      "/shoulder-replacement-surgery/",
+      "/sports-injuries/",
+      "/total-joint-replacement/",
+      "/knee-replacement/",
+      "/robotic-knee-surgery-in-ludhiana/",
+      "/hi-tech-laboratory-and-diagnostic-centre/",
+      "/colour-doppler-test-in-ludhiana/",
+      "/ct-scan-centre-in-ludhiana/",
+      "/digital-x-ray-cost-in-ludhiana/",
+      "/echocardiography-test-in-punjab/",
+      "/fibro-scan-in-ludhiana/",
+      "/mammography-test-in-ludhiana/",
+      "/mri-scan-centre-in-ludhiana/",
+      "/ultrasound-scan-in-ludhiana/",
+      "/orthopedic-hospital-in-srinagar/",
+      "/spine-surgery-in-jammu/",
+      "/knee-replacement-in-srinagar/",
+      "/ortho-hospital-near-bathinda/",
+      "/ortho-hospital-near-firozpur/",
+      "/ortho-hospital-near-jagraon/",
+      "/ortho-hospital-near-moga/",
+      "/ortho-hospital-near-patiala/",
+      "/ortho-hospital-near-sangrur/",
+      "/robotic-knee-replacement-in-amritsar/",
+      "/robotic-knee-replacement-in-hoshiarpur/",
+      "/robotic-knee-replacement-in-patiala/",
+      "/robotic-knee-replacement-in-jalandhar/",
+      "/robotic-knee-replacement-in-phagwara/",
+      "/robotic-knee-replacement-in-sanaur/",
+      "/insurance/",
+      "/clinic-tour/",
+      "/video-gallery/",
+      "/contact-us/",
+      "/appointment/",
+      "/faqs/",
+      "/get-a-free-quote/",
+      "/blog/",
+      "/knee-health-assessment/"
+    ],
+    "externalLinks": [
+      {
+        "href": "https://www.facebook.com/kalyanhospitalludhiana/",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/kalyan__hospital/",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/919915048877",
+        "text": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital Logo",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited Hospital",
+        "title": null,
+        "width": "46",
+        "height": "46",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital",
+        "title": null,
+        "width": "50",
+        "height": "50",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "localPublicPath": "/assets/images/logo/nabh-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      }
+    ],
+    "videos": [],
+    "iframes": [],
+    "documents": []
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "https://kalyanhospital.com/assets/css/style.css?v=1795000806"
+    ],
+    "scripts": [
+      "https://kalyanhospital.com/assets/js/tailwind.min.js",
+      "https://kalyanhospital.com/assets/js/script.js?v=1794994878",
+      "https://kalyanhospital.com/chatbot/chatbot.js",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=kalyanRenderAllTurnstiles"
+    ]
+  }
+}

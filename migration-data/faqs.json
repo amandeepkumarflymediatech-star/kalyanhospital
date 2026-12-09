@@ -1,0 +1,257 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "question": "An Endoscopic Spine Surgery Seems Aggressive, What Should I Expect During the Surgery?",
+      "answerHtml": "<p>Any spine surgery is a complex surgery, but an endoscopic spine surgery is a minimally invasive approach. Usually, the procedure is conducted through a small incision and a specialized guide wire is used to identify the damaged disc. The procedure also requires several specialized instruments including a HD camera for efficacy.</p>",
+      "category": "Spine Surgery",
+      "placement": "both",
+      "sortOrder": 1,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "question": "Arthroscopy is Becoming Common, Should I Count on the Procedure?",
+      "answerHtml": "<p>Arthroscopy is truly an advanced orthopaedic surgery and generally requires sophisticated tools. Its advantages are many, but not all forms of joint conditions can be treated with an Arthroscopy. You can undergo an Arthroscopy in case you have torn anterior or posterior cruciate ligaments, torn meniscus, Baker’s cyst, swollen synovium or as the surgeon may dictate.</p>",
+      "category": "Arthroscopy",
+      "placement": "both",
+      "sortOrder": 2,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "question": "Is Modern Knee Replacement Still Painful like in the past?",
+      "answerHtml": "<p>Certainly no! Technology advancement has facilitated the development of various surgical approaches that render knee replacement surgery safe, effective, and complication-free. However, for efficacy, a patient ought to select an advanced surgical center with an experienced surgeon. The procedure is generally performed under anaesthesia using specialized instruments.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 3,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "question": "Does Arthritis Always Require Surgical Intervention?",
+      "answerHtml": "<p>Commonly, conservative treatments like ice, compression, therapy, medications, and injections to lubricate the joint are great options when it comes to arthritis management. When these treatments fail to improve one’s condition, surgery is recommended. However, not every form of arthritis may require surgery. Osteoarthritis (OA) is the leading form of arthritis that requires surgery at a later point in life.</p>",
+      "category": "Orthopedics",
+      "placement": "both",
+      "sortOrder": 4,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "question": "What exactly does a surgeon do in endoscopic spine surgery?",
+      "answerHtml": "<p>Endoscopic spine surgery plays a crucial role in bringing back your body movement and providing ease in your daily tasks. The experienced spine surgeon in Ludhiana makes sure to use the tube comprehensively by making tiny incisions to remove any abnormality from your spinal area.</p>",
+      "category": "Spine Surgery",
+      "placement": "both",
+      "sortOrder": 5,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "question": "What if I keep delaying my spine surgery?",
+      "answerHtml": "<p>Delaying spine surgery until other treatments are effective is generally not a matter of concern. However, if you are not feeling well even after having injections or undergoing physical therapy, then consulting the best orthopaedic surgeon in Ludhiana would be the smarter choice for you.</p>",
+      "category": "Spine Surgery",
+      "placement": "both",
+      "sortOrder": 6,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "question": "Can I manage my spinal health without any surgery?",
+      "answerHtml": "<p>Certainly, you can manage your spinal health by making some necessary lifestyle alterations, such as indulging in physical activities. For this, you can try practising yoga every day to relax your muscles and manage your spinal health. Along with this, make sure to manage your weight accordingly, as excessive weight can put immense pressure on your spinal nerves, thus worsening your condition.</p>",
+      "category": "Orthopedics",
+      "placement": "both",
+      "sortOrder": 7,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "question": "When should I consult an orthopaedic surgeon if conservative spine treatments fail?",
+      "answerHtml": "<p>Delaying spine surgery until other treatments are effective is generally not a matter of concern. However, if you are not feeling well even after having injections or undergoing physical therapy, then consulting the best orthopaedic surgeon in Ludhiana would be the smarter choice for you.</p>",
+      "category": "Spine Surgery",
+      "placement": "both",
+      "sortOrder": 8,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "question": "Will I feel pain during spine surgery?",
+      "answerHtml": "<p>No, during your spinal surgery, you won’t feel any kind of pain as the experienced spine surgeon in India uses anaesthesia to numb your spinal area and prevent any feeling of pain. However, after the completion of your spine surgery, you can feel a slight pain, which can be managed through the effective guidance of a spine surgeon.</p>",
+      "category": "Spine Surgery",
+      "placement": "both",
+      "sortOrder": 9,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "question": "Is there any new technology that helps in easing the process of knee replacement surgery?",
+      "answerHtml": "<p>Certainly, due to the invasion of several new technologies, the process of knee replacement surgery has been simplified with the aim of improving knee functionality. One of the best technologies includes robotic-assisted knee replacement surgery in India, which aims to position the implants in your knee in a precise manner.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 10,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "question": "Is hip replacement surgery more costly in India than in America?",
+      "answerHtml": "<p>Hip replacement surgery cost in India is less costly than in America; however, it provides you with quality hip care and effective surgical outcomes. You can engage with the professionals of Kalyan Hospital, who will provide you with cost-effective solutions regarding your joint replacement surgery.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 11,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "question": "Will knee implants last forever?",
+      "answerHtml": "<p>Usually, knee implants won’t last forever; they are designed to provide you with knee support for ten to fifteen years of your life. Make sure to manage knee implants by controlling your weight and preventing strenuous activities.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 12,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "question": "Are there any specific activities that should be avoided after knee replacement surgery?",
+      "answerHtml": "<p>Certainly, in order to maintain knee implants for a long time, make sure to avoid specific activities such as twisting your body suddenly, jogging and playing basketball. Such activities can negatively impact your surgical outcomes; therefore, one step towards proper precaution can help in restoring your knee functionality.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 13,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "question": "Is robotic-assisted knee surgery expensive in India?",
+      "answerHtml": "<p>Robotic-assisted knee replacement surgery cost in India is relatively more manageable than in foreign countries without compromising the effective results. You can undergo this surgery at a budget-friendly cost in Kalyan Hospital- the best orthopaedic hospital in Ludhiana, saving your pocket from heavy expenses.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 14,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "question": "Is it normal to feel pain even after undergoing knee replacement surgery?",
+      "answerHtml": "<p>Yes, experiencing slight pain after knee replacement surgery is normal and usually not a serious concern. The reason behind feeling pain after having surgery includes the healing process of soft tissues present in your knee. However, the major concern arises if you are also observing redness and warmth around your knee area.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 15,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "question": "Is it safe to undergo hip replacement surgery if I am diabetic?",
+      "answerHtml": "<p>Diabetes can significantly increase the risk of having infections or a disturbed recovery phase after the completion of hip replacement surgery. However, engaging with the best hip replacement surgeon in Ludhiana can help in managing your blood glucose level to achieve the best surgical outcomes.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 16,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "question": "Is hip replacement surgery too long?",
+      "answerHtml": "<p>No, hip replacement surgery is done within one to two hours, without wasting a single second. You can engage with the professionals for undergoing hip replacement surgery in Ludhiana in order to simplify your daily tasks.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 17,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "question": "Why am I getting clicking noises from my hip after hip replacement surgery?",
+      "answerHtml": "<p>Hearing clicking or popping sounds from your hip after hip replacement surgery is normal and usually not a matter to worry about. Such sounds are produced as the soft tissues around the implants are settling down, indicating the step of your recovery phase.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 18,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "question": "Can I continue my hobby of cycling after hip replacement surgery?",
+      "answerHtml": "<p>Yes, after a few weeks of your hip replacement surgery, you can continue your hobby of cycling as it helps in improving your motion and mobility in a better manner. This can significantly help in your recovery phase by increasing your motion.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 19,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "question": "What can I do to reduce the pain after hip replacement surgery?",
+      "answerHtml": "<p>Experiencing pain after hip replacement surgery is normal; therefore, avoid panicking during such moments. You can manage this pain by indulging in regular and small walks. Along with this, giving a cold compress for a few minutes every day helps in quick recovery after your surgery.</p>",
+      "category": "Joint Replacement",
+      "placement": "both",
+      "sortOrder": 20,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "question": "1. What is an ACL Reconstruction?",
+      "answerHtml": "<p>\n                            The full form of ACL is “Anterior Cruciate Ligament”. The ACL is one of the four crucial ligaments that stabilize the knee. An ACL reconstruction is a surgical procedure that repairs a torn Anterior Cruciate Ligament (ACL). This ligament is in most cases reconstructed through an arthroscopic procedure using a tendon.\n                        </p><p>\n                            This tendon acts as the graft and it can be extracted from different locations, but is usually taken from the patient’s own patella, cadaver, quadriceps, or hamstrings.\n                        </p><p>\n                            ACL issues are normally experienced by professional athletes and it is one of the commonest procedure performed among them. Modern ACL reconstruction procedures enable a patient to return to activities within a few days.\n                        </p>",
+      "category": "General",
+      "placement": "faqs_page",
+      "sortOrder": 21,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "question": "2. What is an Arthroscopic Surgery?",
+      "answerHtml": "<p>\n                            An Arthroscopy is also termed as a keyhole, a minimally invasive procedure commonly performed on a joint. An Arthroscopy utilizes specialized instruments, and an endoscope to diagnose, visualize, and treat joint issues.\n                        </p><p>\n                            During the procedure, one or more tiny incisions are made through which the surgeon inserts an arthroscope into the joint. This arthroscope basically consists of a fiber optic light source and a camera that enables the surgeon to view the inner parts of the joint on a screen. Through this, the surgeon can determine any underlying joint problem and correct it.\n                        </p>",
+      "category": "General",
+      "placement": "faqs_page",
+      "sortOrder": 22,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": 23,
+      "question": "3. What is Arthritis?",
+      "answerHtml": "<p>\n                    Arthritis is primarily described as joint inflammation that causes joint pain and stiffness. Unlike using arthritis as a general term for all kinds of joint pain, there are various types of arthritis that include;\n                </p><p>\n                    Rheumatoid arthritis and Osteoarthritis are the leading forms of arthritis diagnosed in millions of people, but there are more than 100 types of arthritis. Rheumatoid arthritis damages the lining surrounding of the joints while Osteoarthritis is a progressive condition that damages the cartilage.\n                </p>",
+      "category": "General",
+      "placement": "faqs_page",
+      "sortOrder": 23,
+      "isActive": true,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    }
+  ]
+}

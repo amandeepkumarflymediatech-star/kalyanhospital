@@ -1,0 +1,962 @@
+import fs from "node:fs";
+import path from "node:path";
+import type { Metadata } from "next";
+import type { RowDataPacket } from "mysql2/promise";
+import { dbExecute, dbQuery, ensureSchemaUpgrades, isMysqlConfigured } from "@/lib/db";
+
+const DATA_DIR = path.join(process.cwd(), "migration-data");
+
+export interface PageIndexEntry {
+  slug: string;
+  route: string;
+  url: string;
+  finalUrl: string;
+  status: number;
+  inSitemap: boolean;
+  isBlog?: boolean;
+  isCustom?: boolean;
+  category?: string | null;
+  excerpt?: string | null;
+  featuredImage?: string | null;
+  authorName?: string | null;
+  publishedAt?: string | null;
+  lastmod: string | null;
+  priority: string | null;
+  title: string | null;
+  description: string | null;
+  canonical: string | null;
+  h1: string | null;
+  jsonLdTypes: string[];
+  wordCount: number;
+  viewCount?: number;
+  imageCount: number;
+  videoCount: number;
+  iframeCount: number;
+  documentCount: number;
+  dataFile: string;
+  rawHtmlFile: string;
+}
+
+export interface PageRecord {
+  url: string;
+  finalUrl: string;
+  slug: string;
+  route: string;
+  status: number;
+  redirected: boolean;
+  isBlog?: boolean;
+  isCustom?: boolean;
+  category?: string | null;
+  excerpt?: string | null;
+  featuredImage?: string | null;
+  authorName?: string | null;
+  publishedAt?: string | null;
+  viewCount?: number;
+  sitemap: {
+    inSitemap: boolean;
+    lastmod: string | null;
+    changefreq: string | null;
+    priority: string | null;
+  };
+  seo: {
+    title: string | null;
+    description: string | null;
+    keywords: string | null;
+    robots: string | null;
+    canonical: string | null;
+    openGraph: Record<string, string | string[]>;
+    twitter: Record<string, string>;
+    otherMeta: Array<{
+      name: string | null;
+      property: string | null;
+      httpEquiv: string | null;
+      content: string;
+    }>;
+    jsonLd: Array<Record<string, unknown>>;
+  };
+  content: {
+    h1: string[];
+    headings: Array<{ tag: string; text: string }>;
+    breadcrumbs: Array<{ text: string; href: string | null }>;
+    cleanText: string;
+    wordCount: number;
+    bodyHtml?: string;
+    mainHtml: string;
+    internalLinks: string[];
+    externalLinks: Array<{ href: string; text: string }>;
+  };
+  pageAssets: {
+    stylesheets: string[];
+    scripts: string[];
+  };
+}
+
+export interface SiteGlobals {
+  extractedFrom?: string;
+  headerHtml: string;
+  footerHtml: string;
+  mobileStickyFooterHtml: string;
+  customHeadScripts: string;
+  customFooterScripts: string;
+  robotsTxt: string;
+  llmsTxt: string;
+  turnstileSiteKey: string;
+  turnstileSecretKey: string;
+  navLinks: Array<{ text: string; href: string }>;
+  footerLinks: Array<{ text: string; href: string }>;
+  hospitalJsonLd: Array<Record<string, unknown>>;
+}
+
+export const DEFAULT_ROBOTS_TXT = [
+  "User-agent: *",
+  "Allow: /",
+  "Disallow: /admin/",
+  "Disallow: /api/",
+  "Disallow: /database/",
+  "Disallow: /includes/",
+  "",
+  "Sitemap: https://kalyanhospital.com/sitemap.xml",
+].join("\n");
+
+export interface SitemapEntryItem {
+  loc: string;
+  lastmod: string | null;
+  changefreq: string | null;
+  priority: string | null;
+}
+
+export interface CustomBlogSummary {
+  slug: string;
+  route: string;
+  title: string;
+  category: string;
+  excerpt: string;
+  featuredImage: string;
+  authorName: string;
+  publishedAt: string;
+  viewCount: number;
+}
+
+export type SeoInventoryEntry = {
+  slug: string;
+  status: number;
+  inSitemap: boolean;
+  lastmod: string | null;
+  priority: string | null;
+  title: string | null;
+  description: string | null;
+  keywords: string | null;
+  robots: string | null;
+  canonical: string | null;
+  openGraph: Record<string, string | string[]>;
+  twitter: Record<string, string>;
+  jsonLd: Array<Record<string, unknown>>;
+  h1: string[];
+};
+
+export type SeoInventory = Record<string, SeoInventoryEntry>;
+
+function parseJsonCol<T>(val: unknown, fallback: T): T {
+  if (val === null || val === undefined) return fallback;
+  if (typeof val === "string") {
+    try {
+      return JSON.parse(val) as T;
+    } catch {
+      return fallback;
+    }
+  }
+  return val as T;
+}
+
+let cachedFallbackIndex: { pages: PageIndexEntry[] } | null = null;
+let cachedFallbackRouteMap: Map<string, PageIndexEntry> | null = null;
+let cachedFallbackSeo: SeoInventory | null = null;
+let cachedFallbackGlobals: SiteGlobals | null = null;
+const fallbackPageCache = new Map<string, PageRecord>();
+
+export function invalidateLocalDataCache(): void {
+  cachedFallbackIndex = null;
+  cachedFallbackRouteMap = null;
+  cachedFallbackSeo = null;
+  cachedFallbackGlobals = null;
+  fallbackPageCache.clear();
+}
+
+export function getFallbackIndex(): PageIndexEntry[] {
+  if (!cachedFallbackIndex) {
+    cachedFallbackIndex = JSON.parse(
+      fs.readFileSync(path.join(DATA_DIR, "index.json"), "utf8")
+    ) as { pages: PageIndexEntry[] };
+  }
+  return cachedFallbackIndex.pages;
+}
+
+function getFallbackRouteMap(): Map<string, PageIndexEntry> {
+  if (!cachedFallbackRouteMap) {
+    cachedFallbackRouteMap = new Map();
+    for (const entry of getFallbackIndex()) {
+      cachedFallbackRouteMap.set(entry.route, entry);
+    }
+  }
+  return cachedFallbackRouteMap;
+}
+
+function getFallbackSeoInventory(): SeoInventory {
+  if (!cachedFallbackSeo) {
+    cachedFallbackSeo = JSON.parse(
+      fs.readFileSync(path.join(DATA_DIR, "seo-inventory.json"), "utf8")
+    ) as SeoInventory;
+  }
+  return cachedFallbackSeo;
+}
+
+export function normalizeRoute(
+  pathname: string,
+  searchParams?: Record<string, string | string[] | undefined>
+): string {
+  let cleanPath = pathname.startsWith("/") ? pathname : `/${pathname}`;
+  if (cleanPath !== "/" && !cleanPath.endsWith("/")) {
+    cleanPath += "/";
+  }
+
+  if (searchParams) {
+    const sp = new URLSearchParams();
+    const keys = Object.keys(searchParams).sort((a, b) => {
+      if (a === "p") return -1;
+      if (b === "p") return 1;
+      return a.localeCompare(b);
+    });
+    for (const k of keys) {
+      if (k === "s") continue; // Search query handled dynamically on /blog/
+      const val = searchParams[k];
+      if (typeof val === "string" && val.length > 0) {
+        sp.set(k, val);
+      } else if (Array.isArray(val) && val[0]) {
+        sp.set(k, val[0]);
+      }
+    }
+    const qs = sp.toString();
+    if (qs) {
+      return `${cleanPath}?${qs}`;
+    }
+  }
+  return cleanPath;
+}
+
+export async function getSiteGlobals(): Promise<SiteGlobals> {
+  if (isMysqlConfigured()) {
+    try {
+      await ensureSchemaUpgrades();
+      interface GlobalsRow extends RowDataPacket {
+        header_html: string;
+        footer_html: string;
+        mobile_sticky_footer_html: string;
+        custom_head_scripts: string | null;
+        custom_footer_scripts: string | null;
+        robots_txt: string | null;
+        llms_txt: string | null;
+        turnstile_site_key: string | null;
+        turnstile_secret_key: string | null;
+        hospital_json_ld: unknown;
+        nav_links_json: unknown;
+        footer_links_json: unknown;
+      }
+      const rows = await dbQuery<GlobalsRow[]>(
+        "SELECT header_html, footer_html, mobile_sticky_footer_html, custom_head_scripts, custom_footer_scripts, robots_txt, llms_txt, turnstile_site_key, turnstile_secret_key, hospital_json_ld, nav_links_json, footer_links_json FROM site_globals WHERE id = 1 LIMIT 1"
+      );
+      if (rows.length > 0) {
+        const r = rows[0];
+        return {
+          headerHtml: r.header_html,
+          footerHtml: r.footer_html,
+          mobileStickyFooterHtml: r.mobile_sticky_footer_html,
+          customHeadScripts: r.custom_head_scripts || "",
+          customFooterScripts: r.custom_footer_scripts || "",
+          robotsTxt: r.robots_txt || "",
+          llmsTxt: r.llms_txt || "",
+          turnstileSiteKey: r.turnstile_site_key || "",
+          turnstileSecretKey: r.turnstile_secret_key || "",
+          hospitalJsonLd: parseJsonCol(r.hospital_json_ld, []),
+          navLinks: parseJsonCol(r.nav_links_json, []),
+          footerLinks: parseJsonCol(r.footer_links_json, []),
+        };
+      }
+    } catch (err) {
+      console.warn(
+        "[site-data] MySQL getSiteGlobals failed, falling back to JSON:",
+        (err as Error).message
+      );
+    }
+  }
+
+  if (!cachedFallbackGlobals) {
+    const raw = JSON.parse(
+      fs.readFileSync(path.join(DATA_DIR, "site-globals.json"), "utf8")
+    ) as Partial<SiteGlobals>;
+    cachedFallbackGlobals = {
+      extractedFrom: raw.extractedFrom,
+      headerHtml: raw.headerHtml || "",
+      footerHtml: raw.footerHtml || "",
+      mobileStickyFooterHtml: raw.mobileStickyFooterHtml || "",
+      customHeadScripts: raw.customHeadScripts || "",
+      customFooterScripts: raw.customFooterScripts || "",
+      robotsTxt: raw.robotsTxt || "",
+      llmsTxt: raw.llmsTxt || "",
+      turnstileSiteKey: raw.turnstileSiteKey || "",
+      turnstileSecretKey: raw.turnstileSecretKey || "",
+      navLinks: raw.navLinks || [],
+      footerLinks: raw.footerLinks || [],
+      hospitalJsonLd: raw.hospitalJsonLd || [],
+    };
+  }
+  return cachedFallbackGlobals;
+}
+
+export async function getPageByRoute(route: string): Promise<PageRecord | null> {
+  if (isMysqlConfigured()) {
+    try {
+      await ensureSchemaUpgrades();
+      interface PageRow extends RowDataPacket {
+        slug: string;
+        route: string;
+        url: string;
+        status: number;
+        in_sitemap: number;
+        is_blog: number;
+        is_custom: number;
+        category: string | null;
+        excerpt: string | null;
+        featured_image: string | null;
+        author_name: string | null;
+        published_at: string | null;
+        lastmod: string | null;
+        changefreq: string | null;
+        priority: string | null;
+        title: string | null;
+        description: string | null;
+        keywords: string | null;
+        robots: string | null;
+        canonical: string | null;
+        open_graph_json: unknown;
+        twitter_json: unknown;
+        other_meta_json: unknown;
+        json_ld_json: unknown;
+        h1_json: unknown;
+        headings_json: unknown;
+        breadcrumbs_json: unknown;
+        clean_text: string | null;
+        word_count: number;
+        view_count: number;
+        body_html: string | null;
+        main_html: string | null;
+        stylesheets_json: unknown;
+        scripts_json: unknown;
+      }
+
+      let rows = await dbQuery<PageRow[]>(
+        "SELECT * FROM pages WHERE route = ? AND status < 400 LIMIT 1",
+        [route]
+      );
+      if (rows.length === 0 && route.includes("?")) {
+        rows = await dbQuery<PageRow[]>(
+          "SELECT * FROM pages WHERE route = ? AND status < 400 LIMIT 1",
+          [route.split("?")[0]]
+        );
+      }
+      if (rows.length > 0) {
+        const r = rows[0];
+        const isBlogIndex = r.slug === "blog" || r.slug.startsWith("blog__");
+        return {
+          url: r.url,
+          finalUrl: r.url,
+          slug: r.slug,
+          route: r.route,
+          status: r.status,
+          redirected: false,
+          isBlog: !isBlogIndex && Boolean(r.is_blog),
+          isCustom: Boolean(r.is_custom),
+          category: r.category,
+          excerpt: r.excerpt,
+          featuredImage: r.featured_image,
+          authorName: r.author_name,
+          publishedAt: r.published_at,
+          viewCount: Number(r.view_count || 0),
+          sitemap: {
+            inSitemap: Boolean(r.in_sitemap),
+            lastmod: r.lastmod,
+            changefreq: r.changefreq,
+            priority: r.priority,
+          },
+          seo: {
+            title: r.title,
+            description: r.description,
+            keywords: r.keywords,
+            robots: r.robots,
+            canonical: r.canonical,
+            openGraph: parseJsonCol(r.open_graph_json, {}),
+            twitter: parseJsonCol(r.twitter_json, {}),
+            otherMeta: parseJsonCol(r.other_meta_json, []),
+            jsonLd: parseJsonCol(r.json_ld_json, []),
+          },
+          content: {
+            h1: parseJsonCol(r.h1_json, []),
+            headings: parseJsonCol(r.headings_json, []),
+            breadcrumbs: parseJsonCol(r.breadcrumbs_json, []),
+            cleanText: r.clean_text || "",
+            wordCount: r.word_count || 0,
+            bodyHtml: r.body_html || undefined,
+            mainHtml: r.main_html || "",
+            internalLinks: [],
+            externalLinks: [],
+          },
+          pageAssets: {
+            stylesheets: parseJsonCol(r.stylesheets_json, []),
+            scripts: parseJsonCol(r.scripts_json, []),
+          },
+        };
+      }
+    } catch (err) {
+      console.warn(
+        "[site-data] MySQL getPageByRoute failed, falling back to JSON:",
+        (err as Error).message
+      );
+    }
+  }
+
+  const map = getFallbackRouteMap();
+  let entry = map.get(route);
+  if (!entry && route.includes("?")) {
+    entry = map.get(route.split("?")[0]);
+  }
+  if (!entry || entry.status >= 400) {
+    return null;
+  }
+
+  if (fallbackPageCache.has(entry.slug)) {
+    return fallbackPageCache.get(entry.slug)!;
+  }
+
+  const filePath = path.join(DATA_DIR, entry.dataFile);
+  if (!fs.existsSync(filePath)) return null;
+  const page = JSON.parse(fs.readFileSync(filePath, "utf8")) as PageRecord;
+  const isBlogIndex = entry.slug === "blog" || entry.slug.startsWith("blog__");
+  const inferredIsBlog =
+    !isBlogIndex &&
+    (Boolean(page.isBlog) ||
+      Boolean(entry.isBlog) ||
+      Boolean(entry.jsonLdTypes?.includes("MedicalWebPage")) ||
+      (page.content?.breadcrumbs || []).some((b) => b.href === "/blog/"));
+  const mViews = (page.content?.mainHtml || "").match(/<span>\s*(\d+)\s*views\s*<\/span>/i);
+  const viewCount = page.viewCount ?? entry.viewCount ?? (mViews ? Number(mViews[1]) : 0);
+  const enriched: PageRecord = {
+    ...page,
+    isBlog: inferredIsBlog,
+    viewCount,
+  };
+  fallbackPageCache.set(entry.slug, enriched);
+  return enriched;
+}
+
+export async function getCustomBlogs(): Promise<CustomBlogSummary[]> {
+  if (isMysqlConfigured()) {
+    try {
+      await ensureSchemaUpgrades();
+      interface BlogRow extends RowDataPacket {
+        slug: string;
+        route: string;
+        title: string | null;
+        h1_json: unknown;
+        category: string | null;
+        excerpt: string | null;
+        description: string | null;
+        featured_image: string | null;
+        author_name: string | null;
+        published_at: string | null;
+        view_count: number;
+      }
+      const rows = await dbQuery<BlogRow[]>(
+        "SELECT slug, route, title, h1_json, category, excerpt, description, featured_image, author_name, published_at, view_count FROM pages WHERE status = 200 AND is_blog = 1 AND is_custom = 1 ORDER BY id DESC"
+      );
+      return rows.map((r) => {
+        const h1Arr = parseJsonCol<string[]>(r.h1_json, []);
+        return {
+          slug: r.slug,
+          route: r.route,
+          title: h1Arr[0] || r.title || r.slug,
+          category: r.category || "Orthopedics",
+          excerpt: r.excerpt || r.description || "",
+          featuredImage: r.featured_image || "/assets/images/logo/kalyan-logo.png",
+          authorName: r.author_name || "Dr. Rajinder Singh",
+          publishedAt: r.published_at || new Date().toISOString().slice(0, 10),
+          viewCount: Number(r.view_count || 0),
+        };
+      });
+    } catch (err) {
+      console.warn(
+        "[site-data] MySQL getCustomBlogs failed, falling back to JSON:",
+        (err as Error).message
+      );
+    }
+  }
+
+  return getFallbackIndex()
+    .filter((p) => p.status === 200 && p.isBlog && p.isCustom)
+    .reverse()
+    .map((p) => ({
+      slug: p.slug,
+      route: p.route,
+      title: p.h1 || p.title || p.slug,
+      category: p.category || "Orthopedics",
+      excerpt: p.excerpt || p.description || "",
+      featuredImage: p.featuredImage || "/assets/images/logo/kalyan-logo.png",
+      authorName: p.authorName || "Dr. Rajinder Singh",
+      publishedAt: p.publishedAt || p.lastmod || new Date().toISOString().slice(0, 10),
+      viewCount: Number(p.viewCount || 0),
+    }));
+}
+
+export async function incrementBlogViewCount(slug: string): Promise<number | null> {
+  const cleanSlug = slug.replace(/[^a-zA-Z0-9._-]/g, "");
+  if (!cleanSlug) return null;
+
+  if (isMysqlConfigured()) {
+    try {
+      await ensureSchemaUpgrades();
+      await dbExecute(
+        "UPDATE pages SET view_count = view_count + 1 WHERE slug = ? AND is_blog = 1",
+        [cleanSlug]
+      );
+      interface ViewRow extends RowDataPacket {
+        view_count: number;
+      }
+      const rows = await dbQuery<ViewRow[]>(
+        "SELECT view_count FROM pages WHERE slug = ? LIMIT 1",
+        [cleanSlug]
+      );
+      return rows.length ? Number(rows[0].view_count) : null;
+    } catch (err) {
+      console.warn(
+        "[site-data] MySQL incrementBlogViewCount failed:",
+        (err as Error).message
+      );
+    }
+  }
+
+  const idxPath = path.join(DATA_DIR, "index.json");
+  const idx = JSON.parse(fs.readFileSync(idxPath, "utf8")) as {
+    pages: PageIndexEntry[];
+    totalPages: number;
+  };
+  const pos = idx.pages.findIndex((p) => p.slug === cleanSlug);
+  if (pos === -1) return null;
+
+  const entry = idx.pages[pos];
+  const pagePath = path.join(DATA_DIR, entry.dataFile);
+  if (!fs.existsSync(pagePath)) return null;
+
+  const page = JSON.parse(fs.readFileSync(pagePath, "utf8")) as PageRecord;
+  const mViews = (page.content?.mainHtml || "").match(/<span>\s*(\d+)\s*views\s*<\/span>/i);
+  const baseViews =
+    page.viewCount ?? entry.viewCount ?? (mViews ? Number(mViews[1]) : 0);
+  const nextViews = Number(baseViews) + 1;
+
+  page.viewCount = nextViews;
+  idx.pages[pos].viewCount = nextViews;
+
+  fs.writeFileSync(pagePath, JSON.stringify(page, null, 2), "utf8");
+  fs.writeFileSync(idxPath, JSON.stringify(idx, null, 2), "utf8");
+  invalidateLocalDataCache();
+  return nextViews;
+}
+
+export async function getStaticSlugParams(): Promise<Array<{ slug: string[] }>> {
+  let routes: string[] = [];
+
+  if (isMysqlConfigured()) {
+    try {
+      await ensureSchemaUpgrades();
+      interface RouteRow extends RowDataPacket {
+        route: string;
+      }
+      const rows = await dbQuery<RouteRow[]>(
+        "SELECT route FROM pages WHERE status = 200 AND route NOT LIKE '%?%' AND route NOT IN ('/', '/blog/', '/video-gallery/')"
+      );
+      if (rows.length > 0) {
+        routes = rows.map((r) => r.route);
+      }
+    } catch (err) {
+      console.warn(
+        "[site-data] MySQL getStaticSlugParams failed, falling back to JSON:",
+        (err as Error).message
+      );
+    }
+  }
+
+  if (routes.length === 0) {
+    routes = getFallbackIndex()
+      .filter(
+        (p) =>
+          p.status === 200 &&
+          !p.route.includes("?") &&
+          p.route !== "/" &&
+          p.route !== "/blog/" &&
+          p.route !== "/video-gallery/"
+      )
+      .map((p) => p.route);
+  }
+
+  const seen = new Set<string>();
+  const params: Array<{ slug: string[] }> = [];
+  for (const r of routes) {
+    const segments = r.split("/").filter(Boolean);
+    if (!segments.length) continue;
+    const key = segments.join("/");
+    if (seen.has(key)) continue;
+    seen.add(key);
+    params.push({ slug: segments });
+  }
+  return params;
+}
+
+export async function getSitemapEntries(): Promise<SitemapEntryItem[]> {
+  if (isMysqlConfigured()) {
+    try {
+      await ensureSchemaUpgrades();
+      interface SmRow extends RowDataPacket {
+        url: string;
+        lastmod: string | null;
+        changefreq: string | null;
+        priority: string | null;
+      }
+      const rows = await dbQuery<SmRow[]>(
+        "SELECT url, lastmod, changefreq, priority FROM pages WHERE status = 200 AND in_sitemap = 1 ORDER BY id ASC"
+      );
+      if (rows.length > 0) {
+        return rows.map((r) => ({
+          loc: r.url,
+          lastmod: r.lastmod,
+          changefreq: r.changefreq,
+          priority: r.priority,
+        }));
+      }
+    } catch (err) {
+      console.warn(
+        "[site-data] MySQL getSitemapEntries failed, falling back to JSON:",
+        (err as Error).message
+      );
+    }
+  }
+
+  const fallback = getFallbackIndex().filter((p) => p.status === 200 && p.inSitemap);
+  return fallback.map((p) => ({
+    loc: p.url,
+    lastmod: p.lastmod,
+    changefreq: "weekly",
+    priority: p.priority,
+  }));
+}
+
+export function rewriteLocalUrls(html: string): string {
+  if (!html) return "";
+  return html
+    .replace(
+      /https?:\/\/(?:www\.)?(?:kalyanhospital\.com|kalyan\.codetest\.store)\//gi,
+      "/"
+    )
+    .replace(
+      /https?:\/\/(?:www\.)?(?:kalyanhospital\.com|kalyan\.codetest\.store)(?=["'\s>])/gi,
+      "/"
+    );
+}
+
+function firstString(val: string | string[] | undefined): string | undefined {
+  if (typeof val === "string") return val;
+  if (Array.isArray(val) && val.length > 0) return val[0];
+  return undefined;
+}
+
+function toLocalOrUrl(src: string | undefined): string | undefined {
+  if (!src) return undefined;
+  return src.replace(
+    /^https?:\/\/(?:www\.)?(?:kalyanhospital\.com|kalyan\.codetest\.store)\//i,
+    "/"
+  );
+}
+
+export async function buildNextMetadata(route: string): Promise<Metadata> {
+  let seo: SeoInventoryEntry | undefined;
+
+  if (isMysqlConfigured()) {
+    try {
+      await ensureSchemaUpgrades();
+      interface SeoRow extends RowDataPacket {
+        slug: string;
+        status: number;
+        in_sitemap: number;
+        lastmod: string | null;
+        priority: string | null;
+        title: string | null;
+        description: string | null;
+        keywords: string | null;
+        robots: string | null;
+        canonical: string | null;
+        open_graph_json: unknown;
+        twitter_json: unknown;
+        json_ld_json: unknown;
+        h1_json: unknown;
+      }
+      let rows = await dbQuery<SeoRow[]>(
+        "SELECT slug, status, in_sitemap, lastmod, priority, title, description, keywords, robots, canonical, open_graph_json, twitter_json, json_ld_json, h1_json FROM pages WHERE route = ? LIMIT 1",
+        [route]
+      );
+      if (rows.length === 0 && route.includes("?")) {
+        rows = await dbQuery<SeoRow[]>(
+          "SELECT slug, status, in_sitemap, lastmod, priority, title, description, keywords, robots, canonical, open_graph_json, twitter_json, json_ld_json, h1_json FROM pages WHERE route = ? LIMIT 1",
+          [route.split("?")[0]]
+        );
+      }
+      if (rows.length > 0) {
+        const r = rows[0];
+        seo = {
+          slug: r.slug,
+          status: r.status,
+          inSitemap: Boolean(r.in_sitemap),
+          lastmod: r.lastmod,
+          priority: r.priority,
+          title: r.title,
+          description: r.description,
+          keywords: r.keywords,
+          robots: r.robots,
+          canonical: r.canonical,
+          openGraph: parseJsonCol(r.open_graph_json, {}),
+          twitter: parseJsonCol(r.twitter_json, {}),
+          jsonLd: parseJsonCol(r.json_ld_json, []),
+          h1: parseJsonCol(r.h1_json, []),
+        };
+      }
+    } catch (err) {
+      console.warn(
+        "[site-data] MySQL buildNextMetadata failed, falling back to JSON:",
+        (err as Error).message
+      );
+    }
+  }
+
+  if (!seo) {
+    const seoMap = getFallbackSeoInventory();
+    seo = seoMap[route] || seoMap[route.split("?")[0]];
+  }
+
+  if (!seo) {
+    return {
+      title: "Page Not Found | Kalyan Hospital Ludhiana",
+      robots: { index: false, follow: true },
+    };
+  }
+
+  const title = seo.title || "Kalyan Hospital Ludhiana";
+  const description = seo.description || undefined;
+  const ogTitle = firstString(seo.openGraph?.title) || title;
+  const ogDescription = firstString(seo.openGraph?.description) || description;
+  const ogImage = toLocalOrUrl(firstString(seo.openGraph?.image));
+  const ogTypeRaw = firstString(seo.openGraph?.type);
+  const ogType = ogTypeRaw === "article" ? "article" : "website";
+
+  const twTitle = seo.twitter?.title || title;
+  const twDesc = seo.twitter?.description || description;
+  const twImage = toLocalOrUrl(seo.twitter?.image) || ogImage;
+
+  const robotsStr = (seo.robots || "index, follow").toLowerCase();
+  const noindex = robotsStr.includes("noindex");
+  const nofollow = robotsStr.includes("nofollow");
+
+  return {
+    title,
+    description,
+    keywords: seo.keywords || undefined,
+    robots: {
+      index: !noindex,
+      follow: !nofollow,
+    },
+    alternates: seo.canonical
+      ? {
+          canonical: seo.canonical,
+        }
+      : undefined,
+    openGraph: {
+      title: ogTitle,
+      description: ogDescription,
+      url: firstString(seo.openGraph?.url) || seo.canonical || undefined,
+      siteName: firstString(seo.openGraph?.site_name) || "Kalyan Hospital",
+      locale: firstString(seo.openGraph?.locale) || "en_US",
+      type: ogType,
+      images: ogImage
+        ? [
+            {
+              url: ogImage,
+              alt: firstString(seo.openGraph?.["image:alt"]) || "Kalyan Hospital",
+            },
+          ]
+        : undefined,
+    },
+    twitter: {
+      card:
+        seo.twitter?.card === "summary_large_image"
+          ? "summary_large_image"
+          : "summary",
+      title: twTitle,
+      description: twDesc,
+      images: twImage ? [twImage] : undefined,
+    },
+  };
+}
+
+export async function getRobotsTxtContent(): Promise<string> {
+  const globals = await getSiteGlobals();
+  if (globals.robotsTxt && globals.robotsTxt.trim()) {
+    return globals.robotsTxt;
+  }
+  return DEFAULT_ROBOTS_TXT;
+}
+
+export async function buildDynamicLlmsTxt(): Promise<string> {
+  const origin = "https://kalyanhospital.com";
+
+  interface LlmsPageItem {
+    route: string;
+    url: string;
+    title: string;
+    description: string;
+    isBlog: boolean;
+    isCustom: boolean;
+  }
+
+  let items: LlmsPageItem[] = [];
+
+  if (isMysqlConfigured()) {
+    try {
+      await ensureSchemaUpgrades();
+      interface LlmsRow extends RowDataPacket {
+        route: string;
+        url: string;
+        title: string | null;
+        description: string | null;
+        is_blog: number;
+        is_custom: number;
+      }
+      const rows = await dbQuery<LlmsRow[]>(
+        `SELECT route, url, title, description, is_blog, is_custom
+         FROM pages
+         WHERE status = 200 AND in_sitemap = 1 AND route NOT LIKE '%?%'
+         ORDER BY is_custom DESC, id ASC`
+      );
+      items = rows.map((r) => ({
+        route: r.route,
+        url: r.url || `${origin}${r.route}`,
+        title: (r.title || r.route).replace(/\s+/g, " ").trim(),
+        description: (r.description || "").replace(/\s+/g, " ").trim(),
+        isBlog: Boolean(r.is_blog),
+        isCustom: Boolean(r.is_custom),
+      }));
+    } catch (err) {
+      console.warn(
+        "[site-data] MySQL buildDynamicLlmsTxt failed, falling back to JSON:",
+        (err as Error).message
+      );
+    }
+  }
+
+  if (items.length === 0) {
+    items = getFallbackIndex()
+      .filter((p) => p.status === 200 && p.inSitemap && !p.route.includes("?"))
+      .sort((a, b) => {
+        if (a.isCustom && !b.isCustom) return -1;
+        if (!a.isCustom && b.isCustom) return 1;
+        return a.route.localeCompare(b.route);
+      })
+      .map((p) => ({
+        route: p.route,
+        url: p.url || `${origin}${p.route}`,
+        title: (p.title || p.h1 || p.route).replace(/\s+/g, " ").trim(),
+        description: (p.description || "").replace(/\s+/g, " ").trim(),
+        isBlog: Boolean(p.isBlog) || Boolean(p.jsonLdTypes?.includes("MedicalWebPage")),
+        isCustom: Boolean(p.isCustom),
+      }));
+  }
+
+  const coreSet = new Set([
+    "/",
+    "/about-hospital/",
+    "/appointment/",
+    "/contact-us/",
+    "/our-team/",
+    "/facilities/",
+    "/equipment/",
+    "/clinic-tour/",
+    "/testimonials/",
+    "/video-gallery/",
+    "/press-release/",
+    "/insurance/",
+    "/max-bupa-cashless-insurance/",
+    "/faqs/",
+    "/careers/",
+    "/camp/",
+    "/secure-your-camp/",
+    "/get-a-free-quote/",
+    "/knee-health-calculator/",
+    "/knee-health-assessment/",
+    "/blog/",
+  ]);
+
+  const corePages: LlmsPageItem[] = [];
+  const doctors: LlmsPageItem[] = [];
+  const services: LlmsPageItem[] = [];
+  const blogs: LlmsPageItem[] = [];
+
+  for (const item of items) {
+    if (coreSet.has(item.route)) corePages.push(item);
+    else if (item.route.startsWith("/dr-")) doctors.push(item);
+    else if (item.isBlog) blogs.push(item);
+    else services.push(item);
+  }
+
+  const formatLine = (p: LlmsPageItem) =>
+    p.description ? `- [${p.title}](${p.url}): ${p.description}` : `- [${p.title}](${p.url})`;
+
+  const lines: string[] = [
+    "# Kalyan Hospital",
+    "",
+    "> NABH-accredited super-specialty orthopaedic hospital in Ludhiana, Punjab, India specializing in robotic knee replacement, total joint replacement, and endoscopic spine surgery.",
+    "",
+    "## Hospital Overview",
+    "- **Location:** Div. No. 3 Chowk, Samrala Road, Ludhiana, Punjab 141008, India",
+    "- **24/7 Helpline:** +91-99150-48877",
+    "- **Emergency:** +91-99151-48877",
+    "- **Email:** kalyanhospitalhelpline@gmail.com",
+    "- **Sitemap:** https://kalyanhospital.com/sitemap.xml",
+    "- **Robots:** https://kalyanhospital.com/robots.txt",
+    "",
+    "## Core Pages",
+    ...corePages.map(formatLine),
+    "",
+    "## Doctors & Specialists",
+    ...doctors.map(formatLine),
+    "",
+    "## Treatments, Procedures & Regional Services",
+    ...services.map(formatLine),
+    "",
+    "## Health Blog Articles",
+    ...blogs.map(formatLine),
+    "",
+  ];
+
+  return lines.join("\n");
+}
+
+export async function getLlmsTxtContent(): Promise<string> {
+  const globals = await getSiteGlobals();
+  if (globals.llmsTxt && globals.llmsTxt.trim()) {
+    return globals.llmsTxt;
+  }
+  return buildDynamicLlmsTxt();
+}

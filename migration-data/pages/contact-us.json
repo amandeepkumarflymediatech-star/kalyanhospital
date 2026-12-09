@@ -1,0 +1,508 @@
+{
+  "url": "https://kalyanhospital.com/contact-us/",
+  "finalUrl": "https://kalyanhospital.com/contact-us/",
+  "slug": "contact-us",
+  "route": "/contact-us/",
+  "status": 200,
+  "redirected": false,
+  "sitemap": {
+    "inSitemap": true,
+    "lastmod": "2026-11-18",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Contact Us - Kalyan Hospital",
+    "description": "Fill the simple form to contact us.",
+    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, contact us",
+    "robots": "index, follow",
+    "canonical": "https://kalyanhospital.com/contact-us/",
+    "openGraph": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Contact Us - Kalyan Hospital",
+      "description": "Fill the simple form to contact us.",
+      "url": "https://kalyanhospital.com/contact-us/",
+      "site_name": "Kalyan Hospital",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:type": "image/png",
+      "image:alt": "Kalyan Hospital"
+    },
+    "twitter": {
+      "card": "summary",
+      "title": "Contact Us - Kalyan Hospital",
+      "description": "Fill the simple form to contact us.",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": "X-UA-Compatible",
+        "content": "ie=edge"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Hospital",
+        "@id": "https://kalyanhospital.com/#hospital",
+        "name": "Kalyan Hospital",
+        "alternateName": "Kalyan Hospital Ludhiana",
+        "description": "Premier NABH accredited orthopedic hospital in Ludhiana specializing in robotic knee replacement and endoscopic spine surgery.",
+        "url": "https://kalyanhospital.com/",
+        "logo": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "image": "https://kalyanhospital.com/assets/images/about/about-hospital-building.jpg",
+        "telephone": "+91-99150-48877",
+        "emergencyTelephone": "+91-99151-48877",
+        "email": "kalyanhospitalhelpline@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Div. No. 3 Chowk, Samrala Road, Ludhiana",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141008",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.9084,
+          "longitude": 75.8573
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "22:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/kalyanhospitalludhiana/",
+          "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+          "https://www.instagram.com/kalyan__hospital/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Hospital",
+        "name": "Kalyan Hospital Ludhiana",
+        "image": "https://kalyan.codetest.store/assets/images/logo/kalyan-logo.png",
+        "url": "https://kalyan.codetest.store",
+        "telephone": "+91-98889-70000",
+        "email": "info@kalyanhospital.com",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "B-6/1153, Taj Ganj, Div. No. 3 Chowk, Samrala Road",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141008",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.8758,
+          "longitude": 75.8777
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ]
+      }
+    ]
+  },
+  "content": {
+    "h1": [
+      "Get in Touch With Kalyan Hospital"
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Get in Touch With Kalyan Hospital"
+      },
+      {
+        "tag": "h3",
+        "text": "Hospital Location"
+      },
+      {
+        "tag": "h3",
+        "text": "Doctor Consultation Timings"
+      },
+      {
+        "tag": "h2",
+        "text": "Send Us a Direct Message"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Contact Us",
+        "href": null
+      }
+    ],
+    "cleanText": "24/7 Emergency & Orthopedic Care\n\nGet in Touch With Kalyan Hospital\n\nWe are here to assist you with OPD appointments, second opinions on joint & spine surgery, emergency trauma care, and diagnostic inquiries.\n\nHome\n\nHome\n\nContact Us\n\n24/7 Emergency\n\n+91-99151-48877 \n\nWhatsApp Desk\n\nChat on WhatsApp\n\nOPD Helpline\n\n+91 99150-48877\n\nEmail Support\n\nkalyanhospitalhelpline@gmail.com \n\nHospital Location\n\nKalyan Hospital\n\nB-6/1153, Taj Ganj, Div. No. 3 Chowk, Samrala Road, Ludhiana - 141008, Punjab, India.\n\nGet Directions\n\nBook Consultation\n\nDoctor Consultation Timings\n\nMonday – Saturday (Morning):\n10:00 AM – 02:00 PM\n\nMonday – Saturday (Evening):\n05:00 PM – 08:00 PM\n\nSunday & Emergency:\n24 Hours Open (Emergency Care)\n\nSend Us a Direct Message\n\nFill out the quick form below. Our clinical care team will contact you within 15–30 minutes during OPD hours.\n\nLeave this blank\n\nFull Name *\n\nPhone Number *\n\nEmail Address\n\nConsultation Subject / Department *\n\nRobotic Knee Replacement Inquiry\nEndoscopic Spine Surgery Inquiry\nGeneral Joint Pain / Orthopedic OPD\nSecond Opinion on Recommended Surgery\nMRI / CT Scan / Diagnostic Test\nCashless Insurance / TPA Query\nOther Medical Query\n\nYour Health Concern or Message *\n\nSubmit Message to Hospital\n\nYour medical details are 100% confidential under hospital privacy protocols.",
+    "wordCount": 197,
+    "mainHtml": "\n\n<style>\n    /* Modern 2026 Contact Us Styles */\n    .contact-hero {\n        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);\n        color: #ffffff;\n        padding: 56px 0 44px;\n        position: relative;\n        overflow: hidden;\n    }\n    .contact-hero::after {\n        content: '';\n        position: absolute;\n        top: -50%;\n        right: -10%;\n        width: 500px;\n        height: 500px;\n        background: radial-gradient(circle, rgba(220,38,38,0.2) 0%, rgba(220,38,38,0) 70%);\n        pointer-events: none;\n    }\n    .contact-card {\n        background: #ffffff;\n        border: 1px solid #e2e8f0;\n        border-radius: 16px;\n        padding: 22px 18px 22px 22px;\n        box-shadow: 0 4px 12px rgba(0,0,0,0.03);\n        transition: transform 0.2s, box-shadow 0.2s;\n        min-width: 0;\n        position: relative;\n        overflow: hidden;\n    }\n    .contact-card:hover {\n        box-shadow: 0 10px 25px rgba(0,0,0,0.07);\n        transform: translateY(-2px);\n    }\n    .contact-card a {\n        word-break: break-word;\n        overflow-wrap: anywhere;\n    }\n    .contact-icon-bubble {\n        width: 48px;\n        height: 48px;\n        border-radius: 12px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        font-size: 1.35rem;\n        flex-shrink: 0;\n    }\n    .form-box-modern {\n        background: #ffffff;\n        border-radius: 20px;\n        border: 1px solid #e2e8f0;\n        padding: 36px;\n        box-shadow: 0 20px 40px -15px rgba(15,23,42,0.08);\n    }\n    .form-group-modern {\n        margin-bottom: 20px;\n    }\n    .form-label-modern {\n        display: block;\n        font-size: 0.88rem;\n        font-weight: 700;\n        color: #0f172a;\n        margin-bottom: 6px;\n    }\n    .form-input-modern {\n        width: 100%;\n        padding: 12px 16px;\n        border-radius: 10px;\n        border: 1.5px solid #cbd5e1;\n        font-size: 0.95rem;\n        color: #0f172a;\n        transition: all 0.2s;\n        box-sizing: border-box;\n    }\n    .form-input-modern:focus {\n        outline: none;\n        border-color: #dc2626;\n        box-shadow: 0 0 0 4px rgba(220,38,38,0.12);\n    }\n\n    /* Buttons Styling & Elevation (Guaranteed Across All Frameworks) */\n    .btn {\n        display: inline-flex !important;\n        align-items: center !important;\n        justify-content: center !important;\n        gap: 8px !important;\n        padding: 11px 22px !important;\n        font-family: 'Montserrat', sans-serif !important;\n        font-size: 0.92rem !important;\n        font-weight: 700 !important;\n        border-radius: 10px !important;\n        cursor: pointer !important;\n        text-decoration: none !important;\n        transition: all 0.2s ease !important;\n        line-height: 1.2 !important;\n        box-sizing: border-box !important;\n    }\n    .btn-primary {\n        background-color: #db261d !important;\n        color: #ffffff !important;\n        border: 1.5px solid #db261d !important;\n        box-shadow: 0 4px 14px rgba(219, 38, 29, 0.3) !important;\n    }\n    .btn-primary:hover {\n        background-color: #b91c1c !important;\n        border-color: #b91c1c !important;\n        color: #ffffff !important;\n        transform: translateY(-2px) !important;\n        box-shadow: 0 6px 20px rgba(219, 38, 29, 0.45) !important;\n    }\n    .btn-outline {\n        background-color: #ffffff !important;\n        color: #0f172a !important;\n        border: 1.5px solid #cbd5e1 !important;\n        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04) !important;\n    }\n    .btn-outline:hover {\n        background-color: #f8fafc !important;\n        border-color: #94a3b8 !important;\n        color: #db261d !important;\n        transform: translateY(-2px) !important;\n    }\n    .btn-contact-submit {\n        width: 100% !important;\n        justify-content: center !important;\n        padding: 15px 24px !important;\n        font-size: 1.05rem !important;\n        font-weight: 700 !important;\n        border-radius: 10px !important;\n        border: none !important;\n    }\n\n    /* Layout Responsive Grid */\n    .contact-main-grid {\n        display: grid;\n        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.25fr);\n        gap: 40px;\n        align-items: start;\n    }\n    .contact-form-row {\n        display: grid;\n        grid-template-columns: 1fr 1fr;\n        gap: 16px;\n    }\n\n    @media (max-width: 900px) {\n        .contact-main-grid {\n            grid-template-columns: 1fr !important;\n            gap: 32px !important;\n        }\n    }\n    @media (max-width: 575px) {\n        .contact-form-row {\n            grid-template-columns: 1fr !important;\n            gap: 12px !important;\n        }\n        .form-box-modern {\n            padding: 24px 18px !important;\n        }\n    }\n</style>\n\n\n\n<!-- Hero Banner -->\n<section class=\"contact-hero\">\n    <div class=\"container\" style=\"position:relative; z-index:2;\">\n        <div style=\"display:inline-flex; align-items:center; gap:8px; background:rgba(239,68,68,0.2); border:1px solid rgba(239,68,68,0.4); padding:6px 14px; border-radius:30px; font-size:0.82rem; font-weight:700; color:#fca5a5; margin-bottom:14px;\">\n            <i class=\"fa-solid fa-hospital\"></i> 24/7 Emergency &amp; Orthopedic Care\n        </div>\n        <h1 style=\"font-size:2.4rem; font-weight:800; line-height:1.2; margin-bottom:12px; color:#ffffff;\">\n            Get in Touch With Kalyan Hospital\n        </h1>\n        <p style=\"color:#94a3b8; font-size:16px; max-width:640px; margin:0; line-height:1.6; font-family:'Open Sans', sans-serif;\">\n            We are here to assist you with OPD appointments, second opinions on joint &amp; spine surgery, emergency trauma care, and diagnostic inquiries.\n        </p>\n    </div>\n</section>\n\n<!-- Breadcrumbs -->\n<nav class=\"breadcrumbs-nav\" aria-label=\"Breadcrumb\"><div class=\"container\"><ol class=\"breadcrumbs-list\"><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item active\" aria-current=\"page\">Contact Us</li></ol></div></nav>\n<!-- Main Contact Section -->\n<div class=\"container section\" style=\"padding-top:40px;\">\n    <!-- 4 Quick-Action Help Cards -->\n    <div style=\"display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px; margin-bottom:48px;\">\n        <!-- Emergency -->\n        <div class=\"contact-card\" style=\"padding-left:22px;\">\n            <span style=\"position:absolute; top:0; left:0; bottom:0; width:5px; background:#ef4444; pointer-events:none;\"></span>\n            <div style=\"display:flex; align-items:center; gap:14px; min-width:0;\">\n                <div class=\"contact-icon-bubble\" style=\"background:#fef2f2; color:#ef4444;\">\n                    <i class=\"fa-solid fa-truck-medical\"></i>\n                </div>\n                <div style=\"min-width:0; flex:1;\">\n                    <div style=\"font-size:0.75rem; text-transform:uppercase; font-weight:800; color:#ef4444; letter-spacing:0.5px; margin-bottom:2px;\">24/7 Emergency</div>\n                    <a href=\"tel:+919915148877\" style=\"font-size:1.05rem; font-weight:800; color:#0f172a; text-decoration:none; display:block; word-break:break-word;\">\n                        +91-99151-48877                    </a>\n                </div>\n            </div>\n        </div>\n\n        <!-- WhatsApp -->\n        <div class=\"contact-card\" style=\"padding-left:22px;\">\n            <span style=\"position:absolute; top:0; left:0; bottom:0; width:5px; background:#10b981; pointer-events:none;\"></span>\n            <div style=\"display:flex; align-items:center; gap:14px; min-width:0;\">\n                <div class=\"contact-icon-bubble\" style=\"background:#ecfdf5; color:#10b981;\">\n                    <i class=\"fa-brands fa-whatsapp\"></i>\n                </div>\n                <div style=\"min-width:0; flex:1;\">\n                    <div style=\"font-size:0.75rem; text-transform:uppercase; font-weight:800; color:#10b981; letter-spacing:0.5px; margin-bottom:2px;\">WhatsApp Desk</div>\n                    <a href=\"https://wa.me/919915048877\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-size:1.05rem; font-weight:800; color:#0f172a; text-decoration:none; display:block; word-break:break-word;\">\n                        Chat on WhatsApp\n                    </a>\n                </div>\n            </div>\n        </div>\n\n        <!-- OPD / Appointments -->\n        <div class=\"contact-card\" style=\"padding-left:22px;\">\n            <span style=\"position:absolute; top:0; left:0; bottom:0; width:5px; background:#3b82f6; pointer-events:none;\"></span>\n            <div style=\"display:flex; align-items:center; gap:14px; min-width:0;\">\n                <div class=\"contact-icon-bubble\" style=\"background:#eff6ff; color:#3b82f6;\">\n                    <i class=\"fa-solid fa-calendar-check\"></i>\n                </div>\n                <div style=\"min-width:0; flex:1;\">\n                    <div style=\"font-size:0.75rem; text-transform:uppercase; font-weight:800; color:#3b82f6; letter-spacing:0.5px; margin-bottom:2px;\">OPD Helpline</div>\n                    <a href=\"tel:+919915048877\" style=\"font-size:1.05rem; font-weight:800; color:#0f172a; text-decoration:none; display:block; word-break:break-word;\">\n                        +91 99150-48877\n                    </a>\n                </div>\n            </div>\n        </div>\n\n        <!-- Email Desk -->\n        <div class=\"contact-card\" style=\"padding-left:22px;\">\n            <span style=\"position:absolute; top:0; left:0; bottom:0; width:5px; background:#8b5cf6; pointer-events:none;\"></span>\n            <div style=\"display:flex; align-items:center; gap:14px; min-width:0;\">\n                <div class=\"contact-icon-bubble\" style=\"background:#f5f3ff; color:#8b5cf6;\">\n                    <i class=\"fa-solid fa-envelope\"></i>\n                </div>\n                <div style=\"min-width:0; flex:1;\">\n                    <div style=\"font-size:0.75rem; text-transform:uppercase; font-weight:800; color:#8b5cf6; letter-spacing:0.5px; margin-bottom:2px;\">Email Support</div>\n                    <a href=\"mailto:kalyanhospitalhelpline@gmail.com\" title=\"kalyanhospitalhelpline@gmail.com\" style=\"font-size:0.84rem; font-weight:700; color:#0f172a; text-decoration:none; display:block; word-break:break-all; overflow-wrap:anywhere; line-height:1.35;\">\n                        kalyanhospitalhelpline@gmail.com                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <!-- 2 Column Layout: Details on Left, Form on Right -->\n    <div class=\"contact-main-grid\">\n        <!-- Left: Hospital Info, Timings & Map -->\n        <div>\n            <!-- Address Card -->\n            <div class=\"contact-card\" style=\"margin-bottom:24px;\">\n                <h3 style=\"font-size:1.15rem; font-weight:800; color:#0f172a; margin-bottom:14px; display:flex; align-items:center; gap:10px;\">\n                    <i class=\"fa-solid fa-location-dot\" style=\"color:#dc2626;\"></i> Hospital Location\n                </h3>\n                <p style=\"font-size:0.95rem; color:#475569; line-height:1.6; margin-bottom:16px;\">\n                    <strong style=\"color:#0f172a; font-size:1.05rem;\">Kalyan Hospital</strong><br>\n                    B-6/1153, Taj Ganj, Div. No. 3 Chowk, Samrala Road, Ludhiana - 141008, Punjab, India.\n                </p>\n                <div style=\"display:flex; gap:12px; flex-wrap:wrap;\">\n                    <a href=\"https://maps.google.com/?q=B-6/1153,+Taj+Ganj,+Div.+no.+3+Chowk,+Samrala+Road,+Ludhiana\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-outline\">\n                        <i class=\"fa-solid fa-diamond-turn-right\"></i> Get Directions\n                    </a>\n                    <a href=\"/appointment/\" class=\"btn btn-primary\">\n                        <i class=\"fa-solid fa-calendar-plus\"></i> Book Consultation\n                    </a>\n                </div>\n            </div>\n\n            <!-- OPD Timings Card -->\n            <div class=\"contact-card\" style=\"margin-bottom:24px;\">\n                <h3 style=\"font-size:1.15rem; font-weight:800; color:#0f172a; margin-bottom:14px; display:flex; align-items:center; gap:10px;\">\n                    <i class=\"fa-solid fa-clock\" style=\"color:#059669;\"></i> Doctor Consultation Timings\n                </h3>\n                <div style=\"display:flex; flex-direction:column; gap:10px; font-size:0.9rem;\">\n                    <div style=\"display:flex; justify-content:space-between; padding-bottom:8px; border-bottom:1px dashed #e2e8f0;\">\n                        <span style=\"color:#64748b; font-weight:600;\">Monday – Saturday (Morning):</span>\n                        <span style=\"color:#0f172a; font-weight:700;\">10:00 AM – 02:00 PM</span>\n                    </div>\n                    <div style=\"display:flex; justify-content:space-between; padding-bottom:8px; border-bottom:1px dashed #e2e8f0;\">\n                        <span style=\"color:#64748b; font-weight:600;\">Monday – Saturday (Evening):</span>\n                        <span style=\"color:#0f172a; font-weight:700;\">05:00 PM – 08:00 PM</span>\n                    </div>\n                    <div style=\"display:flex; justify-content:space-between; padding-bottom:4px;\">\n                        <span style=\"color:#64748b; font-weight:600;\">Sunday &amp; Emergency:</span>\n                        <span style=\"color:#dc2626; font-weight:700;\">24 Hours Open (Emergency Care)</span>\n                    </div>\n                </div>\n            </div>\n\n            <!-- Interactive Map Embed -->\n            <div style=\"border-radius:16px; overflow:hidden; border:1px solid #e2e8f0; height:320px; box-shadow:0 4px 14px rgba(0,0,0,0.06); margin-top:20px;\">\n                <iframe src=\"https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d438201.1584828031!2d75.86199!3d30.90214!3m2!1i1024!2i768!4f13.1!2m1!1sB-6%2F1153%2C%20Taj%20Ganj%2C%20Div.%20no.%203%20Chowk%2C%20Samrala%20Road%2C%20Ludhiana-141008%20India!5e0!3m2!1sen!2sus!4v1794305933566!5m2!1sen!2sus\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Kalyan Hospital Location Map\">\n                </iframe>\n            </div>\n        </div>\n\n        <!-- Right: Modern Contact Form -->\n        <div class=\"form-box-modern\">\n            <h2 style=\"font-size:1.5rem; font-weight:800; color:#0f172a; margin-bottom:8px;\">\n                Send Us a Direct Message\n            </h2>\n            <p style=\"font-size:0.9rem; color:#64748b; margin-bottom:24px; line-height:1.5;\">\n                Fill out the quick form below. Our clinical care team will contact you within 15–30 minutes during OPD hours.\n            </p>\n\n            \n            <form method=\"POST\" action=\"\">\n                <div style=\"display:none !important; position:absolute; left:-9999px; width:0; height:0; overflow:hidden;\" aria-hidden=\"true\"><label for=\"website_url\">Leave this blank</label><input type=\"text\" id=\"website_url\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" value=\"\"><input type=\"hidden\" name=\"form_time\" value=\"1796791344\"></div>                <div class=\"form-group-modern\">\n                    <label class=\"form-label-modern\" for=\"c_name\">Full Name *</label>\n                    <input type=\"text\" id=\"c_name\" name=\"name\" class=\"form-input-modern\" placeholder=\"e.g. Gurpreet Singh\" required=\"\">\n                </div>\n\n                <div class=\"contact-form-row\">\n                    <div class=\"form-group-modern\">\n                        <label class=\"form-label-modern\" for=\"c_phone\">Phone Number *</label>\n                        <input type=\"tel\" id=\"c_phone\" name=\"phone\" class=\"form-input-modern\" placeholder=\"+91 98XXX-XXXXX\" required=\"\">\n                    </div>\n\n                    <div class=\"form-group-modern\">\n                        <label class=\"form-label-modern\" for=\"c_email\">Email Address</label>\n                        <input type=\"email\" id=\"c_email\" name=\"email\" class=\"form-input-modern\" placeholder=\"name@example.com\">\n                    </div>\n                </div>\n\n                <div class=\"form-group-modern\">\n                    <label class=\"form-label-modern\" for=\"c_subject\">Consultation Subject / Department *</label>\n                    <select id=\"c_subject\" name=\"subject\" class=\"form-input-modern\">\n                        <option value=\"Robotic Knee Replacement Inquiry\">Robotic Knee Replacement Inquiry</option>\n                        <option value=\"Endoscopic Spine Surgery Inquiry\">Endoscopic Spine Surgery Inquiry</option>\n                        <option value=\"General Joint Pain / Orthopedic OPD\">General Joint Pain / Orthopedic OPD</option>\n                        <option value=\"Second Opinion On Surgery\">Second Opinion on Recommended Surgery</option>\n                        <option value=\"MRI / CT Scan / Diagnostic Test\">MRI / CT Scan / Diagnostic Test</option>\n                        <option value=\"Cashless Insurance / TPA Query\">Cashless Insurance / TPA Query</option>\n                        <option value=\"Other Medical Query\">Other Medical Query</option>\n                    </select>\n                </div>\n\n                <div class=\"form-group-modern\">\n                    <label class=\"form-label-modern\" for=\"c_message\">Your Health Concern or Message *</label>\n                    <textarea id=\"c_message\" name=\"message\" rows=\"4\" class=\"form-input-modern\" placeholder=\"Briefly describe your symptoms, previous treatments, or appointment query...\" required=\"\"></textarea>\n                </div>\n\n                <button type=\"submit\" class=\"btn btn-primary btn-contact-submit\">\n                    <i class=\"fa-solid fa-paper-plane\"></i> Submit Message to Hospital\n                </button>\n\n                <p style=\"font-size:0.78rem; color:#94a3b8; text-align:center; margin-top:12px; margin-bottom:0;\">\n                    <i class=\"fa-solid fa-shield-halved\"></i> Your medical details are 100% confidential under hospital privacy protocols.\n                </p>\n            </form>\n        </div>\n    </div>\n</div>\n\n<!-- Schema.org MedicalBusiness JSON-LD -->\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Hospital\",\n  \"name\": \"Kalyan Hospital Ludhiana\",\n  \"image\": \"https://kalyan.codetest.store/assets/images/logo/kalyan-logo.png\",\n  \"url\": \"https://kalyan.codetest.store\",\n  \"telephone\": \"+91-98889-70000\",\n  \"email\": \"info@kalyanhospital.com\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"B-6/1153, Taj Ganj, Div. No. 3 Chowk, Samrala Road\",\n    \"addressLocality\": \"Ludhiana\",\n    \"addressRegion\": \"Punjab\",\n    \"postalCode\": \"141008\",\n    \"addressCountry\": \"IN\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 30.8758,\n    \"longitude\": 75.8777\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\"Monday\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\", \"Saturday\"],\n      \"opens\": \"10:00\",\n      \"closes\": \"20:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Sunday\",\n      \"opens\": \"00:00\",\n      \"closes\": \"23:59\"\n    }\n  ]\n}\n</script>\n\n",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "contact-hero",
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Get in Touch With Kalyan Hospital"
+          }
+        ],
+        "text": "24/7 Emergency & Orthopedic Care\n\nGet in Touch With Kalyan Hospital\n\nWe are here to assist you with OPD appointments, second opinions on joint & spine surgery, emergency trauma care, and diagnostic inquiries.",
+        "html": "<section class=\"contact-hero\">\n    <div class=\"container\" style=\"position:relative; z-index:2;\">\n        <div style=\"display:inline-flex; align-items:center; gap:8px; background:rgba(239,68,68,0.2); border:1px solid rgba(239,68,68,0.4); padding:6px 14px; border-radius:30px; font-size:0.82rem; font-weight:700; color:#fca5a5; margin-bottom:14px;\">\n            <i class=\"fa-solid fa-hospital\"></i> 24/7 Emergency &amp; Orthopedic Care\n        </div>\n        <h1 style=\"font-size:2.4rem; font-weight:800; line-height:1.2; margin-bottom:12px; color:#ffffff;\">\n            Get in Touch With Kalyan Hospital\n        </h1>\n        <p style=\"color:#94a3b8; font-size:16px; max-width:640px; margin:0; line-height:1.6; font-family:'Open Sans', sans-serif;\">\n            We are here to assist you with OPD appointments, second opinions on joint &amp; spine surgery, emergency trauma care, and diagnostic inquiries.\n        </p>\n    </div>\n</section>"
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": null,
+        "className": "container section",
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "Hospital Location"
+          },
+          {
+            "tag": "h3",
+            "text": "Doctor Consultation Timings"
+          },
+          {
+            "tag": "h2",
+            "text": "Send Us a Direct Message"
+          }
+        ],
+        "text": "24/7 Emergency\n\n+91-99151-48877 \n\nWhatsApp Desk\n\nChat on WhatsApp\n\nOPD Helpline\n\n+91 99150-48877\n\nEmail Support\n\nkalyanhospitalhelpline@gmail.com \n\nHospital Location\n\nKalyan Hospital\n\nB-6/1153, Taj Ganj, Div. No. 3 Chowk, Samrala Road, Ludhiana - 141008, Punjab, India.\n\nGet Directions\n\nBook Consultation\n\nDoctor Consultation Timings\n\nMonday – Saturday (Morning):\n10:00 AM – 02:00 PM\n\nMonday – Saturday (Evening):\n05:00 PM – 08:00 PM\n\nSunday & Emergency:\n24 Hours Open (Emergency Care)\n\nSend Us a Direct Message\n\nFill out the quick form below. Our clinical care team will contact you within 15–30 minutes during OPD hours.\n\nLeave this blank\n\nFull Name *\n\nPhone Number *\n\nEmail Address\n\nConsultation Subject / Department *\n\nRobotic Knee Replacement Inquiry\nEndoscopic Spine Surgery Inquiry\nGeneral Joint Pain / Orthopedic OPD\nSecond Opinion on Recommended Surgery\nMRI / CT Scan / Diagnostic Test\nCashless Insurance / TPA Query\nOther Medical Query\n\nYour Health Concern or Message *\n\nSubmit Message to Hospital\n\nYour medical details are 100% confidential under hospital privacy protocols.",
+        "html": "<div class=\"container section\" style=\"padding-top:40px;\">\n    <!-- 4 Quick-Action Help Cards -->\n    <div style=\"display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px; margin-bottom:48px;\">\n        <!-- Emergency -->\n        <div class=\"contact-card\" style=\"padding-left:22px;\">\n            <span style=\"position:absolute; top:0; left:0; bottom:0; width:5px; background:#ef4444; pointer-events:none;\"></span>\n            <div style=\"display:flex; align-items:center; gap:14px; min-width:0;\">\n                <div class=\"contact-icon-bubble\" style=\"background:#fef2f2; color:#ef4444;\">\n                    <i class=\"fa-solid fa-truck-medical\"></i>\n                </div>\n                <div style=\"min-width:0; flex:1;\">\n                    <div style=\"font-size:0.75rem; text-transform:uppercase; font-weight:800; color:#ef4444; letter-spacing:0.5px; margin-bottom:2px;\">24/7 Emergency</div>\n                    <a href=\"tel:+919915148877\" style=\"font-size:1.05rem; font-weight:800; color:#0f172a; text-decoration:none; display:block; word-break:break-word;\">\n                        +91-99151-48877                    </a>\n                </div>\n            </div>\n        </div>\n\n        <!-- WhatsApp -->\n        <div class=\"contact-card\" style=\"padding-left:22px;\">\n            <span style=\"position:absolute; top:0; left:0; bottom:0; width:5px; background:#10b981; pointer-events:none;\"></span>\n            <div style=\"display:flex; align-items:center; gap:14px; min-width:0;\">\n                <div class=\"contact-icon-bubble\" style=\"background:#ecfdf5; color:#10b981;\">\n                    <i class=\"fa-brands fa-whatsapp\"></i>\n                </div>\n                <div style=\"min-width:0; flex:1;\">\n                    <div style=\"font-size:0.75rem; text-transform:uppercase; font-weight:800; color:#10b981; letter-spacing:0.5px; margin-bottom:2px;\">WhatsApp Desk</div>\n                    <a href=\"https://wa.me/919915048877\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-size:1.05rem; font-weight:800; color:#0f172a; text-decoration:none; display:block; word-break:break-word;\">\n                        Chat on WhatsApp\n                    </a>\n                </div>\n            </div>\n        </div>\n\n        <!-- OPD / Appointments -->\n        <div class=\"contact-card\" style=\"padding-left:22px;\">\n            <span style=\"position:absolute; top:0; left:0; bottom:0; width:5px; background:#3b82f6; pointer-events:none;\"></span>\n            <div style=\"display:flex; align-items:center; gap:14px; min-width:0;\">\n                <div class=\"contact-icon-bubble\" style=\"background:#eff6ff; color:#3b82f6;\">\n                    <i class=\"fa-solid fa-calendar-check\"></i>\n                </div>\n                <div style=\"min-width:0; flex:1;\">\n                    <div style=\"font-size:0.75rem; text-transform:uppercase; font-weight:800; color:#3b82f6; letter-spacing:0.5px; margin-bottom:2px;\">OPD Helpline</div>\n                    <a href=\"tel:+919915048877\" style=\"font-size:1.05rem; font-weight:800; color:#0f172a; text-decoration:none; display:block; word-break:break-word;\">\n                        +91 99150-48877\n                    </a>\n                </div>\n            </div>\n        </div>\n\n        <!-- Email Desk -->\n        <div class=\"contact-card\" style=\"padding-left:22px;\">\n            <span style=\"position:absolute; top:0; left:0; bottom:0; width:5px; background:#8b5cf6; pointer-events:none;\"></span>\n            <div style=\"display:flex; align-items:center; gap:14px; min-width:0;\">\n                <div class=\"contact-icon-bubble\" style=\"background:#f5f3ff; color:#8b5cf6;\">\n                    <i class=\"fa-solid fa-envelope\"></i>\n                </div>\n                <div style=\"min-width:0; flex:1;\">\n                    <div style=\"font-size:0.75rem; text-transform:uppercase; font-weight:800; color:#8b5cf6; letter-spacing:0.5px; margin-bottom:2px;\">Email Support</div>\n                    <a href=\"mailto:kalyanhospitalhelpline@gmail.com\" title=\"kalyanhospitalhelpline@gmail.com\" style=\"font-size:0.84rem; font-weight:700; color:#0f172a; text-decoration:none; display:block; word-break:break-all; overflow-wrap:anywhere; line-height:1.35;\">\n                        kalyanhospitalhelpline@gmail.com                    </a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <!-- 2 Column Layout: Details on Left, Form on Right -->\n    <div class=\"contact-main-grid\">\n        <!-- Left: Hospital Info, Timings & Map -->\n        <div>\n            <!-- Address Card -->\n            <div class=\"contact-card\" style=\"margin-bottom:24px;\">\n                <h3 style=\"font-size:1.15rem; font-weight:800; color:#0f172a; margin-bottom:14px; display:flex; align-items:center; gap:10px;\">\n                    <i class=\"fa-solid fa-location-dot\" style=\"color:#dc2626;\"></i> Hospital Location\n                </h3>\n                <p style=\"font-size:0.95rem; color:#475569; line-height:1.6; margin-bottom:16px;\">\n                    <strong style=\"color:#0f172a; font-size:1.05rem;\">Kalyan Hospital</strong><br>\n                    B-6/1153, Taj Ganj, Div. No. 3 Chowk, Samrala Road, Ludhiana - 141008, Punjab, India.\n                </p>\n                <div style=\"display:flex; gap:12px; flex-wrap:wrap;\">\n                    <a href=\"https://maps.google.com/?q=B-6/1153,+Taj+Ganj,+Div.+no.+3+Chowk,+Samrala+Road,+Ludhiana\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-outline\">\n                        <i class=\"fa-solid fa-diamond-turn-right\"></i> Get Directions\n                    </a>\n                    <a href=\"/appointment/\" class=\"btn btn-primary\">\n                        <i class=\"fa-solid fa-calendar-plus\"></i> Book Consultation\n                    </a>\n                </div>\n            </div>\n\n            <!-- OPD Timings Card -->\n            <div class=\"contact-card\" style=\"margin-bottom:24px;\">\n                <h3 style=\"font-size:1.15rem; font-weight:800; color:#0f172a; margin-bottom:14px; display:flex; align-items:center; gap:10px;\">\n                    <i class=\"fa-solid fa-clock\" style=\"color:#059669;\"></i> Doctor Consultation Timings\n                </h3>\n                <div style=\"display:flex; flex-direction:column; gap:10px; font-size:0.9rem;\">\n                    <div style=\"display:flex; justify-content:space-between; padding-bottom:8px; border-bottom:1px dashed #e2e8f0;\">\n                        <span style=\"color:#64748b; font-weight:600;\">Monday – Saturday (Morning):</span>\n                        <span style=\"color:#0f172a; font-weight:700;\">10:00 AM – 02:00 PM</span>\n                    </div>\n                    <div style=\"display:flex; justify-content:space-between; padding-bottom:8px; border-bottom:1px dashed #e2e8f0;\">\n                        <span style=\"color:#64748b; font-weight:600;\">Monday – Saturday (Evening):</span>\n                        <span style=\"color:#0f172a; font-weight:700;\">05:00 PM – 08:00 PM</span>\n                    </div>\n                    <div style=\"display:flex; justify-content:space-between; padding-bottom:4px;\">\n                        <span style=\"color:#64748b; font-weight:600;\">Sunday &amp; Emergency:</span>\n                        <span style=\"color:#dc2626; font-weight:700;\">24 Hours Open (Emergency Care)</span>\n                    </div>\n                </div>\n            </div>\n\n            <!-- Interactive Map Embed -->\n            <div style=\"border-radius:16px; overflow:hidden; border:1px solid #e2e8f0; height:320px; box-shadow:0 4px 14px rgba(0,0,0,0.06); margin-top:20px;\">\n                <iframe src=\"https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d438201.1584828031!2d75.86199!3d30.90214!3m2!1i1024!2i768!4f13.1!2m1!1sB-6%2F1153%2C%20Taj%20Ganj%2C%20Div.%20no.%203%20Chowk%2C%20Samrala%20Road%2C%20Ludhiana-141008%20India!5e0!3m2!1sen!2sus!4v1794305933566!5m2!1sen!2sus\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Kalyan Hospital Location Map\">\n                </iframe>\n            </div>\n        </div>\n\n        <!-- Right: Modern Contact Form -->\n        <div class=\"form-box-modern\">\n            <h2 style=\"font-size:1.5rem; font-weight:800; color:#0f172a; margin-bottom:8px;\">\n                Send Us a Direct Message\n            </h2>\n            <p style=\"font-size:0.9rem; color:#64748b; margin-bottom:24px; line-height:1.5;\">\n                Fill out the quick form below. Our clinical care team will contact you within 15–30 minutes during OPD hours.\n            </p>\n\n            \n            <form method=\"POST\" action=\"\">\n                <div style=\"display:none !important; position:absolute; left:-9999px; width:0; height:0; overflow:hidden;\" aria-hidden=\"true\"><label for=\"website_url\">Leave this blank</label><input type=\"text\" id=\"website_url\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" value=\"\"><input type=\"hidden\" name=\"form_time\" value=\"1796791344\"></div>                <div class=\"form-group-modern\">\n                    <label class=\"form-label-modern\" for=\"c_name\">Full Name *</label>\n                    <input type=\"text\" id=\"c_name\" name=\"name\" class=\"form-input-modern\" placeholder=\"e.g. Gurpreet Singh\" required=\"\">\n                </div>\n\n                <div class=\"contact-form-row\">\n                    <div class=\"form-group-modern\">\n                        <label class=\"form-label-modern\" for=\"c_phone\">Phone Number *</label>\n                        <input type=\"tel\" id=\"c_phone\" name=\"phone\" class=\"form-input-modern\" placeholder=\"+91 98XXX-XXXXX\" required=\"\">\n                    </div>\n\n                    <div class=\"form-group-modern\">\n                        <label class=\"form-label-modern\" for=\"c_email\">Email Address</label>\n                        <input type=\"email\" id=\"c_email\" name=\"email\" class=\"form-input-modern\" placeholder=\"name@example.com\">\n                    </div>\n                </div>\n\n                <div class=\"form-group-modern\">\n                    <label class=\"form-label-modern\" for=\"c_subject\">Consultation Subject / Department *</label>\n                    <select id=\"c_subject\" name=\"subject\" class=\"form-input-modern\">\n                        <option value=\"Robotic Knee Replacement Inquiry\">Robotic Knee Replacement Inquiry</option>\n                        <option value=\"Endoscopic Spine Surgery Inquiry\">Endoscopic Spine Surgery Inquiry</option>\n                        <option value=\"General Joint Pain / Orthopedic OPD\">General Joint Pain / Orthopedic OPD</option>\n                        <option value=\"Second Opinion On Surgery\">Second Opinion on Recommended Surgery</option>\n                        <option value=\"MRI / CT Scan / Diagnostic Test\">MRI / CT Scan / Diagnostic Test</option>\n                        <option value=\"Cashless Insurance / TPA Query\">Cashless Insurance / TPA Query</option>\n                        <option value=\"Other Medical Query\">Other Medical Query</option>\n                    </select>\n                </div>\n\n                <div class=\"form-group-modern\">\n                    <label class=\"form-label-modern\" for=\"c_message\">Your Health Concern or Message *</label>\n                    <textarea id=\"c_message\" name=\"message\" rows=\"4\" class=\"form-input-modern\" placeholder=\"Briefly describe your symptoms, previous treatments, or appointment query...\" required=\"\"></textarea>\n                </div>\n\n                <button type=\"submit\" class=\"btn btn-primary btn-contact-submit\">\n                    <i class=\"fa-solid fa-paper-plane\"></i> Submit Message to Hospital\n                </button>\n\n                <p style=\"font-size:0.78rem; color:#94a3b8; text-align:center; margin-top:12px; margin-bottom:0;\">\n                    <i class=\"fa-solid fa-shield-halved\"></i> Your medical details are 100% confidential under hospital privacy protocols.\n                </p>\n            </form>\n        </div>\n    </div>\n</div>"
+      }
+    ],
+    "forms": [
+      {
+        "id": null,
+        "className": null,
+        "action": null,
+        "method": "POST",
+        "fields": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "website_url",
+            "id": "website_url",
+            "placeholder": null,
+            "required": false,
+            "label": "Leave this blank"
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "form_time",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "name",
+            "id": "c_name",
+            "placeholder": "e.g. Gurpreet Singh",
+            "required": true,
+            "label": "Full Name *"
+          },
+          {
+            "tag": "input",
+            "type": "tel",
+            "name": "phone",
+            "id": "c_phone",
+            "placeholder": "+91 98XXX-XXXXX",
+            "required": true,
+            "label": "Phone Number *"
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "email",
+            "id": "c_email",
+            "placeholder": "name@example.com",
+            "required": false,
+            "label": "Email Address"
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "name": "subject",
+            "id": "c_subject",
+            "placeholder": null,
+            "required": false,
+            "label": "Consultation Subject / Department *",
+            "options": [
+              {
+                "value": "Robotic Knee Replacement Inquiry",
+                "text": "Robotic Knee Replacement Inquiry"
+              },
+              {
+                "value": "Endoscopic Spine Surgery Inquiry",
+                "text": "Endoscopic Spine Surgery Inquiry"
+              },
+              {
+                "value": "General Joint Pain / Orthopedic OPD",
+                "text": "General Joint Pain / Orthopedic OPD"
+              },
+              {
+                "value": "Second Opinion On Surgery",
+                "text": "Second Opinion on Recommended Surgery"
+              },
+              {
+                "value": "MRI / CT Scan / Diagnostic Test",
+                "text": "MRI / CT Scan / Diagnostic Test"
+              },
+              {
+                "value": "Cashless Insurance / TPA Query",
+                "text": "Cashless Insurance / TPA Query"
+              },
+              {
+                "value": "Other Medical Query",
+                "text": "Other Medical Query"
+              }
+            ]
+          },
+          {
+            "tag": "textarea",
+            "type": null,
+            "name": "message",
+            "id": "c_message",
+            "placeholder": "Briefly describe your symptoms, previous treatments, or appointment query...",
+            "required": true,
+            "label": "Your Health Concern or Message *"
+          }
+        ]
+      }
+    ],
+    "tables": [],
+    "internalLinks": [
+      "/",
+      "/about-hospital/",
+      "/dr-rajinder-singh/",
+      "/dr-vikas-anand/",
+      "/our-team/",
+      "/testimonials/",
+      "/press-release/",
+      "/facilities/",
+      "/equipment/",
+      "/orthopedic-services-and-treatments/",
+      "/endoscopic-spine-surgery/",
+      "/aclpcl-arthroscopy-surgery/",
+      "/arthritis/",
+      "/arthroscopy/",
+      "/backpain-treatment-in-ludhiana/",
+      "/truma-surgery/",
+      "/hip-replacement-surgery/",
+      "/pediatric-orthopedic-hospital/",
+      "/physiotherapy/",
+      "/revision-knee-replacement/",
+      "/shoulder-replacement-surgery/",
+      "/sports-injuries/",
+      "/total-joint-replacement/",
+      "/knee-replacement/",
+      "/robotic-knee-surgery-in-ludhiana/",
+      "/hi-tech-laboratory-and-diagnostic-centre/",
+      "/colour-doppler-test-in-ludhiana/",
+      "/ct-scan-centre-in-ludhiana/",
+      "/digital-x-ray-cost-in-ludhiana/",
+      "/echocardiography-test-in-punjab/",
+      "/fibro-scan-in-ludhiana/",
+      "/mammography-test-in-ludhiana/",
+      "/mri-scan-centre-in-ludhiana/",
+      "/ultrasound-scan-in-ludhiana/",
+      "/orthopedic-hospital-in-srinagar/",
+      "/spine-surgery-in-jammu/",
+      "/knee-replacement-in-srinagar/",
+      "/ortho-hospital-near-bathinda/",
+      "/ortho-hospital-near-firozpur/",
+      "/ortho-hospital-near-jagraon/",
+      "/ortho-hospital-near-moga/",
+      "/ortho-hospital-near-patiala/",
+      "/ortho-hospital-near-sangrur/",
+      "/robotic-knee-replacement-in-amritsar/",
+      "/robotic-knee-replacement-in-hoshiarpur/",
+      "/robotic-knee-replacement-in-patiala/",
+      "/robotic-knee-replacement-in-jalandhar/",
+      "/robotic-knee-replacement-in-phagwara/",
+      "/robotic-knee-replacement-in-sanaur/",
+      "/insurance/",
+      "/clinic-tour/",
+      "/video-gallery/",
+      "/contact-us/",
+      "/appointment/",
+      "/faqs/",
+      "/get-a-free-quote/",
+      "/blog/",
+      "/knee-health-assessment/"
+    ],
+    "externalLinks": [
+      {
+        "href": "https://www.facebook.com/kalyanhospitalludhiana/",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/kalyan__hospital/",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/919915048877",
+        "text": "Chat on WhatsApp"
+      },
+      {
+        "href": "https://maps.google.com/?q=B-6/1153,+Taj+Ganj,+Div.+no.+3+Chowk,+Samrala+Road,+Ludhiana",
+        "text": "Get Directions"
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital Logo",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited Hospital",
+        "title": null,
+        "width": "46",
+        "height": "46",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital",
+        "title": null,
+        "width": "50",
+        "height": "50",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "localPublicPath": "/assets/images/logo/nabh-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      }
+    ],
+    "videos": [],
+    "iframes": [
+      {
+        "src": "https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d438201.1584828031!2d75.86199!3d30.90214!3m2!1i1024!2i768!4f13.1!2m1!1sB-6%2F1153%2C%20Taj%20Ganj%2C%20Div.%20no.%203%20Chowk%2C%20Samrala%20Road%2C%20Ludhiana-141008%20India!5e0!3m2!1sen!2sus!4v1794305933566!5m2!1sen!2sus",
+        "title": "Kalyan Hospital Location Map",
+        "width": "100%",
+        "height": "100%",
+        "inMain": true
+      }
+    ],
+    "documents": []
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "https://kalyanhospital.com/assets/css/style.css?v=1795000806"
+    ],
+    "scripts": [
+      "https://kalyanhospital.com/assets/js/tailwind.min.js",
+      "https://kalyanhospital.com/assets/js/script.js?v=1794994878",
+      "https://kalyanhospital.com/chatbot/chatbot.js",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=kalyanRenderAllTurnstiles"
+    ]
+  }
+}

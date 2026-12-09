@@ -1,0 +1,383 @@
+{
+  "url": "https://kalyanhospital.com/knee-health-calculator/",
+  "finalUrl": "https://kalyanhospital.com/knee-health-calculator/",
+  "slug": "knee-health-calculator",
+  "route": "/knee-health-calculator/",
+  "status": 200,
+  "redirected": false,
+  "sitemap": {
+    "inSitemap": true,
+    "lastmod": "2026-11-18",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Knee Health Calculator | Kalyan Hospital - Ludhiana",
+    "description": "Evaluate your knee pain, symptoms, and joint mobility with Kalyan Hospital's interactive Knee Health Calculator tool.",
+    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, knee health calculator",
+    "robots": "index, follow",
+    "canonical": "https://kalyanhospital.com/knee-health-calculator/",
+    "openGraph": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Knee Health Calculator | Kalyan Hospital - Ludhiana",
+      "description": "Evaluate your knee pain, symptoms, and joint mobility with Kalyan Hospital's interactive Knee Health Calculator tool.",
+      "url": "https://kalyanhospital.com/knee-health-calculator/",
+      "site_name": "Kalyan Hospital",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:type": "image/png",
+      "image:alt": "Kalyan Hospital"
+    },
+    "twitter": {
+      "card": "summary",
+      "title": "Knee Health Calculator | Kalyan Hospital - Ludhiana",
+      "description": "Evaluate your knee pain, symptoms, and joint mobility with Kalyan Hospital's interactive Knee Health Calculator tool.",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": "X-UA-Compatible",
+        "content": "ie=edge"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "@id": "https://kalyanhospital.com/knee-health-calculator#webpage",
+        "url": "https://kalyanhospital.com/knee-health-calculator",
+        "name": "Knee Health Calculator | Kalyan Hospital - Ludhiana",
+        "description": "Evaluate your knee pain, symptoms, and joint mobility with Kalyan Hospital's interactive Knee Health Calculator tool.",
+        "about": {
+          "@type": "MedicalProcedure",
+          "name": "Knee Health Calculator",
+          "procedureType": "SurgicalProcedure",
+          "howPerformed": "Robotic-assisted & Minimally Invasive Keyhole Endoscopic Surgery"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": [
+      "Knee Health Calculator | Kalyan Hospital Ludhiana"
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Knee Health Calculator | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h2",
+        "text": "Knee Health Self-Assessment Tool"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Interactive",
+        "href": "/orthopedic-services-and-treatments/"
+      },
+      {
+        "text": "Knee Health Calculator | Kalyan Hospital Ludhiana",
+        "href": null
+      }
+    ],
+    "cleanText": "Knee Health Calculator | Kalyan Hospital Ludhiana\n\nInteractive online knee health self-assessment calculator to evaluate joint pain severity and mobility limitation.\n\nHome\n\nInteractive\n\nKnee Health Calculator | Kalyan Hospital Ludhiana\n\nKnee Health Self-Assessment Tool\n\nAnswer the brief questions below to get an initial understanding of your knee discomfort level.\n\n1. How often do you experience pain in your knee?\n\nRarely or never\nOccasionally during heavy activity\nFrequently during daily walking\nConstantly, even at rest or night\n\n2. Do you experience morning stiffness in your knee?\n\nNo stiffness\nMild stiffness that eases quickly\nStiffness lasting more than 30 minutes\n\n3. How difficult is it for you to climb stairs or stand up?\n\nEasy without pain\nModerate difficulty or mild pain\nSevere difficulty requiring railing or support\n\nCalculate Knee Score\n\nConsult an Orthopedic Specialist",
+    "wordCount": 132,
+    "mainHtml": "\n\n<!-- Page Hero -->\n<section class=\"page-hero\">\n    <div class=\"container\">\n        <h1 class=\"page-hero-title\">Knee Health Calculator | Kalyan Hospital Ludhiana</h1>\n        <p class=\"page-hero-subtitle\">Interactive online knee health self-assessment calculator to evaluate joint pain severity and mobility limitation.</p>\n    </div>\n</section>\n\n<!-- Breadcrumbs -->\n<nav class=\"breadcrumbs-nav\" aria-label=\"Breadcrumb\"><div class=\"container\"><ol class=\"breadcrumbs-list\"><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item\"><a href=\"/orthopedic-services-and-treatments/\">Interactive</a></li><li class=\"breadcrumb-item active\" aria-current=\"page\">Knee Health Calculator | Kalyan Hospital Ludhiana</li></ol></div></nav>\n<!-- Main Content -->\n<div class=\"container section\">\n    <div class=\"form-card\" style=\"max-width:750px; margin:0 auto;\">\n        <h2 class=\"section-title\" style=\"font-size:1.6rem; margin-bottom:8px;\">Knee Health Self-Assessment Tool</h2>\n        <p style=\"color:var(--text-muted); font-size:0.9rem; margin-bottom:24px;\">Answer the brief questions below to get an initial understanding of your knee discomfort level.</p>\n        \n        <form id=\"kneeCalcForm\" onsubmit=\"event.preventDefault(); calculateKneeHealth();\">\n            <div class=\"form-group\">\n                <label class=\"form-label\">1. How often do you experience pain in your knee?</label>\n                <select id=\"q1\" class=\"form-control\" required=\"\">\n                    <option value=\"0\">Rarely or never</option>\n                    <option value=\"1\">Occasionally during heavy activity</option>\n                    <option value=\"2\">Frequently during daily walking</option>\n                    <option value=\"3\">Constantly, even at rest or night</option>\n                </select>\n            </div>\n            <div class=\"form-group\">\n                <label class=\"form-label\">2. Do you experience morning stiffness in your knee?</label>\n                <select id=\"q2\" class=\"form-control\" required=\"\">\n                    <option value=\"0\">No stiffness</option>\n                    <option value=\"1\">Mild stiffness that eases quickly</option>\n                    <option value=\"2\">Stiffness lasting more than 30 minutes</option>\n                </select>\n            </div>\n            <div class=\"form-group\">\n                <label class=\"form-label\">3. How difficult is it for you to climb stairs or stand up?</label>\n                <select id=\"q3\" class=\"form-control\" required=\"\">\n                    <option value=\"0\">Easy without pain</option>\n                    <option value=\"1\">Moderate difficulty or mild pain</option>\n                    <option value=\"2\">Severe difficulty requiring railing or support</option>\n                </select>\n            </div>\n            <button type=\"submit\" class=\"btn btn-appointment\" style=\"width:100%; padding:11px;\">Calculate Knee Score</button>\n        </form>\n\n        <div id=\"kneeCalcResult\" style=\"display:none; margin-top:24px; padding:18px; border-radius:6px; background:#f8fafc; border:1px solid var(--border-color);\">\n            <h4 id=\"resultTitle\" style=\"color:var(--secondary-dark); margin-bottom:8px;\"></h4>\n            <p id=\"resultText\" style=\"color:var(--text-muted); font-size:0.9rem; line-height:1.6; margin-bottom:14px;\"></p>\n            <a href=\"/appointment/\" class=\"btn btn-appointment\">Consult an Orthopedic Specialist</a>\n        </div>\n    </div>\n</div>\n\n<script>\nfunction calculateKneeHealth() {\n    var score = parseInt(document.getElementById('q1').value) +\n                parseInt(document.getElementById('q2').value) +\n                parseInt(document.getElementById('q3').value);\n    var resDiv = document.getElementById('kneeCalcResult');\n    var resTitle = document.getElementById('resultTitle');\n    var resText = document.getElementById('resultText');\n    resDiv.style.display = 'block';\n\n    if (score <= 1) {\n        resTitle.textContent = \"Mild / Low Discomfort (Score: \" + score + \"/7)\";\n        resText.textContent = \"Your knee symptoms appear mild. Maintain low-impact exercises, adequate hydration, and healthy body weight.\";\n    } else if (score <= 4) {\n        resTitle.textContent = \"Moderate Joint Strain (Score: \" + score + \"/7)\";\n        resText.textContent = \"You are experiencing moderate knee stiffness or discomfort. A clinical evaluation and digital X-ray are recommended.\";\n    } else {\n        resTitle.textContent = \"Significant Knee Discomfort (Score: \" + score + \"/7)\";\n        resText.textContent = \"Your score indicates substantial joint limitations. We recommend a consultation with our joint replacement specialists.\";\n    }\n}\n</script>\n\n",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "page-hero",
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Knee Health Calculator | Kalyan Hospital Ludhiana"
+          }
+        ],
+        "text": "Knee Health Calculator | Kalyan Hospital Ludhiana\n\nInteractive online knee health self-assessment calculator to evaluate joint pain severity and mobility limitation.",
+        "html": "<section class=\"page-hero\">\n    <div class=\"container\">\n        <h1 class=\"page-hero-title\">Knee Health Calculator | Kalyan Hospital Ludhiana</h1>\n        <p class=\"page-hero-subtitle\">Interactive online knee health self-assessment calculator to evaluate joint pain severity and mobility limitation.</p>\n    </div>\n</section>"
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": null,
+        "className": "container section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Knee Health Self-Assessment Tool"
+          }
+        ],
+        "text": "Knee Health Self-Assessment Tool\n\nAnswer the brief questions below to get an initial understanding of your knee discomfort level.\n\n1. How often do you experience pain in your knee?\n\nRarely or never\nOccasionally during heavy activity\nFrequently during daily walking\nConstantly, even at rest or night\n\n2. Do you experience morning stiffness in your knee?\n\nNo stiffness\nMild stiffness that eases quickly\nStiffness lasting more than 30 minutes\n\n3. How difficult is it for you to climb stairs or stand up?\n\nEasy without pain\nModerate difficulty or mild pain\nSevere difficulty requiring railing or support\n\nCalculate Knee Score\n\nConsult an Orthopedic Specialist",
+        "html": "<div class=\"container section\">\n    <div class=\"form-card\" style=\"max-width:750px; margin:0 auto;\">\n        <h2 class=\"section-title\" style=\"font-size:1.6rem; margin-bottom:8px;\">Knee Health Self-Assessment Tool</h2>\n        <p style=\"color:var(--text-muted); font-size:0.9rem; margin-bottom:24px;\">Answer the brief questions below to get an initial understanding of your knee discomfort level.</p>\n        \n        <form id=\"kneeCalcForm\" onsubmit=\"event.preventDefault(); calculateKneeHealth();\">\n            <div class=\"form-group\">\n                <label class=\"form-label\">1. How often do you experience pain in your knee?</label>\n                <select id=\"q1\" class=\"form-control\" required=\"\">\n                    <option value=\"0\">Rarely or never</option>\n                    <option value=\"1\">Occasionally during heavy activity</option>\n                    <option value=\"2\">Frequently during daily walking</option>\n                    <option value=\"3\">Constantly, even at rest or night</option>\n                </select>\n            </div>\n            <div class=\"form-group\">\n                <label class=\"form-label\">2. Do you experience morning stiffness in your knee?</label>\n                <select id=\"q2\" class=\"form-control\" required=\"\">\n                    <option value=\"0\">No stiffness</option>\n                    <option value=\"1\">Mild stiffness that eases quickly</option>\n                    <option value=\"2\">Stiffness lasting more than 30 minutes</option>\n                </select>\n            </div>\n            <div class=\"form-group\">\n                <label class=\"form-label\">3. How difficult is it for you to climb stairs or stand up?</label>\n                <select id=\"q3\" class=\"form-control\" required=\"\">\n                    <option value=\"0\">Easy without pain</option>\n                    <option value=\"1\">Moderate difficulty or mild pain</option>\n                    <option value=\"2\">Severe difficulty requiring railing or support</option>\n                </select>\n            </div>\n            <button type=\"submit\" class=\"btn btn-appointment\" style=\"width:100%; padding:11px;\">Calculate Knee Score</button>\n        </form>\n\n        <div id=\"kneeCalcResult\" style=\"display:none; margin-top:24px; padding:18px; border-radius:6px; background:#f8fafc; border:1px solid var(--border-color);\">\n            <h4 id=\"resultTitle\" style=\"color:var(--secondary-dark); margin-bottom:8px;\"></h4>\n            <p id=\"resultText\" style=\"color:var(--text-muted); font-size:0.9rem; line-height:1.6; margin-bottom:14px;\"></p>\n            <a href=\"/appointment/\" class=\"btn btn-appointment\">Consult an Orthopedic Specialist</a>\n        </div>\n    </div>\n</div>"
+      }
+    ],
+    "forms": [
+      {
+        "id": "kneeCalcForm",
+        "className": null,
+        "action": null,
+        "method": "GET",
+        "fields": [
+          {
+            "tag": "select",
+            "type": null,
+            "name": null,
+            "id": "q1",
+            "placeholder": null,
+            "required": true,
+            "label": null,
+            "options": [
+              {
+                "value": "0",
+                "text": "Rarely or never"
+              },
+              {
+                "value": "1",
+                "text": "Occasionally during heavy activity"
+              },
+              {
+                "value": "2",
+                "text": "Frequently during daily walking"
+              },
+              {
+                "value": "3",
+                "text": "Constantly, even at rest or night"
+              }
+            ]
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "name": null,
+            "id": "q2",
+            "placeholder": null,
+            "required": true,
+            "label": null,
+            "options": [
+              {
+                "value": "0",
+                "text": "No stiffness"
+              },
+              {
+                "value": "1",
+                "text": "Mild stiffness that eases quickly"
+              },
+              {
+                "value": "2",
+                "text": "Stiffness lasting more than 30 minutes"
+              }
+            ]
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "name": null,
+            "id": "q3",
+            "placeholder": null,
+            "required": true,
+            "label": null,
+            "options": [
+              {
+                "value": "0",
+                "text": "Easy without pain"
+              },
+              {
+                "value": "1",
+                "text": "Moderate difficulty or mild pain"
+              },
+              {
+                "value": "2",
+                "text": "Severe difficulty requiring railing or support"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tables": [],
+    "internalLinks": [
+      "/",
+      "/about-hospital/",
+      "/dr-rajinder-singh/",
+      "/dr-vikas-anand/",
+      "/our-team/",
+      "/testimonials/",
+      "/press-release/",
+      "/facilities/",
+      "/equipment/",
+      "/orthopedic-services-and-treatments/",
+      "/endoscopic-spine-surgery/",
+      "/aclpcl-arthroscopy-surgery/",
+      "/arthritis/",
+      "/arthroscopy/",
+      "/backpain-treatment-in-ludhiana/",
+      "/truma-surgery/",
+      "/hip-replacement-surgery/",
+      "/pediatric-orthopedic-hospital/",
+      "/physiotherapy/",
+      "/revision-knee-replacement/",
+      "/shoulder-replacement-surgery/",
+      "/sports-injuries/",
+      "/total-joint-replacement/",
+      "/knee-replacement/",
+      "/robotic-knee-surgery-in-ludhiana/",
+      "/hi-tech-laboratory-and-diagnostic-centre/",
+      "/colour-doppler-test-in-ludhiana/",
+      "/ct-scan-centre-in-ludhiana/",
+      "/digital-x-ray-cost-in-ludhiana/",
+      "/echocardiography-test-in-punjab/",
+      "/fibro-scan-in-ludhiana/",
+      "/mammography-test-in-ludhiana/",
+      "/mri-scan-centre-in-ludhiana/",
+      "/ultrasound-scan-in-ludhiana/",
+      "/orthopedic-hospital-in-srinagar/",
+      "/spine-surgery-in-jammu/",
+      "/knee-replacement-in-srinagar/",
+      "/ortho-hospital-near-bathinda/",
+      "/ortho-hospital-near-firozpur/",
+      "/ortho-hospital-near-jagraon/",
+      "/ortho-hospital-near-moga/",
+      "/ortho-hospital-near-patiala/",
+      "/ortho-hospital-near-sangrur/",
+      "/robotic-knee-replacement-in-amritsar/",
+      "/robotic-knee-replacement-in-hoshiarpur/",
+      "/robotic-knee-replacement-in-patiala/",
+      "/robotic-knee-replacement-in-jalandhar/",
+      "/robotic-knee-replacement-in-phagwara/",
+      "/robotic-knee-replacement-in-sanaur/",
+      "/insurance/",
+      "/clinic-tour/",
+      "/video-gallery/",
+      "/contact-us/",
+      "/appointment/",
+      "/faqs/",
+      "/get-a-free-quote/",
+      "/blog/",
+      "/knee-health-assessment/"
+    ],
+    "externalLinks": [
+      {
+        "href": "https://www.facebook.com/kalyanhospitalludhiana/",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/kalyan__hospital/",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/919915048877",
+        "text": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital Logo",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited Hospital",
+        "title": null,
+        "width": "46",
+        "height": "46",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital",
+        "title": null,
+        "width": "50",
+        "height": "50",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "localPublicPath": "/assets/images/logo/nabh-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      }
+    ],
+    "videos": [],
+    "iframes": [],
+    "documents": []
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "https://kalyanhospital.com/assets/css/style.css?v=1795000806"
+    ],
+    "scripts": [
+      "https://kalyanhospital.com/assets/js/tailwind.min.js",
+      "https://kalyanhospital.com/assets/js/script.js?v=1794994878",
+      "https://kalyanhospital.com/chatbot/chatbot.js",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=kalyanRenderAllTurnstiles"
+    ]
+  }
+}

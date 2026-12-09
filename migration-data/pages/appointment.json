@@ -1,0 +1,498 @@
+{
+  "url": "https://kalyanhospital.com/appointment/",
+  "finalUrl": "https://kalyanhospital.com/appointment/",
+  "slug": "appointment",
+  "route": "/appointment/",
+  "status": 200,
+  "redirected": false,
+  "sitemap": {
+    "inSitemap": true,
+    "lastmod": "2026-11-18",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Book Your Appointment Now!!",
+    "description": "Book an appointment at Kalyan Hospital in Ludhiana today. Schedule your consultation with expert doctors for orthopedic, physiotherapy and other treatments.",
+    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, book appointment",
+    "robots": "index, follow",
+    "canonical": "https://kalyanhospital.com/appointment/",
+    "openGraph": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Book Your Appointment Now!!",
+      "description": "Book an appointment at Kalyan Hospital in Ludhiana today. Schedule your consultation with expert doctors for orthopedic, physiotherapy and other treatments.",
+      "url": "https://kalyanhospital.com/appointment/",
+      "site_name": "Kalyan Hospital",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:type": "image/png",
+      "image:alt": "Kalyan Hospital"
+    },
+    "twitter": {
+      "card": "summary",
+      "title": "Book Your Appointment Now!!",
+      "description": "Book an appointment at Kalyan Hospital in Ludhiana today. Schedule your consultation with expert doctors for orthopedic, physiotherapy and other treatments.",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": "X-UA-Compatible",
+        "content": "ie=edge"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Hospital",
+        "@id": "https://kalyanhospital.com/#hospital",
+        "name": "Kalyan Hospital",
+        "alternateName": "Kalyan Hospital Ludhiana",
+        "description": "Premier NABH accredited orthopedic hospital in Ludhiana specializing in robotic knee replacement and endoscopic spine surgery.",
+        "url": "https://kalyanhospital.com/",
+        "logo": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "image": "https://kalyanhospital.com/assets/images/about/about-hospital-building.jpg",
+        "telephone": "+91-99150-48877",
+        "emergencyTelephone": "+91-99151-48877",
+        "email": "kalyanhospitalhelpline@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Div. No. 3 Chowk, Samrala Road, Ludhiana",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141008",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.9084,
+          "longitude": 75.8573
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "22:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/kalyanhospitalludhiana/",
+          "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+          "https://www.instagram.com/kalyan__hospital/"
+        ]
+      }
+    ]
+  },
+  "content": {
+    "h1": [
+      "Book a Specialist Consultation Online"
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Book a Specialist Consultation Online"
+      },
+      {
+        "tag": "h2",
+        "text": "Online Appointment Request"
+      },
+      {
+        "tag": "h3",
+        "text": "Fast-Track WhatsApp Booking"
+      },
+      {
+        "tag": "h3",
+        "text": "Dr. Rajinder Singh"
+      },
+      {
+        "tag": "h3",
+        "text": "Dr. Vikas Anand"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Book Appointment",
+        "href": null
+      }
+    ],
+    "cleanText": "Quick OPD Confirmation • Minimal Wait Time\n\nBook a Specialist Consultation Online\n\nConsult with Dr. Rajinder Singh & team for robotic knee joint replacement, keyhole spine surgery, and bone health assessments at Kalyan Hospital Ludhiana.\n\nHome\n\nHome\n\nBook Appointment\n\nNABH Accredited Hospital\n\nActive Robotic Knee Center\n\n30+ Years Surgical Experience\n\n100% Cashless Insurance Empaneled\n\nOnline Appointment Request\n\nFill your details below. You will receive an immediate confirmation SMS/call with your OPD token number.\n\nLeave this blank\n\nPatient Visit Type *\n\nNew Patient\n\nOld Patient / Follow-up\n\nConsulting Doctor *\n\nDr. Rajinder Singh – Robotic Knee & Spine Specialist\nDr. Vikas Anand – Arthroscopy & Sports Medicine Specialist\nFirst Available Senior Orthopedic Consultant\n\nPatient Full Name *\n\nMobile Phone Number *\n\nPreferred Date *\n\nPreferred Timing Slot\n\nMorning (10:00 AM – 02:00 PM)\nEvening (05:00 PM – 08:00 PM)\nAny Available Time Slot\n\nEmail Address (Optional)\n\nSymptoms or Health Concern\n\nConfirm Appointment Request\n\nInstant acknowledgment • Zero online booking charges\n\nFast-Track WhatsApp Booking\n\nNeed an immediate slot or have an MRI/X-Ray to share? Send a WhatsApp message to our hospital care desk.\n\nChat on WhatsApp Now\n\nDr. Rajinder Singh\n\nChief Orthopedic & Spine Surgeon\n\nMBBS, MS (Ortho) • 30+ Years Experience • Pioneer of Fully Active Robotic Knee Arthroplasty in Punjab.\n\nDr. Vikas Anand\n\nConsultant Orthopedics & Arthroscopy\n\nMBBS, MS (Ortho) • Specialist in ACL/PCL Keyhole Knee Reconstruction and Sports Trauma Management.\n\nEmergency Helpline\n\n+91-99151-48877 \n\n24 Hours Trauma & Ambulance Support",
+    "wordCount": 240,
+    "mainHtml": "\n\n<style>\n    /* Modern Responsive Appointment Booking Styles */\n    .apt-hero {\n        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);\n        color: #ffffff;\n        padding: 56px 0 44px;\n        position: relative;\n        overflow: hidden;\n    }\n    .apt-hero::after {\n        content: '';\n        position: absolute;\n        top: -40%;\n        right: -10%;\n        width: 500px;\n        height: 500px;\n        background: radial-gradient(circle, rgba(16,185,129,0.18) 0%, rgba(16,185,129,0) 70%);\n        pointer-events: none;\n    }\n    .apt-hero-title {\n        font-size: 2.4rem;\n        font-weight: 800;\n        line-height: 1.25;\n        margin-bottom: 12px;\n        color: #ffffff;\n    }\n    .apt-hero-desc {\n        color: #94a3b8;\n        font-size: 16px;\n        max-width: 680px;\n        margin: 0;\n        line-height: 1.6;\n        font-family: 'Open Sans', sans-serif;\n    }\n    .doctor-card-modern {\n        background: #ffffff;\n        border: 2px solid #e2e8f0;\n        border-radius: 16px;\n        padding: 20px;\n        cursor: pointer;\n        transition: all 0.2s ease;\n        display: flex;\n        gap: 16px;\n        align-items: center;\n    }\n    .doctor-card-modern:hover, .doctor-card-modern.selected {\n        border-color: #dc2626;\n        background: #fef2f2;\n        box-shadow: 0 8px 20px rgba(220,38,38,0.08);\n    }\n    .doctor-avatar-circle {\n        width: 64px;\n        height: 64px;\n        border-radius: 50%;\n        background: #f1f5f9;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        color: #dc2626;\n        font-size: 1.6rem;\n        flex-shrink: 0;\n        border: 2px solid #e2e8f0;\n    }\n    .apt-form-card {\n        background: #ffffff;\n        border-radius: 20px;\n        border: 1px solid #e2e8f0;\n        padding: 36px;\n        box-shadow: 0 20px 40px -15px rgba(15,23,42,0.08);\n    }\n    .form-group-apt {\n        margin-bottom: 20px;\n    }\n    .form-label-apt {\n        display: block;\n        font-size: 0.88rem;\n        font-weight: 700;\n        color: #0f172a;\n        margin-bottom: 6px;\n    }\n    .form-input-apt {\n        width: 100%;\n        padding: 12px 16px;\n        border-radius: 10px;\n        border: 1.5px solid #cbd5e1;\n        font-size: 0.95rem;\n        color: #0f172a;\n        transition: all 0.2s;\n        box-sizing: border-box;\n    }\n    .form-input-apt:focus {\n        outline: none;\n        border-color: #dc2626;\n        box-shadow: 0 0 0 4px rgba(220,38,38,0.12);\n    }\n    .trust-pill {\n        display: inline-flex;\n        align-items: center;\n        gap: 8px;\n        background: #f8fafc;\n        border: 1px solid #e2e8f0;\n        padding: 8px 16px;\n        border-radius: 30px;\n        font-size: 0.85rem;\n        font-weight: 600;\n        color: #334155;\n    }\n\n    /* Main Responsive Grid Layout */\n    .apt-main-grid {\n        display: grid;\n        grid-template-columns: minmax(0, 1.35fr) minmax(0, 1.05fr);\n        gap: 44px;\n        align-items: start;\n    }\n    .apt-form-row {\n        display: grid;\n        grid-template-columns: 1fr 1fr;\n        gap: 16px;\n    }\n    .apt-radio-wrap {\n        display: flex;\n        gap: 14px;\n    }\n    .apt-radio-label {\n        flex: 1;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        gap: 8px;\n        padding: 11px 14px;\n        border: 1.5px solid #cbd5e1;\n        border-radius: 10px;\n        cursor: pointer;\n        font-weight: 700;\n        font-size: 0.9rem;\n        transition: all 0.2s;\n        background: #ffffff;\n    }\n\n    /* Mobile & Tablet Responsiveness */\n    @media (max-width: 991px) {\n        .apt-main-grid {\n            grid-template-columns: 1fr;\n            gap: 32px;\n        }\n        .apt-hero {\n            padding: 44px 0 32px;\n        }\n        .apt-hero-title {\n            font-size: 2rem;\n        }\n    }\n    @media (max-width: 768px) {\n        .apt-hero {\n            padding: 36px 0 28px;\n        }\n        .apt-hero-title {\n            font-size: 1.75rem;\n        }\n        .apt-hero-desc {\n            font-size: 14px;\n        }\n        .apt-form-card {\n            padding: 24px 18px;\n            border-radius: 16px;\n        }\n        .apt-form-row {\n            grid-template-columns: 1fr;\n            gap: 0;\n        }\n        .trust-pill {\n            padding: 6px 12px;\n            font-size: 0.8rem;\n        }\n    }\n    @media (max-width: 480px) {\n        .apt-hero-title {\n            font-size: 1.5rem;\n        }\n        .apt-radio-wrap {\n            flex-direction: column;\n            gap: 8px;\n        }\n        .apt-radio-label {\n            justify-content: flex-start;\n            padding: 10px 14px;\n        }\n        .doctor-card-modern {\n            padding: 16px;\n            gap: 12px;\n        }\n        .doctor-avatar-circle {\n            width: 52px;\n            height: 52px;\n            font-size: 1.3rem;\n        }\n    }\n</style>\n\n<!-- Hero Banner -->\n<section class=\"apt-hero\">\n    <div class=\"container\" style=\"position:relative; z-index:2;\">\n        <div style=\"display:inline-flex; align-items:center; gap:8px; background:rgba(16,185,129,0.2); border:1px solid rgba(16,185,129,0.4); padding:6px 14px; border-radius:30px; font-size:0.82rem; font-weight:700; color:#6ee7b7; margin-bottom:14px;\">\n            <i class=\"fa-solid fa-clock\"></i> Quick OPD Confirmation • Minimal Wait Time\n        </div>\n        <h1 class=\"apt-hero-title\">\n            Book a Specialist Consultation Online\n        </h1>\n        <p class=\"apt-hero-desc\">\n            Consult with Dr. Rajinder Singh &amp; team for robotic knee joint replacement, keyhole spine surgery, and bone health assessments at Kalyan Hospital Ludhiana.\n        </p>\n    </div>\n</section>\n\n<!-- Breadcrumbs -->\n<nav class=\"breadcrumbs-nav\" aria-label=\"Breadcrumb\"><div class=\"container\"><ol class=\"breadcrumbs-list\"><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item active\" aria-current=\"page\">Book Appointment</li></ol></div></nav>\n<!-- Main Appointment Section -->\n<div class=\"container section\" style=\"padding-top:40px; padding-bottom:60px;\">\n    <!-- Trust Badges Row -->\n    <div style=\"display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-bottom:36px;\">\n        <div class=\"trust-pill\"><i class=\"fa-solid fa-certificate\" style=\"color:#059669;\"></i> NABH Accredited Hospital</div>\n        <div class=\"trust-pill\"><i class=\"fa-solid fa-robot\" style=\"color:#2563eb;\"></i> Active Robotic Knee Center</div>\n        <div class=\"trust-pill\"><i class=\"fa-solid fa-user-doctor\" style=\"color:#7c3aed;\"></i> 30+ Years Surgical Experience</div>\n        <div class=\"trust-pill\"><i class=\"fa-solid fa-shield-heart\" style=\"color:#dc2626;\"></i> 100% Cashless Insurance Empaneled</div>\n    </div>\n\n    <div class=\"apt-main-grid\">\n        <!-- Left: Appointment Booking Form -->\n        <div class=\"apt-form-card\">\n            <h2 style=\"font-size:1.55rem; font-weight:800; color:#0f172a; margin-bottom:8px;\">\n                Online Appointment Request\n            </h2>\n            <p style=\"font-size:0.9rem; color:#64748b; margin-bottom:28px;\">\n                Fill your details below. You will receive an immediate confirmation SMS/call with your OPD token number.\n            </p>\n\n            \n            <form method=\"POST\" action=\"\">\n                <div style=\"display:none !important; position:absolute; left:-9999px; width:0; height:0; overflow:hidden;\" aria-hidden=\"true\"><label for=\"website_url\">Leave this blank</label><input type=\"text\" id=\"website_url\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" value=\"\"><input type=\"hidden\" name=\"form_time\" value=\"1796791344\"></div>                <!-- Patient Type Selection -->\n                <div class=\"form-group-apt\">\n                    <label class=\"form-label-apt\">Patient Visit Type *</label>\n                    <div class=\"apt-radio-wrap\">\n                        <label class=\"apt-radio-label\">\n                            <input type=\"radio\" name=\"patient_type\" value=\"New Patient\" checked=\"\" style=\"accent-color:#dc2626;\"> New Patient\n                        </label>\n                        <label class=\"apt-radio-label\">\n                            <input type=\"radio\" name=\"patient_type\" value=\"Old Patient (Follow-up)\" style=\"accent-color:#dc2626;\"> Old Patient / Follow-up\n                        </label>\n                    </div>\n                </div>\n\n                <!-- Select Doctor -->\n                <div class=\"form-group-apt\">\n                    <label class=\"form-label-apt\" for=\"doctorSelect\">Consulting Doctor *</label>\n                    <select id=\"doctorSelect\" name=\"doctor\" class=\"form-input-apt\">\n                        <option value=\"Dr. Rajinder Singh (Chief Orthopedic Surgeon)\" selected=\"\">Dr. Rajinder Singh – Robotic Knee &amp; Spine Specialist</option>\n                        <option value=\"Dr. Vikas Anand (Orthopedics &amp; Sports Injuries)\">Dr. Vikas Anand – Arthroscopy &amp; Sports Medicine Specialist</option>\n                        <option value=\"First Available Senior Orthopedic Surgeon\">First Available Senior Orthopedic Consultant</option>\n                    </select>\n                </div>\n\n                <!-- Name & Phone -->\n                <div class=\"apt-form-row\">\n                    <div class=\"form-group-apt\">\n                        <label class=\"form-label-apt\" for=\"patient_name\">Patient Full Name *</label>\n                        <input type=\"text\" id=\"patient_name\" name=\"patient_name\" class=\"form-input-apt\" placeholder=\"e.g. Harpreet Kaur\" required=\"\">\n                    </div>\n\n                    <div class=\"form-group-apt\">\n                        <label class=\"form-label-apt\" for=\"phone\">Mobile Phone Number *</label>\n                        <input type=\"tel\" id=\"phone\" name=\"phone\" class=\"form-input-apt\" placeholder=\"+91 98XXX-XXXXX\" required=\"\">\n                    </div>\n                </div>\n\n                <!-- Date & Preferred Slot -->\n                <div class=\"apt-form-row\">\n                    <div class=\"form-group-apt\">\n                        <label class=\"form-label-apt\" for=\"appointment_date\">Preferred Date *</label>\n                        <input type=\"date\" id=\"appointment_date\" name=\"appointment_date\" value=\"2026-12-10\" min=\"2026-12-09\" class=\"form-input-apt\" required=\"\">\n                    </div>\n\n                    <div class=\"form-group-apt\">\n                        <label class=\"form-label-apt\" for=\"slot\">Preferred Timing Slot</label>\n                        <select id=\"slot\" name=\"slot\" class=\"form-input-apt\">\n                            <option value=\"Morning (10:00 AM - 02:00 PM)\">Morning (10:00 AM – 02:00 PM)</option>\n                            <option value=\"Evening (05:00 PM - 08:00 PM)\">Evening (05:00 PM – 08:00 PM)</option>\n                            <option value=\"Any Available Slot\">Any Available Time Slot</option>\n                        </select>\n                    </div>\n                </div>\n\n                <div class=\"form-group-apt\">\n                    <label class=\"form-label-apt\" for=\"email\">Email Address (Optional)</label>\n                    <input type=\"email\" id=\"email\" name=\"email\" class=\"form-input-apt\" placeholder=\"patient@example.com\">\n                </div>\n\n                <div class=\"form-group-apt\">\n                    <label class=\"form-label-apt\" for=\"message\">Symptoms or Health Concern</label>\n                    <textarea id=\"message\" name=\"message\" rows=\"3\" class=\"form-input-apt\" placeholder=\"e.g. Severe knee joint stiffness while walking, lower back pain radiating down leg...\"></textarea>\n                </div>\n\n                <button type=\"submit\" class=\"btn btn-primary\" style=\"width:100%; justify-content:center; padding:15px; font-size:1.05rem; font-weight:700; border-radius:10px;\">\n                    <i class=\"fa-solid fa-calendar-check\"></i> Confirm Appointment Request\n                </button>\n\n                <p style=\"font-size:0.8rem; color:#94a3b8; text-align:center; margin-top:12px; margin-bottom:0;\">\n                    <i class=\"fa-solid fa-shield-halved\"></i> Instant acknowledgment • Zero online booking charges\n                </p>\n            </form>\n        </div>\n\n        <!-- Right: Doctor Cards & Fast-Track Helpline -->\n        <div style=\"display:flex; flex-direction:column; gap:24px;\">\n            <!-- Instant WhatsApp Fast-Track -->\n            <div style=\"background:#ecfdf5; border:1.5px solid #a7f3d0; border-radius:16px; padding:24px; text-align:center;\">\n                <div style=\"width:52px; height:52px; border-radius:50%; background:#10b981; color:#ffffff; display:flex; align-items:center; justify-content:center; font-size:1.6rem; margin:0 auto 12px;\">\n                    <i class=\"fa-brands fa-whatsapp\"></i>\n                </div>\n                <h3 style=\"font-size:1.2rem; font-weight:800; color:#065f46; margin-bottom:6px;\">\n                    Fast-Track WhatsApp Booking\n                </h3>\n                <p style=\"font-size:0.88rem; color:#047857; margin-bottom:16px; line-height:1.5;\">\n                    Need an immediate slot or have an MRI/X-Ray to share? Send a WhatsApp message to our hospital care desk.\n                </p>\n                <a href=\"https://wa.me/919815012345?text=Hello%20Kalyan%20Hospital,%20I%20want%20to%20book%20an%20OPD%20appointment\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn\" style=\"background:#10b981; color:#ffffff; padding:11px 24px; border-radius:30px; font-weight:700; width:100%; justify-content:center; display:inline-flex; align-items:center; gap:8px;\">\n                    <i class=\"fa-brands fa-whatsapp\"></i> Chat on WhatsApp Now\n                </a>\n            </div>\n\n            <!-- Doctor Showcase Card 1 -->\n            <div class=\"doctor-card-modern selected\">\n                <div class=\"doctor-avatar-circle\">\n                    <i class=\"fa-solid fa-user-doctor\"></i>\n                </div>\n                <div>\n                    <h3 style=\"font-size:1.05rem; font-weight:800; color:#0f172a; margin-bottom:3px;\">\n                        Dr. Rajinder Singh\n                    </h3>\n                    <div style=\"font-size:0.8rem; color:#dc2626; font-weight:700; margin-bottom:4px;\">\n                        Chief Orthopedic &amp; Spine Surgeon\n                    </div>\n                    <p style=\"font-size:0.82rem; color:#64748b; line-height:1.4; margin:0;\">\n                        MBBS, MS (Ortho) • 30+ Years Experience • Pioneer of Fully Active Robotic Knee Arthroplasty in Punjab.\n                    </p>\n                </div>\n            </div>\n\n            <!-- Doctor Showcase Card 2 -->\n            <div class=\"doctor-card-modern\">\n                <div class=\"doctor-avatar-circle\" style=\"color:#2563eb;\">\n                    <i class=\"fa-solid fa-user-doctor\"></i>\n                </div>\n                <div>\n                    <h3 style=\"font-size:1.05rem; font-weight:800; color:#0f172a; margin-bottom:3px;\">\n                        Dr. Vikas Anand\n                    </h3>\n                    <div style=\"font-size:0.8rem; color:#2563eb; font-weight:700; margin-bottom:4px;\">\n                        Consultant Orthopedics &amp; Arthroscopy\n                    </div>\n                    <p style=\"font-size:0.82rem; color:#64748b; line-height:1.4; margin:0;\">\n                        MBBS, MS (Ortho) • Specialist in ACL/PCL Keyhole Knee Reconstruction and Sports Trauma Management.\n                    </p>\n                </div>\n            </div>\n\n            <!-- Emergency Box -->\n            <div style=\"background:#fef2f2; border:1px solid #fecaca; border-radius:16px; padding:20px; display:flex; align-items:center; gap:16px;\">\n                <div style=\"width:48px; height:48px; border-radius:12px; background:#ef4444; color:#ffffff; display:flex; align-items:center; justify-content:center; font-size:1.3rem; flex-shrink:0;\">\n                    <i class=\"fa-solid fa-phone-volume\"></i>\n                </div>\n                <div>\n                    <div style=\"font-size:0.8rem; text-transform:uppercase; font-weight:800; color:#ef4444;\">Emergency Helpline</div>\n                    <a href=\"tel:+919915148877\" style=\"font-size:1.15rem; font-weight:800; color:#0f172a; text-decoration:none;\">\n                        +91-99151-48877                    </a>\n                    <div style=\"font-size:0.75rem; color:#64748b;\">24 Hours Trauma &amp; Ambulance Support</div>\n                </div>\n            </div>\n        </div>\n    </div>\n</div>\n\n",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "apt-hero",
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Book a Specialist Consultation Online"
+          }
+        ],
+        "text": "Quick OPD Confirmation • Minimal Wait Time\n\nBook a Specialist Consultation Online\n\nConsult with Dr. Rajinder Singh & team for robotic knee joint replacement, keyhole spine surgery, and bone health assessments at Kalyan Hospital Ludhiana.",
+        "html": "<section class=\"apt-hero\">\n    <div class=\"container\" style=\"position:relative; z-index:2;\">\n        <div style=\"display:inline-flex; align-items:center; gap:8px; background:rgba(16,185,129,0.2); border:1px solid rgba(16,185,129,0.4); padding:6px 14px; border-radius:30px; font-size:0.82rem; font-weight:700; color:#6ee7b7; margin-bottom:14px;\">\n            <i class=\"fa-solid fa-clock\"></i> Quick OPD Confirmation • Minimal Wait Time\n        </div>\n        <h1 class=\"apt-hero-title\">\n            Book a Specialist Consultation Online\n        </h1>\n        <p class=\"apt-hero-desc\">\n            Consult with Dr. Rajinder Singh &amp; team for robotic knee joint replacement, keyhole spine surgery, and bone health assessments at Kalyan Hospital Ludhiana.\n        </p>\n    </div>\n</section>"
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": null,
+        "className": "container section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Online Appointment Request"
+          },
+          {
+            "tag": "h3",
+            "text": "Fast-Track WhatsApp Booking"
+          },
+          {
+            "tag": "h3",
+            "text": "Dr. Rajinder Singh"
+          },
+          {
+            "tag": "h3",
+            "text": "Dr. Vikas Anand"
+          }
+        ],
+        "text": "NABH Accredited Hospital\n\nActive Robotic Knee Center\n\n30+ Years Surgical Experience\n\n100% Cashless Insurance Empaneled\n\nOnline Appointment Request\n\nFill your details below. You will receive an immediate confirmation SMS/call with your OPD token number.\n\nLeave this blank\n\nPatient Visit Type *\n\nNew Patient\n\nOld Patient / Follow-up\n\nConsulting Doctor *\n\nDr. Rajinder Singh – Robotic Knee & Spine Specialist\nDr. Vikas Anand – Arthroscopy & Sports Medicine Specialist\nFirst Available Senior Orthopedic Consultant\n\nPatient Full Name *\n\nMobile Phone Number *\n\nPreferred Date *\n\nPreferred Timing Slot\n\nMorning (10:00 AM – 02:00 PM)\nEvening (05:00 PM – 08:00 PM)\nAny Available Time Slot\n\nEmail Address (Optional)\n\nSymptoms or Health Concern\n\nConfirm Appointment Request\n\nInstant acknowledgment • Zero online booking charges\n\nFast-Track WhatsApp Booking\n\nNeed an immediate slot or have an MRI/X-Ray to share? Send a WhatsApp message to our hospital care desk.\n\nChat on WhatsApp Now\n\nDr. Rajinder Singh\n\nChief Orthopedic & Spine Surgeon\n\nMBBS, MS (Ortho) • 30+ Years Experience • Pioneer of Fully Active Robotic Knee Arthroplasty in Punjab.\n\nDr. Vikas Anand\n\nConsultant Orthopedics & Arthroscopy\n\nMBBS, MS (Ortho) • Specialist in ACL/PCL Keyhole Knee Reconstruction and Sports Trauma Management.\n\nEmergency Helpline\n\n+91-99151-48877 \n\n24 Hours Trauma & Ambulance Support",
+        "html": "<div class=\"container section\" style=\"padding-top:40px; padding-bottom:60px;\">\n    <!-- Trust Badges Row -->\n    <div style=\"display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-bottom:36px;\">\n        <div class=\"trust-pill\"><i class=\"fa-solid fa-certificate\" style=\"color:#059669;\"></i> NABH Accredited Hospital</div>\n        <div class=\"trust-pill\"><i class=\"fa-solid fa-robot\" style=\"color:#2563eb;\"></i> Active Robotic Knee Center</div>\n        <div class=\"trust-pill\"><i class=\"fa-solid fa-user-doctor\" style=\"color:#7c3aed;\"></i> 30+ Years Surgical Experience</div>\n        <div class=\"trust-pill\"><i class=\"fa-solid fa-shield-heart\" style=\"color:#dc2626;\"></i> 100% Cashless Insurance Empaneled</div>\n    </div>\n\n    <div class=\"apt-main-grid\">\n        <!-- Left: Appointment Booking Form -->\n        <div class=\"apt-form-card\">\n            <h2 style=\"font-size:1.55rem; font-weight:800; color:#0f172a; margin-bottom:8px;\">\n                Online Appointment Request\n            </h2>\n            <p style=\"font-size:0.9rem; color:#64748b; margin-bottom:28px;\">\n                Fill your details below. You will receive an immediate confirmation SMS/call with your OPD token number.\n            </p>\n\n            \n            <form method=\"POST\" action=\"\">\n                <div style=\"display:none !important; position:absolute; left:-9999px; width:0; height:0; overflow:hidden;\" aria-hidden=\"true\"><label for=\"website_url\">Leave this blank</label><input type=\"text\" id=\"website_url\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" value=\"\"><input type=\"hidden\" name=\"form_time\" value=\"1796791344\"></div>                <!-- Patient Type Selection -->\n                <div class=\"form-group-apt\">\n                    <label class=\"form-label-apt\">Patient Visit Type *</label>\n                    <div class=\"apt-radio-wrap\">\n                        <label class=\"apt-radio-label\">\n                            <input type=\"radio\" name=\"patient_type\" value=\"New Patient\" checked=\"\" style=\"accent-color:#dc2626;\"> New Patient\n                        </label>\n                        <label class=\"apt-radio-label\">\n                            <input type=\"radio\" name=\"patient_type\" value=\"Old Patient (Follow-up)\" style=\"accent-color:#dc2626;\"> Old Patient / Follow-up\n                        </label>\n                    </div>\n                </div>\n\n                <!-- Select Doctor -->\n                <div class=\"form-group-apt\">\n                    <label class=\"form-label-apt\" for=\"doctorSelect\">Consulting Doctor *</label>\n                    <select id=\"doctorSelect\" name=\"doctor\" class=\"form-input-apt\">\n                        <option value=\"Dr. Rajinder Singh (Chief Orthopedic Surgeon)\" selected=\"\">Dr. Rajinder Singh – Robotic Knee &amp; Spine Specialist</option>\n                        <option value=\"Dr. Vikas Anand (Orthopedics &amp; Sports Injuries)\">Dr. Vikas Anand – Arthroscopy &amp; Sports Medicine Specialist</option>\n                        <option value=\"First Available Senior Orthopedic Surgeon\">First Available Senior Orthopedic Consultant</option>\n                    </select>\n                </div>\n\n                <!-- Name & Phone -->\n                <div class=\"apt-form-row\">\n                    <div class=\"form-group-apt\">\n                        <label class=\"form-label-apt\" for=\"patient_name\">Patient Full Name *</label>\n                        <input type=\"text\" id=\"patient_name\" name=\"patient_name\" class=\"form-input-apt\" placeholder=\"e.g. Harpreet Kaur\" required=\"\">\n                    </div>\n\n                    <div class=\"form-group-apt\">\n                        <label class=\"form-label-apt\" for=\"phone\">Mobile Phone Number *</label>\n                        <input type=\"tel\" id=\"phone\" name=\"phone\" class=\"form-input-apt\" placeholder=\"+91 98XXX-XXXXX\" required=\"\">\n                    </div>\n                </div>\n\n                <!-- Date & Preferred Slot -->\n                <div class=\"apt-form-row\">\n                    <div class=\"form-group-apt\">\n                        <label class=\"form-label-apt\" for=\"appointment_date\">Preferred Date *</label>\n                        <input type=\"date\" id=\"appointment_date\" name=\"appointment_date\" value=\"2026-12-10\" min=\"2026-12-09\" class=\"form-input-apt\" required=\"\">\n                    </div>\n\n                    <div class=\"form-group-apt\">\n                        <label class=\"form-label-apt\" for=\"slot\">Preferred Timing Slot</label>\n                        <select id=\"slot\" name=\"slot\" class=\"form-input-apt\">\n                            <option value=\"Morning (10:00 AM - 02:00 PM)\">Morning (10:00 AM – 02:00 PM)</option>\n                            <option value=\"Evening (05:00 PM - 08:00 PM)\">Evening (05:00 PM – 08:00 PM)</option>\n                            <option value=\"Any Available Slot\">Any Available Time Slot</option>\n                        </select>\n                    </div>\n                </div>\n\n                <div class=\"form-group-apt\">\n                    <label class=\"form-label-apt\" for=\"email\">Email Address (Optional)</label>\n                    <input type=\"email\" id=\"email\" name=\"email\" class=\"form-input-apt\" placeholder=\"patient@example.com\">\n                </div>\n\n                <div class=\"form-group-apt\">\n                    <label class=\"form-label-apt\" for=\"message\">Symptoms or Health Concern</label>\n                    <textarea id=\"message\" name=\"message\" rows=\"3\" class=\"form-input-apt\" placeholder=\"e.g. Severe knee joint stiffness while walking, lower back pain radiating down leg...\"></textarea>\n                </div>\n\n                <button type=\"submit\" class=\"btn btn-primary\" style=\"width:100%; justify-content:center; padding:15px; font-size:1.05rem; font-weight:700; border-radius:10px;\">\n                    <i class=\"fa-solid fa-calendar-check\"></i> Confirm Appointment Request\n                </button>\n\n                <p style=\"font-size:0.8rem; color:#94a3b8; text-align:center; margin-top:12px; margin-bottom:0;\">\n                    <i class=\"fa-solid fa-shield-halved\"></i> Instant acknowledgment • Zero online booking charges\n                </p>\n            </form>\n        </div>\n\n        <!-- Right: Doctor Cards & Fast-Track Helpline -->\n        <div style=\"display:flex; flex-direction:column; gap:24px;\">\n            <!-- Instant WhatsApp Fast-Track -->\n            <div style=\"background:#ecfdf5; border:1.5px solid #a7f3d0; border-radius:16px; padding:24px; text-align:center;\">\n                <div style=\"width:52px; height:52px; border-radius:50%; background:#10b981; color:#ffffff; display:flex; align-items:center; justify-content:center; font-size:1.6rem; margin:0 auto 12px;\">\n                    <i class=\"fa-brands fa-whatsapp\"></i>\n                </div>\n                <h3 style=\"font-size:1.2rem; font-weight:800; color:#065f46; margin-bottom:6px;\">\n                    Fast-Track WhatsApp Booking\n                </h3>\n                <p style=\"font-size:0.88rem; color:#047857; margin-bottom:16px; line-height:1.5;\">\n                    Need an immediate slot or have an MRI/X-Ray to share? Send a WhatsApp message to our hospital care desk.\n                </p>\n                <a href=\"https://wa.me/919815012345?text=Hello%20Kalyan%20Hospital,%20I%20want%20to%20book%20an%20OPD%20appointment\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn\" style=\"background:#10b981; color:#ffffff; padding:11px 24px; border-radius:30px; font-weight:700; width:100%; justify-content:center; display:inline-flex; align-items:center; gap:8px;\">\n                    <i class=\"fa-brands fa-whatsapp\"></i> Chat on WhatsApp Now\n                </a>\n            </div>\n\n            <!-- Doctor Showcase Card 1 -->\n            <div class=\"doctor-card-modern selected\">\n                <div class=\"doctor-avatar-circle\">\n                    <i class=\"fa-solid fa-user-doctor\"></i>\n                </div>\n                <div>\n                    <h3 style=\"font-size:1.05rem; font-weight:800; color:#0f172a; margin-bottom:3px;\">\n                        Dr. Rajinder Singh\n                    </h3>\n                    <div style=\"font-size:0.8rem; color:#dc2626; font-weight:700; margin-bottom:4px;\">\n                        Chief Orthopedic &amp; Spine Surgeon\n                    </div>\n                    <p style=\"font-size:0.82rem; color:#64748b; line-height:1.4; margin:0;\">\n                        MBBS, MS (Ortho) • 30+ Years Experience • Pioneer of Fully Active Robotic Knee Arthroplasty in Punjab.\n                    </p>\n                </div>\n            </div>\n\n            <!-- Doctor Showcase Card 2 -->\n            <div class=\"doctor-card-modern\">\n                <div class=\"doctor-avatar-circle\" style=\"color:#2563eb;\">\n                    <i class=\"fa-solid fa-user-doctor\"></i>\n                </div>\n                <div>\n                    <h3 style=\"font-size:1.05rem; font-weight:800; color:#0f172a; margin-bottom:3px;\">\n                        Dr. Vikas Anand\n                    </h3>\n                    <div style=\"font-size:0.8rem; color:#2563eb; font-weight:700; margin-bottom:4px;\">\n                        Consultant Orthopedics &amp; Arthroscopy\n                    </div>\n                    <p style=\"font-size:0.82rem; color:#64748b; line-height:1.4; margin:0;\">\n                        MBBS, MS (Ortho) • Specialist in ACL/PCL Keyhole Knee Reconstruction and Sports Trauma Management.\n                    </p>\n                </div>\n            </div>\n\n            <!-- Emergency Box -->\n            <div style=\"background:#fef2f2; border:1px solid #fecaca; border-radius:16px; padding:20px; display:flex; align-items:center; gap:16px;\">\n                <div style=\"width:48px; height:48px; border-radius:12px; background:#ef4444; color:#ffffff; display:flex; align-items:center; justify-content:center; font-size:1.3rem; flex-shrink:0;\">\n                    <i class=\"fa-solid fa-phone-volume\"></i>\n                </div>\n                <div>\n                    <div style=\"font-size:0.8rem; text-transform:uppercase; font-weight:800; color:#ef4444;\">Emergency Helpline</div>\n                    <a href=\"tel:+919915148877\" style=\"font-size:1.15rem; font-weight:800; color:#0f172a; text-decoration:none;\">\n                        +91-99151-48877                    </a>\n                    <div style=\"font-size:0.75rem; color:#64748b;\">24 Hours Trauma &amp; Ambulance Support</div>\n                </div>\n            </div>\n        </div>\n    </div>\n</div>"
+      }
+    ],
+    "forms": [
+      {
+        "id": null,
+        "className": null,
+        "action": null,
+        "method": "POST",
+        "fields": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "website_url",
+            "id": "website_url",
+            "placeholder": null,
+            "required": false,
+            "label": "Leave this blank"
+          },
+          {
+            "tag": "input",
+            "type": "hidden",
+            "name": "form_time",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "patient_type",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "patient_type",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "name": "doctor",
+            "id": "doctorSelect",
+            "placeholder": null,
+            "required": false,
+            "label": "Consulting Doctor *",
+            "options": [
+              {
+                "value": "Dr. Rajinder Singh (Chief Orthopedic Surgeon)",
+                "text": "Dr. Rajinder Singh – Robotic Knee & Spine Specialist"
+              },
+              {
+                "value": "Dr. Vikas Anand (Orthopedics & Sports Injuries)",
+                "text": "Dr. Vikas Anand – Arthroscopy & Sports Medicine Specialist"
+              },
+              {
+                "value": "First Available Senior Orthopedic Surgeon",
+                "text": "First Available Senior Orthopedic Consultant"
+              }
+            ]
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "patient_name",
+            "id": "patient_name",
+            "placeholder": "e.g. Harpreet Kaur",
+            "required": true,
+            "label": "Patient Full Name *"
+          },
+          {
+            "tag": "input",
+            "type": "tel",
+            "name": "phone",
+            "id": "phone",
+            "placeholder": "+91 98XXX-XXXXX",
+            "required": true,
+            "label": "Mobile Phone Number *"
+          },
+          {
+            "tag": "input",
+            "type": "date",
+            "name": "appointment_date",
+            "id": "appointment_date",
+            "placeholder": null,
+            "required": true,
+            "label": "Preferred Date *"
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "name": "slot",
+            "id": "slot",
+            "placeholder": null,
+            "required": false,
+            "label": "Preferred Timing Slot",
+            "options": [
+              {
+                "value": "Morning (10:00 AM - 02:00 PM)",
+                "text": "Morning (10:00 AM – 02:00 PM)"
+              },
+              {
+                "value": "Evening (05:00 PM - 08:00 PM)",
+                "text": "Evening (05:00 PM – 08:00 PM)"
+              },
+              {
+                "value": "Any Available Slot",
+                "text": "Any Available Time Slot"
+              }
+            ]
+          },
+          {
+            "tag": "input",
+            "type": "email",
+            "name": "email",
+            "id": "email",
+            "placeholder": "patient@example.com",
+            "required": false,
+            "label": "Email Address (Optional)"
+          },
+          {
+            "tag": "textarea",
+            "type": null,
+            "name": "message",
+            "id": "message",
+            "placeholder": "e.g. Severe knee joint stiffness while walking, lower back pain radiating down leg...",
+            "required": false,
+            "label": "Symptoms or Health Concern"
+          }
+        ]
+      }
+    ],
+    "tables": [],
+    "internalLinks": [
+      "/",
+      "/about-hospital/",
+      "/dr-rajinder-singh/",
+      "/dr-vikas-anand/",
+      "/our-team/",
+      "/testimonials/",
+      "/press-release/",
+      "/facilities/",
+      "/equipment/",
+      "/orthopedic-services-and-treatments/",
+      "/endoscopic-spine-surgery/",
+      "/aclpcl-arthroscopy-surgery/",
+      "/arthritis/",
+      "/arthroscopy/",
+      "/backpain-treatment-in-ludhiana/",
+      "/truma-surgery/",
+      "/hip-replacement-surgery/",
+      "/pediatric-orthopedic-hospital/",
+      "/physiotherapy/",
+      "/revision-knee-replacement/",
+      "/shoulder-replacement-surgery/",
+      "/sports-injuries/",
+      "/total-joint-replacement/",
+      "/knee-replacement/",
+      "/robotic-knee-surgery-in-ludhiana/",
+      "/hi-tech-laboratory-and-diagnostic-centre/",
+      "/colour-doppler-test-in-ludhiana/",
+      "/ct-scan-centre-in-ludhiana/",
+      "/digital-x-ray-cost-in-ludhiana/",
+      "/echocardiography-test-in-punjab/",
+      "/fibro-scan-in-ludhiana/",
+      "/mammography-test-in-ludhiana/",
+      "/mri-scan-centre-in-ludhiana/",
+      "/ultrasound-scan-in-ludhiana/",
+      "/orthopedic-hospital-in-srinagar/",
+      "/spine-surgery-in-jammu/",
+      "/knee-replacement-in-srinagar/",
+      "/ortho-hospital-near-bathinda/",
+      "/ortho-hospital-near-firozpur/",
+      "/ortho-hospital-near-jagraon/",
+      "/ortho-hospital-near-moga/",
+      "/ortho-hospital-near-patiala/",
+      "/ortho-hospital-near-sangrur/",
+      "/robotic-knee-replacement-in-amritsar/",
+      "/robotic-knee-replacement-in-hoshiarpur/",
+      "/robotic-knee-replacement-in-patiala/",
+      "/robotic-knee-replacement-in-jalandhar/",
+      "/robotic-knee-replacement-in-phagwara/",
+      "/robotic-knee-replacement-in-sanaur/",
+      "/insurance/",
+      "/clinic-tour/",
+      "/video-gallery/",
+      "/contact-us/",
+      "/appointment/",
+      "/faqs/",
+      "/get-a-free-quote/",
+      "/blog/",
+      "/knee-health-assessment/"
+    ],
+    "externalLinks": [
+      {
+        "href": "https://www.facebook.com/kalyanhospitalludhiana/",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/kalyan__hospital/",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/919815012345?text=Hello%20Kalyan%20Hospital,%20I%20want%20to%20book%20an%20OPD%20appointment",
+        "text": "Chat on WhatsApp Now"
+      },
+      {
+        "href": "https://wa.me/919915048877",
+        "text": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital Logo",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited Hospital",
+        "title": null,
+        "width": "46",
+        "height": "46",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital",
+        "title": null,
+        "width": "50",
+        "height": "50",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "localPublicPath": "/assets/images/logo/nabh-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      }
+    ],
+    "videos": [],
+    "iframes": [],
+    "documents": []
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "https://kalyanhospital.com/assets/css/style.css?v=1795000806"
+    ],
+    "scripts": [
+      "https://kalyanhospital.com/assets/js/tailwind.min.js",
+      "https://kalyanhospital.com/assets/js/script.js?v=1794994878",
+      "https://kalyanhospital.com/chatbot/chatbot.js",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=kalyanRenderAllTurnstiles"
+    ]
+  }
+}

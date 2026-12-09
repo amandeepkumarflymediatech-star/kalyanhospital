@@ -1,0 +1,768 @@
+{
+  "url": "https://kalyanhospital.com/video-gallery/?category=Spine+Surgery",
+  "finalUrl": "https://kalyanhospital.com/video-gallery/?category=Spine+Surgery",
+  "slug": "video-gallery__q_category-Spine-Surgery",
+  "route": "/video-gallery/?category=Spine+Surgery",
+  "status": 200,
+  "redirected": false,
+  "sitemap": {
+    "inSitemap": false,
+    "lastmod": null,
+    "changefreq": null,
+    "priority": null
+  },
+  "seo": {
+    "title": "Our Testimonial and Treatment Procedures Videos",
+    "description": "Check out our testimonial videos of our satisfied patients and even watch the live procedures performed at our centre.",
+    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, video gallery",
+    "robots": "index, follow",
+    "canonical": "https://kalyanhospital.com/video-gallery/",
+    "openGraph": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Our Testimonial and Treatment Procedures Videos",
+      "description": "Check out our testimonial videos of our satisfied patients and even watch the live procedures performed at our centre.",
+      "url": "https://kalyanhospital.com/video-gallery/",
+      "site_name": "Kalyan Hospital",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:type": "image/png",
+      "image:alt": "Kalyan Hospital"
+    },
+    "twitter": {
+      "card": "summary",
+      "title": "Our Testimonial and Treatment Procedures Videos",
+      "description": "Check out our testimonial videos of our satisfied patients and even watch the live procedures performed at our centre.",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": "X-UA-Compatible",
+        "content": "ie=edge"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Hospital",
+        "@id": "https://kalyanhospital.com/#hospital",
+        "name": "Kalyan Hospital",
+        "alternateName": "Kalyan Hospital Ludhiana",
+        "description": "Premier NABH accredited orthopedic hospital in Ludhiana specializing in robotic knee replacement and endoscopic spine surgery.",
+        "url": "https://kalyanhospital.com/",
+        "logo": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "image": "https://kalyanhospital.com/assets/images/about/about-hospital-building.jpg",
+        "telephone": "+91-99150-48877",
+        "emergencyTelephone": "+91-99151-48877",
+        "email": "kalyanhospitalhelpline@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Div. No. 3 Chowk, Samrala Road, Ludhiana",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141008",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.9084,
+          "longitude": 75.8573
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "22:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/kalyanhospitalludhiana/",
+          "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+          "https://www.instagram.com/kalyan__hospital/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "VideoObject",
+            "position": 1,
+            "name": "Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital",
+            "description": "⚠️ Back Pain? Don't Ignore the Warning Signs!\n\nPain while sitting, bending or walking may indicate muscle strain, slipped disc or spine-related problems.\n\n🚨 Watch out for:\n* Pain radiating to the legs\n* Numbness or tingling\n* Leg weakness\n\n🩺 Understand the cause and seek the right medical advice. Treatment depends on proper diagnosis.\n\nTo know more information:\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n#BackPain #SpineHealth #SlippedDisc #BackPainAwareness #OrthopaedicCare #Ludhiana #KalyanHospital #Physiotherapy #SpineCare",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/_TYvU4zM5a4/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-11-06T06:25:06+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=_TYvU4zM5a4",
+            "embedUrl": "https://www.youtube.com/embed/_TYvU4zM5a4"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 2,
+            "name": "Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana",
+            "description": "⚠️ Back Pain Isn’t Always Normal!\n\n🩺 Common causes include muscle strain, prolonged sitting and spinal disc problems.\n\n🚨 Leg pain, numbness or weakness? Seek medical evaluation. Sudden bladder or bowel control changes require emergency care.\n\n👉 Know the warning signs. Save & share!\n\n#KalyanHospital #BackPain #SpineHealth #BackPainAwareness #OrthopaedicCare #Ludhiana #HealthAwareness",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/cwNiWfpDaCo/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-27T13:05:46+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=cwNiWfpDaCo",
+            "embedUrl": "https://www.youtube.com/embed/cwNiWfpDaCo"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 3,
+            "name": "Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana",
+            "description": "🦴 Long Study Hours? Care for Your Spine! 💙\n\nAt Shri Aurobindo College of Commerce and Management, a spine health awareness session highlighted simple habits for better spine care:\n\n✅ Maintain a comfortable sitting posture\n✅ Take regular movement breaks\n✅ Stay physically active  \n\n💡 Sit right. Move more. Care for your spine!\n\nTo Know More Information\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n#KalyanHospital #SpineHealth #PostureAwareness #SpineCare #StudentHealth #Ludhiana",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/wBRRsohbEIY/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-22T09:18:44+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=wBRRsohbEIY",
+            "embedUrl": "https://www.youtube.com/embed/wBRRsohbEIY"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 4,
+            "name": "Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana",
+            "description": "🦴 Back pain doesn’t always mean surgery.\n\nBack pain can have several causes, \nincluding muscle strain, posture-related issues and spinal conditions. The appropriate approach depends on the underlying cause, symptoms and individual medical assessment.\n\n⚠️ Don’t ignore persistent pain or self-diagnose. Seek medical advice if your symptoms continue, worsen or interfere with daily activities. Sudden severe pain, new leg weakness, numbness around the groin or loss of bladder or bowel control requires urgent medical attention.\n\nRemember, not every case of back pain requires surgery. Understanding the cause is an important step towards appropriate management.\n\n#BackPainAwareness #SpineHealth #BackPain #HealthAwareness #SpinalHealth #KalyanHospital #Ludhiana",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/vUQuKq6NX4Q/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-19T07:39:26+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=vUQuKq6NX4Q",
+            "embedUrl": "https://www.youtube.com/embed/vUQuKq6NX4Q"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 5,
+            "name": "ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana",
+            "description": "🦴 ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਮਰੀਜ਼ਾਂ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\n🏥 ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ ਵੱਲੋਂ 15 ਅਤੇ 16 ਅਕਤੂਬਰ ਨੂੰ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ ਨਾਲ ਜੂਝ ਰਹੇ ਮਰੀਜ਼ਾਂ ਲਈ ਵਿਸ਼ੇਸ਼ ਕੈਂਪ ਲਗਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।\n\n✨ ਕੈਂਪ ਦੀਆਂ ਮੁੱਖ ਸਹੂਲਤਾਂ:\n✅ ਮੁਫ਼ਤ ਮੈਡੀਕਲ ਸਲਾਹ\n✅ ਮੁਫ਼ਤ ਦਵਾਈਆਂ (ਉਪਲਬਧਤਾ ਅਤੇ ਯੋਗਤਾ ਅਨੁਸਾਰ)\n✅ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਅਨੁਸਾਰ ਫਿਜ਼ਿਓਥੈਰੇਪੀ  \n\n💙 ਆਪਣੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਮੱਸਿਆ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਨਾ ਕਰੋ।\n\n📞 ਅੱਜ ਹੀ ਸੰਪਰਕ ਕਰੋ ਅਤੇ ਕੈਂਪ ਬਾਰੇ ਜਾਣਕਾਰੀ ਲਵੋ!\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n\n#KalyanHospital #SpineCare #SpineCamp #ਰੀੜ੍ਹਦੀਹੱਡੀ #ਮੁਫ਼ਤਮੈਡੀਕਲਕੈਂਪ #OrthopedicCare #Ludhiana #PunjabHealthcare #SpineHealth #ਲੁਧਿਆਣਾ",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/ycng0aGnQNY/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-15T08:07:09+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=ycng0aGnQNY",
+            "embedUrl": "https://www.youtube.com/embed/ycng0aGnQNY"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 6,
+            "name": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital",
+            "description": "🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guidance from experienced healthcare professionals at Kalyan Hospital & Kalyan Diagnostics.\n\n📅 15–16 October 2026 | 2 Days Only\n\n🎁 Camp Benefits:\n✅ Free consultation\n✅ Free dietary consultation\n✅ Free BMD test\n✅ Physiotherapy as advised by consultants\n✅ 50% OFF on MRI & X-rays\n\n👨‍⚕️ Dr. Harish Kabir, Consultant Radiologist, invites you and your loved ones to participate.\n\n📢 Don't miss this opportunity! Share this post with family and friends who may benefit.\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n\nTests and physiotherapy are subject to clinical advice and camp terms.\n\n#KalyanHospital #KalyanDiagnostics #SpineCareCamp #FreeMedicalCamp #SpineCare #BackPain #SpinalHealth #MRI #XRay #BMDTest #Physiotherapy #Ludhiana",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/zRYQtNILj_g/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-14T04:30:50+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=zRYQtNILj_g",
+            "embedUrl": "https://www.youtube.com/embed/zRYQtNILj_g"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 7,
+            "name": "Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics",
+            "description": "🦴 Back Pain or Spine Problems? Get Expert Guidance at Our World Spine Day Camp!\n\nYour spine supports you every day. This World Spine Day, take a step towards better spine health with Kalyan Diagnostics, Ludhiana. 💙\n\n👩‍⚕️ Dr. Shefali | Senior Consultant Radiologist invites you to our special spine health camp!\n\n📅 15th & 16th October\n\n🎁 Camp Benefits:\n✅ Free consultations for spine patients\n✅ Free DMT\n✅ Free physiotherapy consultations\n✅ Free diet consultations\n🩻 50% concession on X-ray and MRI scans, as specified by the camp\n\n💙 Don't ignore persistent back or spine discomfort. Get professional guidance and understand your options.\n\n👉 Visit the camp on 15th or 16th October! Share this post with someone who may benefit.\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-7742\n\n#KalyanDiagnostics #KalyanHospital #WorldSpineDay #WorldSpineDay2026 #SpineHealth #BackPain #SpineCare #Physiotherapy #Radiology #MRI #XRay",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/Z9r3__evKDI/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-13T10:36:12+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=Z9r3__evKDI",
+            "embedUrl": "https://www.youtube.com/embed/Z9r3__evKDI"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 8,
+            "name": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital",
+            "description": "🦴 WORLD SPINE DAY SPECIAL | FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nExperiencing back pain or spinal problems? Get your spine checked at Kalyan Hospital, Ludhiana, on 15–16 October 2026.\n\n🎁 Camp Benefits:\n✅ Free consultation\n✅ Free BMD test\n✅ Free physiotherapy, as advised\n✅ 50% OFF on prescribed MRI & X-rays\n\n👨‍⚕️ Dr. Harpreet Singh, Senior Consultant, Radiology Department, invites you to take advantage of this camp.\n\n📅 Dates: 15–16 October 2026\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-7742\n\n👉 Share this with family and friends who may benefit!\n\nServices are subject to clinical assessment and camp terms.\n\n#KalyanHospital #WorldSpineDay #SpineCareCamp #SpineHealth #BackPain #SpinalProblems #FreeMedicalCamp #BMDTest #Physiotherapy #MRI #XRay",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/IgLX72IOmfE/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-13T09:19:01+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=IgLX72IOmfE",
+            "embedUrl": "https://www.youtube.com/embed/IgLX72IOmfE"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 9,
+            "name": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital",
+            "description": "🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guidance from experienced healthcare professionals at Kalyan Hospital & Kalyan Diagnostics.\n\n📅 15–16 October 2026 | 2 Days Only\n\n🎁 Camp Benefits:\n✅ Free consultation\n✅ Free dietary consultation\n✅ Free BMD test\n✅ Physiotherapy as advised by consultants\n✅ 50% OFF on MRI & X-rays\n\n👨‍⚕️ Dr. Harish Kabir, Consultant Radiologist, invites you and your loved ones to participate.\n\n📢 Don't miss this opportunity! Share this post with family and friends who may benefit.\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n\nTests and physiotherapy are subject to clinical advice and camp terms.\n\n#KalyanHospital #KalyanDiagnostics #SpineCareCamp #MedicalCamp #SpineCare #BackPain #SpinalHealth #MRI #XRay #BMDTest #Physiotherapy #Ludhiana",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/dZSK2lk3Clk/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-13T06:58:35+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=dZSK2lk3Clk",
+            "embedUrl": "https://www.youtube.com/embed/dZSK2lk3Clk"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 10,
+            "name": "🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital",
+            "description": "🦴💙 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਜਾਂਚ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\nਕੀ ਤੁਸੀਂ ਜਾਂ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਵਿੱਚ ਕੋਈ ਪਿੱਠ ਦਰਦ, ਜੋੜਾਂ ਜਾਂ ਹੱਡੀਆਂ ਨਾਲ ਜੁੜੀ ਸਮੱਸਿਆ ਤੋਂ ਪਰੇਸ਼ਾਨ ਹੈ? ਆਪਣੀ ਸਿਹਤ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਨਾ ਕਰੋ!\n\n🏥 Kalyan Hospital, Ludhiana ਵੱਲੋਂ ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਦੇ ਮੌਕੇ ’ਤੇ 15 ਅਤੇ 16 ਅਕਤੂਬਰ 2026 ਨੂੰ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ ਲਗਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।\n\n✨ ਕੈਂਪ ਵਿੱਚ ਮਿਲਣ ਵਾਲੀਆਂ ਸਹੂਲਤਾਂ:\n✅ ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਮੁਫ਼ਤ ਜਾਂਚ\n✅ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਅਨੁਸਾਰ ਫਿਜ਼ੀਓਥੈਰੇਪੀ\n✅ ਡਾਇਟੀਸ਼ੀਅਨ ਵੱਲੋਂ ਖੁਰਾਕ ਸੰਬੰਧੀ ਸਲਾਹ\n✅ X-ray ਅਤੇ MRI ’ਤੇ 50% ਛੂਟ  \n\n💙 ਸਾਡਾ ਉਦੇਸ਼ ਹੈ ਕਿ ਸ਼ਹਿਰ ਵਾਸੀਆਂ ਨੂੰ ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਿਹਤ ਪ੍ਰਤੀ ਜਾਗਰੂਕ ਕੀਤਾ ਜਾਵੇ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਾਹਿਰਾਂ ਤੋਂ ਸਲਾਹ ਲੈਣ ਦਾ ਮੌਕਾ ਮਿਲੇ।\n\n📢 ਆਪਣੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਜਲਦੀ ਕਰਵਾਓ! ਜੇ ਤੁਹਾਡੇ ਕਿਸੇ ਜਾਣਕਾਰ ਨੂੰ ਹੱਡੀਆਂ ਜਾਂ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਨਾਲ ਜੁੜੀ ਸਮੱਸਿਆ ਹੈ, ਤਾਂ ਇਹ ਜਾਣਕਾਰੀ ਉਨ੍ਹਾਂ ਨਾਲ ਵੀ ਸਾਂਝੀ ਕਰੋ।\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n#KalyanHospital #WorldSpineDay2026 #Ludhiana #OrthopedicHospital #SpineHealth #BoneHealth #MedicalCamp #BackPainAwareness #Physiotherapy #MRI #XRay #ਲੁਧਿਆਣਾ #ਹੱਡੀਆਂਦੀਸਿਹਤ #ਸਪਾਈਨਡੇ",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/sAydcP2pK-o/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-12T12:29:55+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=sAydcP2pK-o",
+            "embedUrl": "https://www.youtube.com/embed/sAydcP2pK-o"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 11,
+            "name": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital",
+            "description": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਿਹਤ ਲਈ ਖ਼ਾਸ ਮੈਡੀਕਲ ਕੈਂਪ! 💙\n\nਕੀ ਤੁਹਾਨੂੰ ਪਿੱਠ ਦਰਦ, ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਜਾਂ ਜੋੜਾਂ ਨਾਲ ਜੁੜੀ ਕੋਈ ਸਮੱਸਿਆ ਹੈ? ਆਪਣੀ ਸਿਹਤ ਪ੍ਰਤੀ ਜਾਗਰੂਕ ਬਣੋ ਅਤੇ ਮਾਹਿਰਾਂ ਤੋਂ ਸਲਾਹ ਲੈਣ ਦਾ ਮੌਕਾ ਪ੍ਰਾਪਤ ਕਰੋ।\n\n🏥 Kalyan Hospital, Ludhiana ਵੱਲੋਂ ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਦੇ ਮੌਕੇ ’ਤੇ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ ਲਗਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।\n\n📅 15 ਅਤੇ 16 ਅਕਤੂਬਰ 2026\n\n✨ ਕੈਂਪ ਵਿੱਚ ਮਿਲਣ ਵਾਲੀਆਂ ਸਹੂਲਤਾਂ:\n✅ ਮੁਫ਼ਤ OPD ਸਲਾਹ\n✅ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਅਨੁਸਾਰ ਫਿਜ਼ੀਓਥੈਰੇਪੀ\n✅ ਮੁਫ਼ਤ OPD ਦਵਾਈਆਂ\n✅ ਮੁਫ਼ਤ BMD ਟੈਸਟ\n✅ ਡਾਇਟੀਸ਼ੀਅਨ ਵੱਲੋਂ ਮੁਫ਼ਤ ਖੁਰਾਕ ਸੰਬੰਧੀ ਸਲਾਹ\n✅ MRI ਅਤੇ X-ray ’ਤੇ 50% ਛੂਟ\n\n💡 ਜਾਣੋ ਕਿ ਹੱਡੀਆਂ ਦੀ ਮਜ਼ਬੂਤੀ ਲਈ ਕੀ ਖਾਣਾ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਦਾ ਧਿਆਨ ਰੱਖਣਾ ਜ਼ਰੂਰੀ ਹੈ।\n\n📢 ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਸ਼ੁਰੂ ਹੋ ਚੁੱਕੀ ਹੈ! ਆਪਣੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਜਲਦੀ ਕਰਵਾਓ ਅਤੇ ਇਸ ਜਾਣਕਾਰੀ ਨੂੰ ਆਪਣੇ ਪਰਿਵਾਰ ਤੇ ਦੋਸਤਾਂ ਨਾਲ ਵੀ ਸਾਂਝਾ ਕਰੋ।\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n#KalyanHospital #WorldSpineDay2026 #Ludhiana #OrthopedicHospital #SpineHealth #BoneHealth #BackPainAwareness #Physiotherapy #BMDTest #MRI #XRay #MedicalCamp #ਸਪਾਈਨਡੇ #ਹੱਡੀਆਂਦੀਸਿਹਤ #ਲੁਧਿਆਣਾ",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/8q7D1Nw6-5Y/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-12T11:16:18+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=8q7D1Nw6-5Y",
+            "embedUrl": "https://www.youtube.com/embed/8q7D1Nw6-5Y"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 12,
+            "name": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ",
+            "description": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੌਕੇ ਕਲਿਆਣ ਹਸਪਤਾਲ ਵੱਲੋਂ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ! 🏥\n\nਲੁਧਿਆਣਾ ਵਾਸੀਓ, ਆਪਣੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਿਹਤ ਪ੍ਰਤੀ ਜਾਗਰੂਕ ਹੋਣ ਦਾ ਸਮਾਂ ਹੈ। 💙\n\n📅 15 ਅਤੇ 16 ਅਕਤੂਬਰ 2026\n\nਕੈਂਪ ਦੌਰਾਨ ਪ੍ਰਾਪਤ ਕਰੋ:\n✅ ਮੁਫ਼ਤ ਓਪੀਡੀ ਸਲਾਹ\n✅ ਮੁਫ਼ਤ ਫਿਜ਼ੀਓਥੈਰੇਪੀ (ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਅਨੁਸਾਰ)\n✅ ਮੁਫ਼ਤ ਓਪੀਡੀ ਦਵਾਈਆਂ\n✅ ਮੁਫ਼ਤ BMD ਟੈਸਟ\n✅ ਮੁਫ਼ਤ ਡਾਇਟ ਕਨਸਲਟੇਸ਼ਨ\n🎯 MRI ਅਤੇ X-ray 'ਤੇ 50% ਛੋਟ\n\n💙 ਆਪਣੀ ਸਿਹਤ ਨੂੰ ਤਰਜੀਹ ਦਿਓ! ਇਸ ਵਿਸ਼ੇਸ਼ ਕੈਂਪ ਦਾ ਲਾਭ ਲੈਣ ਲਈ ਅੱਜ ਹੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕਰਵਾਓ।\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n📩 ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਅਤੇ ਹੋਰ ਜਾਣਕਾਰੀ ਲਈ ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।\n\n#KalyanHospital #WorldSpineDay #SpineHealth #Ludhiana #MedicalCamp #OrthopedicHospital #BackPain #SpineCare #Physiotherapy #HealthAwareness #ਲੁਧਿਆਣਾ #ਰੀੜ੍ਹਦੀਹੱਡੀ",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/rD4moNizbhs/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-12T10:22:14+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=rD4moNizbhs",
+            "embedUrl": "https://www.youtube.com/embed/rD4moNizbhs"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 13,
+            "name": "🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital",
+            "description": "🦴 Back pain, neck pain or leg pain? Don’t ignore it.\n\nKalyan Hospital, Ludhiana is organising a 2-Day Spine Health Camp on 15th & 16th October 2026.\n\n👨‍⚕️ Dr. Rajinder Singh\n* 30+ years of orthopaedic experience\n* 35,000+ surgeries\n\nAt the camp, eligible services/offers may include:\n✅ Free OPD Consultation\n✅ BMD Test\n✅ Diet Consultation\n✅ Physiotherapy for 1 week\n✅ Free medicines\n✅ 50% OFF on X-Ray & MRI, as advised\n\n📅 Registration: 15th & 16th October\n⏰ 9 AM – 6 PM\n\n👉 Don’t ignore persistent spine pain. Register for the camp today.\n\n📞 9115111509 | 9877977422\n📍 Division No. 3, Samrala Road, Near Fire Brigade, Ludhiana, Punjab – 141008\n\nServices, investigations and discounts are subject to medical advice and applicable terms.\n\n#KalyanHospital #KalyanHospitalLudhiana #SpineHealthCamp #SpineCare #SpineHealth #BackPain #NeckPain #LegPain #OrthopaedicCare",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/fZdoBtkESiM/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-03T07:40:33+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=fZdoBtkESiM",
+            "embedUrl": "https://www.youtube.com/embed/fZdoBtkESiM"
+          }
+        ]
+      }
+    ]
+  },
+  "content": {
+    "h1": [
+      "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana"
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h2",
+        "text": "Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital"
+      },
+      {
+        "tag": "h3",
+        "text": "Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital"
+      },
+      {
+        "tag": "h3",
+        "text": "Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h3",
+        "text": "Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h3",
+        "text": "Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h3",
+        "text": "ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h3",
+        "text": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital"
+      },
+      {
+        "tag": "h3",
+        "text": "Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics"
+      },
+      {
+        "tag": "h3",
+        "text": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital"
+      },
+      {
+        "tag": "h3",
+        "text": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital"
+      },
+      {
+        "tag": "h3",
+        "text": "🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital"
+      },
+      {
+        "tag": "h3",
+        "text": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital"
+      },
+      {
+        "tag": "h3",
+        "text": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ"
+      },
+      {
+        "tag": "h3",
+        "text": "🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital"
+      },
+      {
+        "tag": "h3",
+        "text": "Subscribe to Kalyan Hospital Official YouTube Channel"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Video Gallery",
+        "href": null
+      }
+    ],
+    "cleanText": "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana\n\nWatch robotic knee replacement surgeries, endoscopic spine procedures, patient recovery testimonials, and doctor talks from Kalyan Hospital Ludhiana.\n\nHome\n\nHome\n\nVideo Gallery\n\n★ Featured Showcase\n\nSpine Surgery \n\nBack Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital \n\n⚠️ Back Pain? Don't Ignore the Warning Signs!\n\nPain while sitting, bending or walking may indicate muscle strain, slipped disc or spine-related problems.\n\n🚨 Watch out for:\n* Pain radiating to the legs\n* Numbness or tingling\n* Leg weakness\n\n🩺 Understand the cause and seek the right medical advice. Treatment depends on proper diagnosis.\n\nTo know more information:\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n#BackPain #SpineHealth #SlippedDisc #BackPainAwareness #OrthopaedicCare #Ludhiana #KalyanHospital #Physiotherapy #SpineCare \n\nWatch Full Video\n\nAll Videos (13)\n\nJoint Care \n\nOrthopedics \n\nRobotic Knee Surgery \n\nSpine Surgery \n\nVisit YouTube Channel →\n\nSpine Surgery\n\nBack Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital \n\n⚠️ Back Pain? Don't Ignore the Warning Signs!\n\nPain while sitting, bending or walking may indicate muscle stra...\n\nNov 2026 \n\nWatch Now\n\nSpine Surgery\n\nBack Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana \n\n⚠️ Back Pain Isn’t Always Normal!\n\n🩺 Common causes include muscle strain, prolonged sitting and spinal disc pr...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\nLong Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana \n\n🦴 Long Study Hours? Care for Your Spine! 💙\n\nAt Shri Aurobindo College of Commerce and Management, a spine heal...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\nBack Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana \n\n🦴 Back pain doesn’t always mean surgery.\n\nBack pain can have several causes, \nincluding muscle strain, posture...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\nਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana \n\n🦴 ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਮਰੀਜ਼ਾਂ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\n🏥 ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ ਵੱਲੋਂ 15 ਅਤੇ 16 ਅਕਤੂਬਰ ਨੂੰ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀਆ...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital \n\n🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guida...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\nFree Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics \n\n🦴 Back Pain or Spine Problems? Get Expert Guidance at Our World Spine Day Camp!\n\nYour spine supports you every...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital \n\n🦴 WORLD SPINE DAY SPECIAL | FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nExperiencing back pain or spinal problems? Ge...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital \n\n🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guida...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital \n\n🦴💙 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਜਾਂਚ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\nਕੀ ਤੁਸੀਂ ਜਾਂ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਵਿੱਚ ਕੋਈ ਪਿੱ...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital \n\n🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਿਹਤ ਲਈ ਖ਼ਾਸ ਮੈਡੀਕਲ ਕੈਂਪ! 💙\n\nਕੀ ਤੁਹਾਨੂੰ ਪਿੱਠ ਦਰਦ, ਰੀੜ੍ਹ ਦੀ ਹੱ...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ \n\n🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੌਕੇ ਕਲਿਆਣ ਹਸਪਤਾਲ ਵੱਲੋਂ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ! 🏥\n\nਲੁਧਿਆਣਾ ਵਾਸੀਓ, ਆਪਣੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਿਹਤ ਪ੍ਰਤ...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital \n\n🦴 Back pain, neck pain or leg pain? Don’t ignore it.\n\nKalyan Hospital, Ludhiana is organising a 2-Day Spine He...\n\nOct 2026 \n\nWatch Now\n\nOfficial Hospital Channel\n\nSubscribe to Kalyan Hospital Official YouTube Channel\n\nGet weekly expert doctor guidance, walking tests of joint replacement patients, live robotic surgery demonstrations, and spine health tips directly on YouTube.\n\nReal Patient Recoveries\n\nRobotic Surgery Demos\n\nSpine Health Tips\n\nSubscribe on YouTube\n\nVideo Player\n×",
+    "wordCount": 706,
+    "mainHtml": "\n\n<!-- Custom CSS for Video Gallery -->\n<style>\n    .video-card {\n        background: #ffffff;\n        border-radius: 14px;\n        overflow: hidden;\n        border: 1px solid #e2e8f0;\n        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);\n        display: flex;\n        flex-direction: column;\n        transition: transform 0.25s ease, box-shadow 0.25s ease;\n        cursor: pointer;\n    }\n    .video-card:hover {\n        transform: translateY(-5px);\n        box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.12);\n    }\n    .video-thumb-wrap {\n        position: relative;\n        width: 100%;\n        padding-bottom: 56.25%; /* 16:9 Aspect Ratio */\n        background: #0f172a;\n        overflow: hidden;\n    }\n    .video-thumb-img {\n        position: absolute;\n        top: 0;\n        left: 0;\n        width: 100%;\n        height: 100%;\n        object-fit: cover;\n        transition: transform 0.3s ease;\n    }\n    .video-card:hover .video-thumb-img {\n        transform: scale(1.05);\n    }\n    .video-play-btn {\n        position: absolute;\n        top: 50%;\n        left: 50%;\n        transform: translate(-50%, -50%);\n        width: 54px;\n        height: 54px;\n        border-radius: 50%;\n        background: #ef4444;\n        color: #ffffff;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        font-size: 1.25rem;\n        box-shadow: 0 8px 20px rgba(239, 68, 68, 0.5);\n        transition: transform 0.2s ease, background-color 0.2s ease;\n    }\n    .video-card:hover .video-play-btn {\n        transform: translate(-50%, -50%) scale(1.15);\n        background: #dc2626;\n    }\n    .video-cat-badge {\n        position: absolute;\n        bottom: 12px;\n        left: 12px;\n        background: rgba(15, 23, 42, 0.85);\n        backdrop-filter: blur(4px);\n        color: #ffffff;\n        font-size: 0.75rem;\n        font-weight: 700;\n        padding: 4px 10px;\n        border-radius: 20px;\n    }\n    .video-modal-overlay {\n        position: fixed;\n        inset: 0;\n        background: rgba(15, 23, 42, 0.85);\n        backdrop-filter: blur(6px);\n        display: none;\n        align-items: center;\n        justify-content: center;\n        z-index: 99999;\n        padding: 20px;\n    }\n    .video-modal-overlay.active {\n        display: flex;\n    }\n    .video-modal-container {\n        width: 100%;\n        max-width: 900px;\n        background: #000000;\n        border-radius: 16px;\n        overflow: hidden;\n        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);\n    }\n    .video-modal-iframe-wrap {\n        position: relative;\n        padding-bottom: 56.25%;\n        height: 0;\n    }\n    .video-modal-iframe-wrap iframe {\n        position: absolute;\n        top: 0;\n        left: 0;\n        width: 100%;\n        height: 100%;\n        border: none;\n    }\n    .video-modal-bar {\n        background: #0f172a;\n        padding: 14px 20px;\n        display: flex;\n        align-items: center;\n        justify-content: space-between;\n    }\n\n    /* Featured Video Spotlight */\n    .featured-video-spotlight {\n        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);\n        border-radius: 20px;\n        padding: 32px;\n        color: #ffffff;\n        margin-bottom: 48px;\n        box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.3);\n        border: 1px solid rgba(255, 255, 255, 0.08);\n    }\n    .featured-video-grid {\n        display: grid;\n        grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);\n        gap: 32px;\n        align-items: center;\n    }\n    .featured-video-title {\n        font-size: 1.6rem;\n        font-weight: 800;\n        line-height: 1.35;\n        margin-bottom: 14px;\n        color: #ffffff;\n    }\n    .featured-video-desc {\n        color: #94a3b8;\n        font-size: 0.95rem;\n        line-height: 1.6;\n        margin-bottom: 24px;\n    }\n    .featured-video-btn {\n        padding: 12px 28px;\n        border-radius: 30px;\n        font-weight: 700;\n        display: inline-flex;\n        align-items: center;\n        gap: 10px;\n        background: #ef4444;\n        color: #ffffff;\n        border: none;\n        cursor: pointer;\n        transition: all 0.2s ease;\n        box-shadow: 0 8px 20px -4px rgba(239, 68, 68, 0.5);\n        font-size: 0.95rem;\n    }\n    .featured-video-btn:hover {\n        background: #dc2626;\n        transform: translateY(-2px);\n        box-shadow: 0 12px 24px -4px rgba(239, 68, 68, 0.6);\n    }\n\n    /* Category Filter Tabs Wrap */\n    .video-filter-bar {\n        display: flex;\n        flex-wrap: wrap;\n        justify-content: space-between;\n        align-items: center;\n        gap: 16px;\n        margin-bottom: 36px;\n        padding-bottom: 18px;\n        border-bottom: 1px solid #e2e8f0;\n    }\n\n    /* Video Cards Grid */\n    .video-grid-container {\n        display: grid;\n        grid-template-columns: repeat(3, minmax(0, 1fr));\n        gap: 28px;\n    }\n\n    /* Responsive Breakpoints */\n    @media (max-width: 991px) {\n        .featured-video-spotlight {\n            padding: 24px;\n            margin-bottom: 36px;\n            border-radius: 18px;\n        }\n        .featured-video-grid {\n            grid-template-columns: 1fr;\n            gap: 24px;\n        }\n        .featured-video-title {\n            font-size: 1.35rem;\n            line-height: 1.35;\n            margin-bottom: 12px;\n        }\n        .featured-video-desc {\n            font-size: 0.9rem;\n            line-height: 1.55;\n            margin-bottom: 20px;\n        }\n        .video-grid-container {\n            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;\n            gap: 20px !important;\n        }\n    }\n\n    @media (max-width: 767px) {\n        .featured-video-spotlight {\n            padding: 16px;\n            margin-bottom: 28px;\n            border-radius: 16px;\n        }\n        .featured-video-grid {\n            grid-template-columns: 1fr;\n            gap: 18px;\n        }\n        .featured-video-title {\n            font-size: 1.15rem;\n            line-height: 1.35;\n            margin-bottom: 10px;\n        }\n        .featured-video-desc {\n            font-size: 0.86rem;\n            line-height: 1.5;\n            margin-bottom: 16px;\n        }\n        .featured-video-btn {\n            width: 100%;\n            justify-content: center;\n            padding: 12px 20px;\n            font-size: 0.92rem;\n        }\n        .video-cat-badge {\n            font-size: 0.7rem;\n            padding: 3px 8px;\n            bottom: 8px;\n            left: 8px;\n        }\n        .video-play-btn {\n            width: 46px;\n            height: 46px;\n            font-size: 1.1rem;\n        }\n        .video-filter-bar {\n            flex-direction: column;\n            align-items: flex-start;\n            gap: 14px;\n            margin-bottom: 24px;\n            padding-bottom: 14px;\n        }\n        .video-grid-container {\n            grid-template-columns: 1fr !important;\n            gap: 18px !important;\n        }\n        .video-modal-overlay {\n            padding: 10px;\n        }\n        .video-modal-container {\n            border-radius: 12px;\n        }\n        .video-modal-bar {\n            padding: 10px 14px;\n        }\n        #modalVideoTitle {\n            font-size: 0.85rem !important;\n        }\n        .video-subscribe-banner {\n            padding: 30px 16px !important;\n            margin-top: 36px !important;\n            border-radius: 16px !important;\n        }\n        .video-subscribe-btn {\n            width: 100% !important;\n            justify-content: center !important;\n            padding: 12px 20px !important;\n        }\n    }\n</style>\n\n<!-- Page Hero -->\n<section class=\"page-hero\">\n    <div class=\"container\">\n        <h1 class=\"page-hero-title\">Video Gallery &amp; Patient Recovery Stories | Kalyan Hospital Ludhiana</h1>\n        <p class=\"page-hero-subtitle\">Watch robotic knee replacement surgeries, endoscopic spine procedures, patient recovery testimonials, and doctor talks from Kalyan Hospital Ludhiana.</p>\n    </div>\n</section>\n\n<!-- Breadcrumbs -->\n<nav class=\"breadcrumbs-nav\" aria-label=\"Breadcrumb\"><div class=\"container\"><ol class=\"breadcrumbs-list\"><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item active\" aria-current=\"page\">Video Gallery</li></ol></div></nav>\n<!-- Main Content -->\n<div class=\"container section\">\n    <!-- Featured Video Spotlight -->\n            <div class=\"featured-video-spotlight\">\n            <div class=\"featured-video-grid\">\n                <div class=\"video-thumb-wrap\" style=\"border-radius:14px; cursor:pointer;\" onclick=\"openVideoPlayer('_TYvU4zM5a4', 'Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital')\">\n                    <img src=\"https://i.ytimg.com/vi/_TYvU4zM5a4/maxresdefault.jpg\" alt=\"Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital\" class=\"video-thumb-img\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/_TYvU4zM5a4/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/_TYvU4zM5a4/mqdefault.jpg';}\">\n                    <div class=\"video-play-btn\">\n                        <i class=\"fa-solid fa-play\"></i>\n                    </div>\n                    <span class=\"video-cat-badge\">★ Featured Showcase</span>\n                </div>\n                <div class=\"featured-video-content\">\n                    <div style=\"font-size:0.8rem; text-transform:uppercase; letter-spacing:1px; color:#f87171; font-weight:700; margin-bottom:8px;\">\n                        Spine Surgery                    </div>\n                    <h2 class=\"featured-video-title\">\n                        Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital                    </h2>\n                    <p class=\"featured-video-desc\">\n                        ⚠️ Back Pain? Don't Ignore the Warning Signs!\n\nPain while sitting, bending or walking may indicate muscle strain, slipped disc or spine-related problems.\n\n🚨 Watch out for:\n* Pain radiating to the legs\n* Numbness or tingling\n* Leg weakness\n\n🩺 Understand the cause and seek the right medical advice. Treatment depends on proper diagnosis.\n\nTo know more information:\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n#BackPain #SpineHealth #SlippedDisc #BackPainAwareness #OrthopaedicCare #Ludhiana #KalyanHospital #Physiotherapy #SpineCare                    </p>\n                    <button type=\"button\" class=\"featured-video-btn\" onclick=\"openVideoPlayer('_TYvU4zM5a4', 'Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital')\">\n                        <i class=\"fa-solid fa-play\"></i> Watch Full Video\n                    </button>\n                </div>\n            </div>\n        </div>\n    \n    <!-- Category Filter Tabs -->\n    <div class=\"video-filter-bar\">\n        <div style=\"display:flex; flex-wrap:wrap; gap:8px;\">\n            <a href=\"/video-gallery/\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                All Videos (13)\n            </a>\n                            <a href=\"/video-gallery/?category=Joint+Care\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Joint Care                </a>\n                            <a href=\"/video-gallery/?category=Orthopedics\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Orthopedics                </a>\n                            <a href=\"/video-gallery/?category=Robotic+Knee+Surgery\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Robotic Knee Surgery                </a>\n                            <a href=\"/video-gallery/?category=Spine+Surgery\" class=\"btn btn-primary\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Spine Surgery                </a>\n                    </div>\n\n        <a href=\"https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#ef4444; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:8px; font-size:0.92rem;\">\n            <i class=\"fa-brands fa-youtube\" style=\"font-size:1.3rem;\"></i> Visit YouTube Channel →\n        </a>\n    </div>\n\n    <!-- Video Cards Grid -->\n            <div class=\"grid-3 video-grid-container\">\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('_TYvU4zM5a4', 'Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/_TYvU4zM5a4/maxresdefault.jpg\" alt=\"Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/_TYvU4zM5a4/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/_TYvU4zM5a4/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                ⚠️ Back Pain? Don't Ignore the Warning Signs!\n\nPain while sitting, bending or walking may indicate muscle stra...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Nov 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('cwNiWfpDaCo', 'Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/cwNiWfpDaCo/maxresdefault.jpg\" alt=\"Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/cwNiWfpDaCo/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/cwNiWfpDaCo/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                ⚠️ Back Pain Isn’t Always Normal!\n\n🩺 Common causes include muscle strain, prolonged sitting and spinal disc pr...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('wBRRsohbEIY', 'Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/wBRRsohbEIY/maxresdefault.jpg\" alt=\"Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/wBRRsohbEIY/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/wBRRsohbEIY/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Long Study Hours? Care for Your Spine! 💙\n\nAt Shri Aurobindo College of Commerce and Management, a spine heal...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('vUQuKq6NX4Q', 'Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/vUQuKq6NX4Q/maxresdefault.jpg\" alt=\"Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/vUQuKq6NX4Q/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/vUQuKq6NX4Q/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Back pain doesn’t always mean surgery.\n\nBack pain can have several causes, \nincluding muscle strain, posture...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('ycng0aGnQNY', 'ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/ycng0aGnQNY/maxresdefault.jpg\" alt=\"ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/ycng0aGnQNY/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/ycng0aGnQNY/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਮਰੀਜ਼ਾਂ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\n🏥 ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ ਵੱਲੋਂ 15 ਅਤੇ 16 ਅਕਤੂਬਰ ਨੂੰ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀਆ...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('zRYQtNILj_g', '🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/zRYQtNILj_g/maxresdefault.jpg\" alt=\"🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/zRYQtNILj_g/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/zRYQtNILj_g/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guida...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('Z9r3__evKDI', 'Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/Z9r3__evKDI/maxresdefault.jpg\" alt=\"Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/Z9r3__evKDI/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/Z9r3__evKDI/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Back Pain or Spine Problems? Get Expert Guidance at Our World Spine Day Camp!\n\nYour spine supports you every...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('IgLX72IOmfE', '🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/IgLX72IOmfE/maxresdefault.jpg\" alt=\"🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/IgLX72IOmfE/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/IgLX72IOmfE/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 WORLD SPINE DAY SPECIAL | FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nExperiencing back pain or spinal problems? Ge...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('dZSK2lk3Clk', '🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/dZSK2lk3Clk/maxresdefault.jpg\" alt=\"🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/dZSK2lk3Clk/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/dZSK2lk3Clk/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guida...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('sAydcP2pK-o', '🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/sAydcP2pK-o/maxresdefault.jpg\" alt=\"🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/sAydcP2pK-o/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/sAydcP2pK-o/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴💙 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਜਾਂਚ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\nਕੀ ਤੁਸੀਂ ਜਾਂ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਵਿੱਚ ਕੋਈ ਪਿੱ...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('8q7D1Nw6-5Y', '🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/8q7D1Nw6-5Y/maxresdefault.jpg\" alt=\"🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/8q7D1Nw6-5Y/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/8q7D1Nw6-5Y/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਿਹਤ ਲਈ ਖ਼ਾਸ ਮੈਡੀਕਲ ਕੈਂਪ! 💙\n\nਕੀ ਤੁਹਾਨੂੰ ਪਿੱਠ ਦਰਦ, ਰੀੜ੍ਹ ਦੀ ਹੱ...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('rD4moNizbhs', '🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/rD4moNizbhs/maxresdefault.jpg\" alt=\"🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/rD4moNizbhs/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/rD4moNizbhs/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੌਕੇ ਕਲਿਆਣ ਹਸਪਤਾਲ ਵੱਲੋਂ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ! 🏥\n\nਲੁਧਿਆਣਾ ਵਾਸੀਓ, ਆਪਣੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਿਹਤ ਪ੍ਰਤ...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('fZdoBtkESiM', '🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/fZdoBtkESiM/maxresdefault.jpg\" alt=\"🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/fZdoBtkESiM/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/fZdoBtkESiM/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Back pain, neck pain or leg pain? Don’t ignore it.\n\nKalyan Hospital, Ludhiana is organising a 2-Day Spine He...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                    </div>\n    \n    <!-- YouTube Channel Subscribe Banner (Modern Dark Slate Edition) -->\n    <div class=\"video-subscribe-banner\" style=\"background:linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border:1px solid rgba(255,255,255,0.08); border-radius:20px; padding:44px 24px; margin-top:54px; text-align:center; position:relative; overflow:hidden; box-shadow:0 20px 40px -15px rgba(15,23,42,0.25);\">\n        <!-- Subtle Top Ambient Glow -->\n        <div style=\"position:absolute; top:-50px; left:50%; transform:translateX(-50%); width:320px; height:150px; background:radial-gradient(circle, rgba(239,68,68,0.18) 0%, transparent 70%); pointer-events:none;\"></div>\n\n        <!-- Official Channel Pill -->\n        <div style=\"display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.12); padding:6px 16px; border-radius:30px; margin-bottom:18px;\">\n            <i class=\"fa-brands fa-youtube\" style=\"color:#ef4444; font-size:1.1rem;\"></i>\n            <span style=\"color:#e2e8f0; font-size:0.85rem; font-weight:600; letter-spacing:0.02em;\">Official Hospital Channel</span>\n        </div>\n\n        <h3 style=\"font-size:clamp(1.35rem, 2.4vw, 1.85rem); font-weight:800; color:#ffffff; margin-bottom:10px; letter-spacing:-0.02em;\">\n            Subscribe to Kalyan Hospital Official YouTube Channel\n        </h3>\n        \n        <p style=\"color:#94a3b8; max-width:620px; margin:0 auto 22px; font-size:0.95rem; line-height:1.65;\">\n            Get weekly expert doctor guidance, walking tests of joint replacement patients, live robotic surgery demonstrations, and spine health tips directly on YouTube.\n        </p>\n\n        <!-- Trust Highlights -->\n        <div style=\"display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; margin-bottom:26px;\">\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Real Patient Recoveries\n            </span>\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Robotic Surgery Demos\n            </span>\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Spine Health Tips\n            </span>\n        </div>\n\n        <a href=\"https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"video-subscribe-btn\" style=\"background:#ef4444; color:#ffffff; padding:13px 34px; border-radius:30px; font-weight:700; font-size:0.98rem; display:inline-flex; align-items:center; gap:10px; box-shadow:0 10px 25px -5px rgba(239,68,68,0.45); text-decoration:none;\">\n            <i class=\"fa-brands fa-youtube\" style=\"font-size:1.25rem;\"></i>\n            <span>Subscribe on YouTube</span>\n            <i class=\"fa-solid fa-arrow-up-right-from-square\" style=\"font-size:0.8rem; opacity:0.85;\"></i>\n        </a>\n    </div>\n</div>\n\n<!-- Modal YouTube Player -->\n<div class=\"video-modal-overlay\" id=\"publicVideoModal\" onclick=\"closeVideoPlayer()\">\n    <div class=\"video-modal-container\" onclick=\"event.stopPropagation()\">\n        <div class=\"video-modal-bar\">\n            <span id=\"modalVideoTitle\" style=\"color:#ffffff; font-weight:700; font-size:0.95rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:80%;\">Video Player</span>\n            <button type=\"button\" onclick=\"closeVideoPlayer()\" style=\"background:none; border:none; color:#94a3b8; font-size:1.4rem; cursor:pointer;\">×</button>\n        </div>\n        <div class=\"video-modal-iframe-wrap\">\n            <iframe id=\"publicVideoIframe\" src=\"\" allowfullscreen=\"\" allow=\"autoplay; encrypted-media\"></iframe>\n        </div>\n    </div>\n</div>\n\n<!-- Video Schema.org JSON-LD -->\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"ItemList\",\n  \"itemListElement\": [\n    {\"@type\":\"VideoObject\",\"position\":1,\"name\":\"Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital\",\"description\":\"⚠️ Back Pain? Don't Ignore the Warning Signs!\\n\\nPain while sitting, bending or walking may indicate muscle strain, slipped disc or spine-related problems.\\n\\n🚨 Watch out for:\\n* Pain radiating to the legs\\n* Numbness or tingling\\n* Leg weakness\\n\\n🩺 Understand the cause and seek the right medical advice. Treatment depends on proper diagnosis.\\n\\nTo know more information:\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-77422\\n🌐 https://kalyanhospital.com/\\n\\n#BackPain #SpineHealth #SlippedDisc #BackPainAwareness #OrthopaedicCare #Ludhiana #KalyanHospital #Physiotherapy #SpineCare\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/_TYvU4zM5a4/maxresdefault.jpg\"],\"uploadDate\":\"2026-11-06T06:25:06+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=_TYvU4zM5a4\",\"embedUrl\":\"https://www.youtube.com/embed/_TYvU4zM5a4\"},\n    {\"@type\":\"VideoObject\",\"position\":2,\"name\":\"Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana\",\"description\":\"⚠️ Back Pain Isn’t Always Normal!\\n\\n🩺 Common causes include muscle strain, prolonged sitting and spinal disc problems.\\n\\n🚨 Leg pain, numbness or weakness? Seek medical evaluation. Sudden bladder or bowel control changes require emergency care.\\n\\n👉 Know the warning signs. Save & share!\\n\\n#KalyanHospital #BackPain #SpineHealth #BackPainAwareness #OrthopaedicCare #Ludhiana #HealthAwareness\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/cwNiWfpDaCo/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-27T13:05:46+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=cwNiWfpDaCo\",\"embedUrl\":\"https://www.youtube.com/embed/cwNiWfpDaCo\"},\n    {\"@type\":\"VideoObject\",\"position\":3,\"name\":\"Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana\",\"description\":\"🦴 Long Study Hours? Care for Your Spine! 💙\\n\\nAt Shri Aurobindo College of Commerce and Management, a spine health awareness session highlighted simple habits for better spine care:\\n\\n✅ Maintain a comfortable sitting posture\\n✅ Take regular movement breaks\\n✅ Stay physically active  \\n\\n💡 Sit right. Move more. Care for your spine!\\n\\nTo Know More Information\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-77422\\n🌐 https://kalyanhospital.com/\\n\\n#KalyanHospital #SpineHealth #PostureAwareness #SpineCare #StudentHealth #Ludhiana\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/wBRRsohbEIY/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-22T09:18:44+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=wBRRsohbEIY\",\"embedUrl\":\"https://www.youtube.com/embed/wBRRsohbEIY\"},\n    {\"@type\":\"VideoObject\",\"position\":4,\"name\":\"Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana\",\"description\":\"🦴 Back pain doesn’t always mean surgery.\\n\\nBack pain can have several causes, \\nincluding muscle strain, posture-related issues and spinal conditions. The appropriate approach depends on the underlying cause, symptoms and individual medical assessment.\\n\\n⚠️ Don’t ignore persistent pain or self-diagnose. Seek medical advice if your symptoms continue, worsen or interfere with daily activities. Sudden severe pain, new leg weakness, numbness around the groin or loss of bladder or bowel control requires urgent medical attention.\\n\\nRemember, not every case of back pain requires surgery. Understanding the cause is an important step towards appropriate management.\\n\\n#BackPainAwareness #SpineHealth #BackPain #HealthAwareness #SpinalHealth #KalyanHospital #Ludhiana\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/vUQuKq6NX4Q/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-19T07:39:26+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=vUQuKq6NX4Q\",\"embedUrl\":\"https://www.youtube.com/embed/vUQuKq6NX4Q\"},\n    {\"@type\":\"VideoObject\",\"position\":5,\"name\":\"ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana\",\"description\":\"🦴 ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਮਰੀਜ਼ਾਂ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\\n\\n🏥 ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ ਵੱਲੋਂ 15 ਅਤੇ 16 ਅਕਤੂਬਰ ਨੂੰ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ ਨਾਲ ਜੂਝ ਰਹੇ ਮਰੀਜ਼ਾਂ ਲਈ ਵਿਸ਼ੇਸ਼ ਕੈਂਪ ਲਗਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।\\n\\n✨ ਕੈਂਪ ਦੀਆਂ ਮੁੱਖ ਸਹੂਲਤਾਂ:\\n✅ ਮੁਫ਼ਤ ਮੈਡੀਕਲ ਸਲਾਹ\\n✅ ਮੁਫ਼ਤ ਦਵਾਈਆਂ (ਉਪਲਬਧਤਾ ਅਤੇ ਯੋਗਤਾ ਅਨੁਸਾਰ)\\n✅ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਅਨੁਸਾਰ ਫਿਜ਼ਿਓਥੈਰੇਪੀ  \\n\\n💙 ਆਪਣੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਮੱਸਿਆ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਨਾ ਕਰੋ।\\n\\n📞 ਅੱਜ ਹੀ ਸੰਪਰਕ ਕਰੋ ਅਤੇ ਕੈਂਪ ਬਾਰੇ ਜਾਣਕਾਰੀ ਲਵੋ!\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-77422\\n\\n#KalyanHospital #SpineCare #SpineCamp #ਰੀੜ੍ਹਦੀਹੱਡੀ #ਮੁਫ਼ਤਮੈਡੀਕਲਕੈਂਪ #OrthopedicCare #Ludhiana #PunjabHealthcare #SpineHealth #ਲੁਧਿਆਣਾ\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/ycng0aGnQNY/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-15T08:07:09+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=ycng0aGnQNY\",\"embedUrl\":\"https://www.youtube.com/embed/ycng0aGnQNY\"},\n    {\"@type\":\"VideoObject\",\"position\":6,\"name\":\"🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital\",\"description\":\"🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\\n\\nStruggling with back pain or other spinal problems? Get the right guidance from experienced healthcare professionals at Kalyan Hospital & Kalyan Diagnostics.\\n\\n📅 15–16 October 2026 | 2 Days Only\\n\\n🎁 Camp Benefits:\\n✅ Free consultation\\n✅ Free dietary consultation\\n✅ Free BMD test\\n✅ Physiotherapy as advised by consultants\\n✅ 50% OFF on MRI & X-rays\\n\\n👨‍⚕️ Dr. Harish Kabir, Consultant Radiologist, invites you and your loved ones to participate.\\n\\n📢 Don't miss this opportunity! Share this post with family and friends who may benefit.\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-77422\\n\\nTests and physiotherapy are subject to clinical advice and camp terms.\\n\\n#KalyanHospital #KalyanDiagnostics #SpineCareCamp #FreeMedicalCamp #SpineCare #BackPain #SpinalHealth #MRI #XRay #BMDTest #Physiotherapy #Ludhiana\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/zRYQtNILj_g/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-14T04:30:50+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=zRYQtNILj_g\",\"embedUrl\":\"https://www.youtube.com/embed/zRYQtNILj_g\"},\n    {\"@type\":\"VideoObject\",\"position\":7,\"name\":\"Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics\",\"description\":\"🦴 Back Pain or Spine Problems? Get Expert Guidance at Our World Spine Day Camp!\\n\\nYour spine supports you every day. This World Spine Day, take a step towards better spine health with Kalyan Diagnostics, Ludhiana. 💙\\n\\n👩‍⚕️ Dr. Shefali | Senior Consultant Radiologist invites you to our special spine health camp!\\n\\n📅 15th & 16th October\\n\\n🎁 Camp Benefits:\\n✅ Free consultations for spine patients\\n✅ Free DMT\\n✅ Free physiotherapy consultations\\n✅ Free diet consultations\\n🩻 50% concession on X-ray and MRI scans, as specified by the camp\\n\\n💙 Don't ignore persistent back or spine discomfort. Get professional guidance and understand your options.\\n\\n👉 Visit the camp on 15th or 16th October! Share this post with someone who may benefit.\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-7742\\n\\n#KalyanDiagnostics #KalyanHospital #WorldSpineDay #WorldSpineDay2026 #SpineHealth #BackPain #SpineCare #Physiotherapy #Radiology #MRI #XRay\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/Z9r3__evKDI/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-13T10:36:12+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=Z9r3__evKDI\",\"embedUrl\":\"https://www.youtube.com/embed/Z9r3__evKDI\"},\n    {\"@type\":\"VideoObject\",\"position\":8,\"name\":\"🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital\",\"description\":\"🦴 WORLD SPINE DAY SPECIAL | FREE SPINE CARE CAMP IN LUDHIANA! 🏥\\n\\nExperiencing back pain or spinal problems? Get your spine checked at Kalyan Hospital, Ludhiana, on 15–16 October 2026.\\n\\n🎁 Camp Benefits:\\n✅ Free consultation\\n✅ Free BMD test\\n✅ Free physiotherapy, as advised\\n✅ 50% OFF on prescribed MRI & X-rays\\n\\n👨‍⚕️ Dr. Harpreet Singh, Senior Consultant, Radiology Department, invites you to take advantage of this camp.\\n\\n📅 Dates: 15–16 October 2026\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-7742\\n\\n👉 Share this with family and friends who may benefit!\\n\\nServices are subject to clinical assessment and camp terms.\\n\\n#KalyanHospital #WorldSpineDay #SpineCareCamp #SpineHealth #BackPain #SpinalProblems #FreeMedicalCamp #BMDTest #Physiotherapy #MRI #XRay\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/IgLX72IOmfE/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-13T09:19:01+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=IgLX72IOmfE\",\"embedUrl\":\"https://www.youtube.com/embed/IgLX72IOmfE\"},\n    {\"@type\":\"VideoObject\",\"position\":9,\"name\":\"🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital\",\"description\":\"🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\\n\\nStruggling with back pain or other spinal problems? Get the right guidance from experienced healthcare professionals at Kalyan Hospital & Kalyan Diagnostics.\\n\\n📅 15–16 October 2026 | 2 Days Only\\n\\n🎁 Camp Benefits:\\n✅ Free consultation\\n✅ Free dietary consultation\\n✅ Free BMD test\\n✅ Physiotherapy as advised by consultants\\n✅ 50% OFF on MRI & X-rays\\n\\n👨‍⚕️ Dr. Harish Kabir, Consultant Radiologist, invites you and your loved ones to participate.\\n\\n📢 Don't miss this opportunity! Share this post with family and friends who may benefit.\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-77422\\n\\nTests and physiotherapy are subject to clinical advice and camp terms.\\n\\n#KalyanHospital #KalyanDiagnostics #SpineCareCamp #MedicalCamp #SpineCare #BackPain #SpinalHealth #MRI #XRay #BMDTest #Physiotherapy #Ludhiana\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/dZSK2lk3Clk/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-13T06:58:35+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=dZSK2lk3Clk\",\"embedUrl\":\"https://www.youtube.com/embed/dZSK2lk3Clk\"},\n    {\"@type\":\"VideoObject\",\"position\":10,\"name\":\"🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital\",\"description\":\"🦴💙 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਜਾਂਚ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\\n\\nਕੀ ਤੁਸੀਂ ਜਾਂ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਵਿੱਚ ਕੋਈ ਪਿੱਠ ਦਰਦ, ਜੋੜਾਂ ਜਾਂ ਹੱਡੀਆਂ ਨਾਲ ਜੁੜੀ ਸਮੱਸਿਆ ਤੋਂ ਪਰੇਸ਼ਾਨ ਹੈ? ਆਪਣੀ ਸਿਹਤ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਨਾ ਕਰੋ!\\n\\n🏥 Kalyan Hospital, Ludhiana ਵੱਲੋਂ ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਦੇ ਮੌਕੇ ’ਤੇ 15 ਅਤੇ 16 ਅਕਤੂਬਰ 2026 ਨੂੰ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ ਲਗਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।\\n\\n✨ ਕੈਂਪ ਵਿੱਚ ਮਿਲਣ ਵਾਲੀਆਂ ਸਹੂਲਤਾਂ:\\n✅ ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਮੁਫ਼ਤ ਜਾਂਚ\\n✅ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਅਨੁਸਾਰ ਫਿਜ਼ੀਓਥੈਰੇਪੀ\\n✅ ਡਾਇਟੀਸ਼ੀਅਨ ਵੱਲੋਂ ਖੁਰਾਕ ਸੰਬੰਧੀ ਸਲਾਹ\\n✅ X-ray ਅਤੇ MRI ’ਤੇ 50% ਛੂਟ  \\n\\n💙 ਸਾਡਾ ਉਦੇਸ਼ ਹੈ ਕਿ ਸ਼ਹਿਰ ਵਾਸੀਆਂ ਨੂੰ ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਿਹਤ ਪ੍ਰਤੀ ਜਾਗਰੂਕ ਕੀਤਾ ਜਾਵੇ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਾਹਿਰਾਂ ਤੋਂ ਸਲਾਹ ਲੈਣ ਦਾ ਮੌਕਾ ਮਿਲੇ।\\n\\n📢 ਆਪਣੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਜਲਦੀ ਕਰਵਾਓ! ਜੇ ਤੁਹਾਡੇ ਕਿਸੇ ਜਾਣਕਾਰ ਨੂੰ ਹੱਡੀਆਂ ਜਾਂ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਨਾਲ ਜੁੜੀ ਸਮੱਸਿਆ ਹੈ, ਤਾਂ ਇਹ ਜਾਣਕਾਰੀ ਉਨ੍ਹਾਂ ਨਾਲ ਵੀ ਸਾਂਝੀ ਕਰੋ।\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-77422\\n🌐 https://kalyanhospital.com/\\n\\n#KalyanHospital #WorldSpineDay2026 #Ludhiana #OrthopedicHospital #SpineHealth #BoneHealth #MedicalCamp #BackPainAwareness #Physiotherapy #MRI #XRay #ਲੁਧਿਆਣਾ #ਹੱਡੀਆਂਦੀਸਿਹਤ #ਸਪਾਈਨਡੇ\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/sAydcP2pK-o/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-12T12:29:55+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=sAydcP2pK-o\",\"embedUrl\":\"https://www.youtube.com/embed/sAydcP2pK-o\"},\n    {\"@type\":\"VideoObject\",\"position\":11,\"name\":\"🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital\",\"description\":\"🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਿਹਤ ਲਈ ਖ਼ਾਸ ਮੈਡੀਕਲ ਕੈਂਪ! 💙\\n\\nਕੀ ਤੁਹਾਨੂੰ ਪਿੱਠ ਦਰਦ, ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਜਾਂ ਜੋੜਾਂ ਨਾਲ ਜੁੜੀ ਕੋਈ ਸਮੱਸਿਆ ਹੈ? ਆਪਣੀ ਸਿਹਤ ਪ੍ਰਤੀ ਜਾਗਰੂਕ ਬਣੋ ਅਤੇ ਮਾਹਿਰਾਂ ਤੋਂ ਸਲਾਹ ਲੈਣ ਦਾ ਮੌਕਾ ਪ੍ਰਾਪਤ ਕਰੋ।\\n\\n🏥 Kalyan Hospital, Ludhiana ਵੱਲੋਂ ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਦੇ ਮੌਕੇ ’ਤੇ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ ਲਗਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।\\n\\n📅 15 ਅਤੇ 16 ਅਕਤੂਬਰ 2026\\n\\n✨ ਕੈਂਪ ਵਿੱਚ ਮਿਲਣ ਵਾਲੀਆਂ ਸਹੂਲਤਾਂ:\\n✅ ਮੁਫ਼ਤ OPD ਸਲਾਹ\\n✅ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਅਨੁਸਾਰ ਫਿਜ਼ੀਓਥੈਰੇਪੀ\\n✅ ਮੁਫ਼ਤ OPD ਦਵਾਈਆਂ\\n✅ ਮੁਫ਼ਤ BMD ਟੈਸਟ\\n✅ ਡਾਇਟੀਸ਼ੀਅਨ ਵੱਲੋਂ ਮੁਫ਼ਤ ਖੁਰਾਕ ਸੰਬੰਧੀ ਸਲਾਹ\\n✅ MRI ਅਤੇ X-ray ’ਤੇ 50% ਛੂਟ\\n\\n💡 ਜਾਣੋ ਕਿ ਹੱਡੀਆਂ ਦੀ ਮਜ਼ਬੂਤੀ ਲਈ ਕੀ ਖਾਣਾ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਦਾ ਧਿਆਨ ਰੱਖਣਾ ਜ਼ਰੂਰੀ ਹੈ।\\n\\n📢 ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਸ਼ੁਰੂ ਹੋ ਚੁੱਕੀ ਹੈ! ਆਪਣੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਜਲਦੀ ਕਰਵਾਓ ਅਤੇ ਇਸ ਜਾਣਕਾਰੀ ਨੂੰ ਆਪਣੇ ਪਰਿਵਾਰ ਤੇ ਦੋਸਤਾਂ ਨਾਲ ਵੀ ਸਾਂਝਾ ਕਰੋ।\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-77422\\n🌐 https://kalyanhospital.com/\\n\\n#KalyanHospital #WorldSpineDay2026 #Ludhiana #OrthopedicHospital #SpineHealth #BoneHealth #BackPainAwareness #Physiotherapy #BMDTest #MRI #XRay #MedicalCamp #ਸਪਾਈਨਡੇ #ਹੱਡੀਆਂਦੀਸਿਹਤ #ਲੁਧਿਆਣਾ\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/8q7D1Nw6-5Y/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-12T11:16:18+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=8q7D1Nw6-5Y\",\"embedUrl\":\"https://www.youtube.com/embed/8q7D1Nw6-5Y\"},\n    {\"@type\":\"VideoObject\",\"position\":12,\"name\":\"🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ\",\"description\":\"🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੌਕੇ ਕਲਿਆਣ ਹਸਪਤਾਲ ਵੱਲੋਂ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ! 🏥\\n\\nਲੁਧਿਆਣਾ ਵਾਸੀਓ, ਆਪਣੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਿਹਤ ਪ੍ਰਤੀ ਜਾਗਰੂਕ ਹੋਣ ਦਾ ਸਮਾਂ ਹੈ। 💙\\n\\n📅 15 ਅਤੇ 16 ਅਕਤੂਬਰ 2026\\n\\nਕੈਂਪ ਦੌਰਾਨ ਪ੍ਰਾਪਤ ਕਰੋ:\\n✅ ਮੁਫ਼ਤ ਓਪੀਡੀ ਸਲਾਹ\\n✅ ਮੁਫ਼ਤ ਫਿਜ਼ੀਓਥੈਰੇਪੀ (ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਅਨੁਸਾਰ)\\n✅ ਮੁਫ਼ਤ ਓਪੀਡੀ ਦਵਾਈਆਂ\\n✅ ਮੁਫ਼ਤ BMD ਟੈਸਟ\\n✅ ਮੁਫ਼ਤ ਡਾਇਟ ਕਨਸਲਟੇਸ਼ਨ\\n🎯 MRI ਅਤੇ X-ray 'ਤੇ 50% ਛੋਟ\\n\\n💙 ਆਪਣੀ ਸਿਹਤ ਨੂੰ ਤਰਜੀਹ ਦਿਓ! ਇਸ ਵਿਸ਼ੇਸ਼ ਕੈਂਪ ਦਾ ਲਾਭ ਲੈਣ ਲਈ ਅੱਜ ਹੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕਰਵਾਓ।\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-77422\\n🌐 https://kalyanhospital.com/\\n\\n📩 ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਅਤੇ ਹੋਰ ਜਾਣਕਾਰੀ ਲਈ ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।\\n\\n#KalyanHospital #WorldSpineDay #SpineHealth #Ludhiana #MedicalCamp #OrthopedicHospital #BackPain #SpineCare #Physiotherapy #HealthAwareness #ਲੁਧਿਆਣਾ #ਰੀੜ੍ਹਦੀਹੱਡੀ\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/rD4moNizbhs/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-12T10:22:14+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=rD4moNizbhs\",\"embedUrl\":\"https://www.youtube.com/embed/rD4moNizbhs\"},\n    {\"@type\":\"VideoObject\",\"position\":13,\"name\":\"🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital\",\"description\":\"🦴 Back pain, neck pain or leg pain? Don’t ignore it.\\n\\nKalyan Hospital, Ludhiana is organising a 2-Day Spine Health Camp on 15th & 16th October 2026.\\n\\n👨‍⚕️ Dr. Rajinder Singh\\n* 30+ years of orthopaedic experience\\n* 35,000+ surgeries\\n\\nAt the camp, eligible services/offers may include:\\n✅ Free OPD Consultation\\n✅ BMD Test\\n✅ Diet Consultation\\n✅ Physiotherapy for 1 week\\n✅ Free medicines\\n✅ 50% OFF on X-Ray & MRI, as advised\\n\\n📅 Registration: 15th & 16th October\\n⏰ 9 AM – 6 PM\\n\\n👉 Don’t ignore persistent spine pain. Register for the camp today.\\n\\n📞 9115111509 | 9877977422\\n📍 Division No. 3, Samrala Road, Near Fire Brigade, Ludhiana, Punjab – 141008\\n\\nServices, investigations and discounts are subject to medical advice and applicable terms.\\n\\n#KalyanHospital #KalyanHospitalLudhiana #SpineHealthCamp #SpineCare #SpineHealth #BackPain #NeckPain #LegPain #OrthopaedicCare\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/fZdoBtkESiM/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-03T07:40:33+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=fZdoBtkESiM\",\"embedUrl\":\"https://www.youtube.com/embed/fZdoBtkESiM\"}  ]\n}\n</script>\n\n<script>\n    function openVideoPlayer(ytId, title) {\n        document.getElementById('modalVideoTitle').textContent = title || 'Hospital Video';\n        document.getElementById('publicVideoIframe').src = 'https://www.youtube.com/embed/' + ytId + '?autoplay=1&rel=0';\n        document.getElementById('publicVideoModal').classList.add('active');\n    }\n\n    function closeVideoPlayer() {\n        document.getElementById('publicVideoModal').classList.remove('active');\n        document.getElementById('publicVideoIframe').src = '';\n    }\n\n    // Close on Escape key\n    document.addEventListener('keydown', function(e) {\n        if (e.key === 'Escape') closeVideoPlayer();\n    });\n</script>\n\n",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "page-hero",
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana"
+          }
+        ],
+        "text": "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana\n\nWatch robotic knee replacement surgeries, endoscopic spine procedures, patient recovery testimonials, and doctor talks from Kalyan Hospital Ludhiana.",
+        "html": "<section class=\"page-hero\">\n    <div class=\"container\">\n        <h1 class=\"page-hero-title\">Video Gallery &amp; Patient Recovery Stories | Kalyan Hospital Ludhiana</h1>\n        <p class=\"page-hero-subtitle\">Watch robotic knee replacement surgeries, endoscopic spine procedures, patient recovery testimonials, and doctor talks from Kalyan Hospital Ludhiana.</p>\n    </div>\n</section>"
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": null,
+        "className": "container section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital"
+          },
+          {
+            "tag": "h3",
+            "text": "Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital"
+          },
+          {
+            "tag": "h3",
+            "text": "Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana"
+          },
+          {
+            "tag": "h3",
+            "text": "Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana"
+          },
+          {
+            "tag": "h3",
+            "text": "Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana"
+          },
+          {
+            "tag": "h3",
+            "text": "ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana"
+          },
+          {
+            "tag": "h3",
+            "text": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital"
+          },
+          {
+            "tag": "h3",
+            "text": "Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics"
+          },
+          {
+            "tag": "h3",
+            "text": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital"
+          },
+          {
+            "tag": "h3",
+            "text": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital"
+          },
+          {
+            "tag": "h3",
+            "text": "🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital"
+          },
+          {
+            "tag": "h3",
+            "text": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital"
+          },
+          {
+            "tag": "h3",
+            "text": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ"
+          },
+          {
+            "tag": "h3",
+            "text": "🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital"
+          },
+          {
+            "tag": "h3",
+            "text": "Subscribe to Kalyan Hospital Official YouTube Channel"
+          }
+        ],
+        "text": "★ Featured Showcase\n\nSpine Surgery \n\nBack Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital \n\n⚠️ Back Pain? Don't Ignore the Warning Signs!\n\nPain while sitting, bending or walking may indicate muscle strain, slipped disc or spine-related problems.\n\n🚨 Watch out for:\n* Pain radiating to the legs\n* Numbness or tingling\n* Leg weakness\n\n🩺 Understand the cause and seek the right medical advice. Treatment depends on proper diagnosis.\n\nTo know more information:\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n#BackPain #SpineHealth #SlippedDisc #BackPainAwareness #OrthopaedicCare #Ludhiana #KalyanHospital #Physiotherapy #SpineCare \n\nWatch Full Video\n\nAll Videos (13)\n\nJoint Care \n\nOrthopedics \n\nRobotic Knee Surgery \n\nSpine Surgery \n\nVisit YouTube Channel →\n\nSpine Surgery\n\nBack Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital \n\n⚠️ Back Pain? Don't Ignore the Warning Signs!\n\nPain while sitting, bending or walking may indicate muscle stra...\n\nNov 2026 \n\nWatch Now\n\nSpine Surgery\n\nBack Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana \n\n⚠️ Back Pain Isn’t Always Normal!\n\n🩺 Common causes include muscle strain, prolonged sitting and spinal disc pr...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\nLong Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana \n\n🦴 Long Study Hours? Care for Your Spine! 💙\n\nAt Shri Aurobindo College of Commerce and Management, a spine heal...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\nBack Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana \n\n🦴 Back pain doesn’t always mean surgery.\n\nBack pain can have several causes, \nincluding muscle strain, posture...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\nਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana \n\n🦴 ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਮਰੀਜ਼ਾਂ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\n🏥 ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ ਵੱਲੋਂ 15 ਅਤੇ 16 ਅਕਤੂਬਰ ਨੂੰ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀਆ...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital \n\n🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guida...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\nFree Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics \n\n🦴 Back Pain or Spine Problems? Get Expert Guidance at Our World Spine Day Camp!\n\nYour spine supports you every...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital \n\n🦴 WORLD SPINE DAY SPECIAL | FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nExperiencing back pain or spinal problems? Ge...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital \n\n🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guida...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital \n\n🦴💙 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਜਾਂਚ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\nਕੀ ਤੁਸੀਂ ਜਾਂ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਵਿੱਚ ਕੋਈ ਪਿੱ...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital \n\n🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਿਹਤ ਲਈ ਖ਼ਾਸ ਮੈਡੀਕਲ ਕੈਂਪ! 💙\n\nਕੀ ਤੁਹਾਨੂੰ ਪਿੱਠ ਦਰਦ, ਰੀੜ੍ਹ ਦੀ ਹੱ...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ \n\n🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੌਕੇ ਕਲਿਆਣ ਹਸਪਤਾਲ ਵੱਲੋਂ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ! 🏥\n\nਲੁਧਿਆਣਾ ਵਾਸੀਓ, ਆਪਣੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਿਹਤ ਪ੍ਰਤ...\n\nOct 2026 \n\nWatch Now\n\nSpine Surgery\n\n🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital \n\n🦴 Back pain, neck pain or leg pain? Don’t ignore it.\n\nKalyan Hospital, Ludhiana is organising a 2-Day Spine He...\n\nOct 2026 \n\nWatch Now\n\nOfficial Hospital Channel\n\nSubscribe to Kalyan Hospital Official YouTube Channel\n\nGet weekly expert doctor guidance, walking tests of joint replacement patients, live robotic surgery demonstrations, and spine health tips directly on YouTube.\n\nReal Patient Recoveries\n\nRobotic Surgery Demos\n\nSpine Health Tips\n\nSubscribe on YouTube",
+        "html": "<div class=\"container section\">\n    <!-- Featured Video Spotlight -->\n            <div class=\"featured-video-spotlight\">\n            <div class=\"featured-video-grid\">\n                <div class=\"video-thumb-wrap\" style=\"border-radius:14px; cursor:pointer;\" onclick=\"openVideoPlayer('_TYvU4zM5a4', 'Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital')\">\n                    <img src=\"https://i.ytimg.com/vi/_TYvU4zM5a4/maxresdefault.jpg\" alt=\"Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital\" class=\"video-thumb-img\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/_TYvU4zM5a4/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/_TYvU4zM5a4/mqdefault.jpg';}\">\n                    <div class=\"video-play-btn\">\n                        <i class=\"fa-solid fa-play\"></i>\n                    </div>\n                    <span class=\"video-cat-badge\">★ Featured Showcase</span>\n                </div>\n                <div class=\"featured-video-content\">\n                    <div style=\"font-size:0.8rem; text-transform:uppercase; letter-spacing:1px; color:#f87171; font-weight:700; margin-bottom:8px;\">\n                        Spine Surgery                    </div>\n                    <h2 class=\"featured-video-title\">\n                        Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital                    </h2>\n                    <p class=\"featured-video-desc\">\n                        ⚠️ Back Pain? Don't Ignore the Warning Signs!\n\nPain while sitting, bending or walking may indicate muscle strain, slipped disc or spine-related problems.\n\n🚨 Watch out for:\n* Pain radiating to the legs\n* Numbness or tingling\n* Leg weakness\n\n🩺 Understand the cause and seek the right medical advice. Treatment depends on proper diagnosis.\n\nTo know more information:\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n#BackPain #SpineHealth #SlippedDisc #BackPainAwareness #OrthopaedicCare #Ludhiana #KalyanHospital #Physiotherapy #SpineCare                    </p>\n                    <button type=\"button\" class=\"featured-video-btn\" onclick=\"openVideoPlayer('_TYvU4zM5a4', 'Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital')\">\n                        <i class=\"fa-solid fa-play\"></i> Watch Full Video\n                    </button>\n                </div>\n            </div>\n        </div>\n    \n    <!-- Category Filter Tabs -->\n    <div class=\"video-filter-bar\">\n        <div style=\"display:flex; flex-wrap:wrap; gap:8px;\">\n            <a href=\"/video-gallery/\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                All Videos (13)\n            </a>\n                            <a href=\"/video-gallery/?category=Joint+Care\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Joint Care                </a>\n                            <a href=\"/video-gallery/?category=Orthopedics\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Orthopedics                </a>\n                            <a href=\"/video-gallery/?category=Robotic+Knee+Surgery\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Robotic Knee Surgery                </a>\n                            <a href=\"/video-gallery/?category=Spine+Surgery\" class=\"btn btn-primary\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Spine Surgery                </a>\n                    </div>\n\n        <a href=\"https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#ef4444; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:8px; font-size:0.92rem;\">\n            <i class=\"fa-brands fa-youtube\" style=\"font-size:1.3rem;\"></i> Visit YouTube Channel →\n        </a>\n    </div>\n\n    <!-- Video Cards Grid -->\n            <div class=\"grid-3 video-grid-container\">\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('_TYvU4zM5a4', 'Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/_TYvU4zM5a4/maxresdefault.jpg\" alt=\"Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/_TYvU4zM5a4/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/_TYvU4zM5a4/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                ⚠️ Back Pain? Don't Ignore the Warning Signs!\n\nPain while sitting, bending or walking may indicate muscle stra...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Nov 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('cwNiWfpDaCo', 'Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/cwNiWfpDaCo/maxresdefault.jpg\" alt=\"Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/cwNiWfpDaCo/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/cwNiWfpDaCo/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                ⚠️ Back Pain Isn’t Always Normal!\n\n🩺 Common causes include muscle strain, prolonged sitting and spinal disc pr...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('wBRRsohbEIY', 'Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/wBRRsohbEIY/maxresdefault.jpg\" alt=\"Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/wBRRsohbEIY/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/wBRRsohbEIY/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Long Study Hours? Care for Your Spine! 💙\n\nAt Shri Aurobindo College of Commerce and Management, a spine heal...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('vUQuKq6NX4Q', 'Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/vUQuKq6NX4Q/maxresdefault.jpg\" alt=\"Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/vUQuKq6NX4Q/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/vUQuKq6NX4Q/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Back pain doesn’t always mean surgery.\n\nBack pain can have several causes, \nincluding muscle strain, posture...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('ycng0aGnQNY', 'ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/ycng0aGnQNY/maxresdefault.jpg\" alt=\"ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/ycng0aGnQNY/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/ycng0aGnQNY/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੇ ਮਰੀਜ਼ਾਂ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\n🏥 ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ ਵੱਲੋਂ 15 ਅਤੇ 16 ਅਕਤੂਬਰ ਨੂੰ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀਆ...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('zRYQtNILj_g', '🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/zRYQtNILj_g/maxresdefault.jpg\" alt=\"🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/zRYQtNILj_g/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/zRYQtNILj_g/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guida...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('Z9r3__evKDI', 'Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/Z9r3__evKDI/maxresdefault.jpg\" alt=\"Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/Z9r3__evKDI/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/Z9r3__evKDI/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Back Pain or Spine Problems? Get Expert Guidance at Our World Spine Day Camp!\n\nYour spine supports you every...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('IgLX72IOmfE', '🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/IgLX72IOmfE/maxresdefault.jpg\" alt=\"🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/IgLX72IOmfE/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/IgLX72IOmfE/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 WORLD SPINE DAY SPECIAL | FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nExperiencing back pain or spinal problems? Ge...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('dZSK2lk3Clk', '🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/dZSK2lk3Clk/maxresdefault.jpg\" alt=\"🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/dZSK2lk3Clk/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/dZSK2lk3Clk/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 FREE SPINE CARE CAMP IN LUDHIANA! 🏥\n\nStruggling with back pain or other spinal problems? Get the right guida...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('sAydcP2pK-o', '🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/sAydcP2pK-o/maxresdefault.jpg\" alt=\"🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/sAydcP2pK-o/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/sAydcP2pK-o/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴💙 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਹੱਡੀਆਂ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਜਾਂਚ ਲਈ ਖ਼ਾਸ ਮੌਕਾ!\n\nਕੀ ਤੁਸੀਂ ਜਾਂ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਵਿੱਚ ਕੋਈ ਪਿੱ...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('8q7D1Nw6-5Y', '🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/8q7D1Nw6-5Y/maxresdefault.jpg\" alt=\"🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/8q7D1Nw6-5Y/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/8q7D1Nw6-5Y/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ 2026: ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਿਹਤ ਲਈ ਖ਼ਾਸ ਮੈਡੀਕਲ ਕੈਂਪ! 💙\n\nਕੀ ਤੁਹਾਨੂੰ ਪਿੱਠ ਦਰਦ, ਰੀੜ੍ਹ ਦੀ ਹੱ...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('rD4moNizbhs', '🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/rD4moNizbhs/maxresdefault.jpg\" alt=\"🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/rD4moNizbhs/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/rD4moNizbhs/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੌਕੇ ਕਲਿਆਣ ਹਸਪਤਾਲ ਵੱਲੋਂ ਵਿਸ਼ੇਸ਼ ਮੈਡੀਕਲ ਕੈਂਪ! 🏥\n\nਲੁਧਿਆਣਾ ਵਾਸੀਓ, ਆਪਣੀ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦੀ ਸਿਹਤ ਪ੍ਰਤ...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('fZdoBtkESiM', '🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/fZdoBtkESiM/maxresdefault.jpg\" alt=\"🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/fZdoBtkESiM/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/fZdoBtkESiM/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Spine Surgery</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Back pain, neck pain or leg pain? Don’t ignore it.\n\nKalyan Hospital, Ludhiana is organising a 2-Day Spine He...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                    </div>\n    \n    <!-- YouTube Channel Subscribe Banner (Modern Dark Slate Edition) -->\n    <div class=\"video-subscribe-banner\" style=\"background:linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border:1px solid rgba(255,255,255,0.08); border-radius:20px; padding:44px 24px; margin-top:54px; text-align:center; position:relative; overflow:hidden; box-shadow:0 20px 40px -15px rgba(15,23,42,0.25);\">\n        <!-- Subtle Top Ambient Glow -->\n        <div style=\"position:absolute; top:-50px; left:50%; transform:translateX(-50%); width:320px; height:150px; background:radial-gradient(circle, rgba(239,68,68,0.18) 0%, transparent 70%); pointer-events:none;\"></div>\n\n        <!-- Official Channel Pill -->\n        <div style=\"display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.12); padding:6px 16px; border-radius:30px; margin-bottom:18px;\">\n            <i class=\"fa-brands fa-youtube\" style=\"color:#ef4444; font-size:1.1rem;\"></i>\n            <span style=\"color:#e2e8f0; font-size:0.85rem; font-weight:600; letter-spacing:0.02em;\">Official Hospital Channel</span>\n        </div>\n\n        <h3 style=\"font-size:clamp(1.35rem, 2.4vw, 1.85rem); font-weight:800; color:#ffffff; margin-bottom:10px; letter-spacing:-0.02em;\">\n            Subscribe to Kalyan Hospital Official YouTube Channel\n        </h3>\n        \n        <p style=\"color:#94a3b8; max-width:620px; margin:0 auto 22px; font-size:0.95rem; line-height:1.65;\">\n            Get weekly expert doctor guidance, walking tests of joint replacement patients, live robotic surgery demonstrations, and spine health tips directly on YouTube.\n        </p>\n\n        <!-- Trust Highlights -->\n        <div style=\"display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; margin-bottom:26px;\">\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Real Patient Recoveries\n            </span>\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Robotic Surgery Demos\n            </span>\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Spine Health Tips\n            </span>\n        </div>\n\n        <a href=\"https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"video-subscribe-btn\" style=\"background:#ef4444; color:#ffffff; padding:13px 34px; border-radius:30px; font-weight:700; font-size:0.98rem; display:inline-flex; align-items:center; gap:10px; box-shadow:0 10px 25px -5px rgba(239,68,68,0.45); text-decoration:none;\">\n            <i class=\"fa-brands fa-youtube\" style=\"font-size:1.25rem;\"></i>\n            <span>Subscribe on YouTube</span>\n            <i class=\"fa-solid fa-arrow-up-right-from-square\" style=\"font-size:0.8rem; opacity:0.85;\"></i>\n        </a>\n    </div>\n</div>"
+      }
+    ],
+    "forms": [],
+    "tables": [],
+    "internalLinks": [
+      "/",
+      "/about-hospital/",
+      "/dr-rajinder-singh/",
+      "/dr-vikas-anand/",
+      "/our-team/",
+      "/testimonials/",
+      "/press-release/",
+      "/facilities/",
+      "/equipment/",
+      "/orthopedic-services-and-treatments/",
+      "/endoscopic-spine-surgery/",
+      "/aclpcl-arthroscopy-surgery/",
+      "/arthritis/",
+      "/arthroscopy/",
+      "/backpain-treatment-in-ludhiana/",
+      "/truma-surgery/",
+      "/hip-replacement-surgery/",
+      "/pediatric-orthopedic-hospital/",
+      "/physiotherapy/",
+      "/revision-knee-replacement/",
+      "/shoulder-replacement-surgery/",
+      "/sports-injuries/",
+      "/total-joint-replacement/",
+      "/knee-replacement/",
+      "/robotic-knee-surgery-in-ludhiana/",
+      "/hi-tech-laboratory-and-diagnostic-centre/",
+      "/colour-doppler-test-in-ludhiana/",
+      "/ct-scan-centre-in-ludhiana/",
+      "/digital-x-ray-cost-in-ludhiana/",
+      "/echocardiography-test-in-punjab/",
+      "/fibro-scan-in-ludhiana/",
+      "/mammography-test-in-ludhiana/",
+      "/mri-scan-centre-in-ludhiana/",
+      "/ultrasound-scan-in-ludhiana/",
+      "/orthopedic-hospital-in-srinagar/",
+      "/spine-surgery-in-jammu/",
+      "/knee-replacement-in-srinagar/",
+      "/ortho-hospital-near-bathinda/",
+      "/ortho-hospital-near-firozpur/",
+      "/ortho-hospital-near-jagraon/",
+      "/ortho-hospital-near-moga/",
+      "/ortho-hospital-near-patiala/",
+      "/ortho-hospital-near-sangrur/",
+      "/robotic-knee-replacement-in-amritsar/",
+      "/robotic-knee-replacement-in-hoshiarpur/",
+      "/robotic-knee-replacement-in-patiala/",
+      "/robotic-knee-replacement-in-jalandhar/",
+      "/robotic-knee-replacement-in-phagwara/",
+      "/robotic-knee-replacement-in-sanaur/",
+      "/insurance/",
+      "/clinic-tour/",
+      "/video-gallery/",
+      "/contact-us/",
+      "/appointment/",
+      "/video-gallery/?category=Joint+Care",
+      "/video-gallery/?category=Orthopedics",
+      "/video-gallery/?category=Robotic+Knee+Surgery",
+      "/video-gallery/?category=Spine+Surgery",
+      "/faqs/",
+      "/get-a-free-quote/",
+      "/blog/",
+      "/knee-health-assessment/"
+    ],
+    "externalLinks": [
+      {
+        "href": "https://www.facebook.com/kalyanhospitalludhiana/",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/kalyan__hospital/",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/919915048877",
+        "text": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital Logo",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited Hospital",
+        "title": null,
+        "width": "46",
+        "height": "46",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/_TYvU4zM5a4/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/_TYvU4zM5a4/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/_TYvU4zM5a4/maxresdefault.jpg",
+        "alt": "Back Pain? 3 Warning Signs You Shouldn't Ignore! | Kalyan Hospital",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": null,
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/cwNiWfpDaCo/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/cwNiWfpDaCo/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/cwNiWfpDaCo/maxresdefault.jpg",
+        "alt": "Back Pain Warning Signs You Shouldn’t Ignore ⚠️ | Spine Health | Kalyan Hospital Ludhiana",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/wBRRsohbEIY/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/wBRRsohbEIY/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/wBRRsohbEIY/maxresdefault.jpg",
+        "alt": "Long Study Hours? 🦴 Spine Health Tips | Kalyan Hospital Ludhiana",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/vUQuKq6NX4Q/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/vUQuKq6NX4Q/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/vUQuKq6NX4Q/maxresdefault.jpg",
+        "alt": "Back Pain? Surgery Isn't Always Necessary! | Spine Care | Kalyan Hospital Ludhiana",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/ycng0aGnQNY/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/ycng0aGnQNY/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/ycng0aGnQNY/maxresdefault.jpg",
+        "alt": "ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮੁਫ਼ਤ ਕੈਂਪ | 15–16 ਅਕਤੂਬਰ | Kalyan Hospital Ludhiana",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/zRYQtNILj_g/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/zRYQtNILj_g/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/zRYQtNILj_g/maxresdefault.jpg",
+        "alt": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/Z9r3__evKDI/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/Z9r3__evKDI/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/Z9r3__evKDI/maxresdefault.jpg",
+        "alt": "Free Spine Camp 15–16 Oct | World Spine Day Ludhiana | Kalyan Diagnostics",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/IgLX72IOmfE/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/IgLX72IOmfE/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/IgLX72IOmfE/maxresdefault.jpg",
+        "alt": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/dZSK2lk3Clk/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/dZSK2lk3Clk/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/dZSK2lk3Clk/maxresdefault.jpg",
+        "alt": "🦴 Free Spine Camp 15–16 Oct | Spine Care in Ludhiana | Kalyan Hospital",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/sAydcP2pK-o/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/sAydcP2pK-o/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/sAydcP2pK-o/maxresdefault.jpg",
+        "alt": "🦴 ਮੁਫ਼ਤ Spine Checkup Camp | Orthopedic Hospital in Ludhiana | Kalyan Hospital",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/8q7D1Nw6-5Y/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/8q7D1Nw6-5Y/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/8q7D1Nw6-5Y/maxresdefault.jpg",
+        "alt": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਕੈਂਪ | Orthopedic Hospital in Ludhiana | Kalyan Hospital",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/rD4moNizbhs/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/rD4moNizbhs/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/rD4moNizbhs/maxresdefault.jpg",
+        "alt": "🦴 ਵਰਲਡ ਸਪਾਈਨ ਡੇ ਮੈਡੀਕਲ ਕੈਂਪ | ਕਲਿਆਣ ਹਸਪਤਾਲ, ਲੁਧਿਆਣਾ",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/fZdoBtkESiM/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/fZdoBtkESiM/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/fZdoBtkESiM/maxresdefault.jpg",
+        "alt": "🦴 Spine Health Camp on 15–16 Oct | Orthopedic Hospital Ludhiana | Kalyan Hospital",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital",
+        "title": null,
+        "width": "50",
+        "height": "50",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "localPublicPath": "/assets/images/logo/nabh-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      }
+    ],
+    "videos": [],
+    "iframes": [],
+    "documents": []
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "https://kalyanhospital.com/assets/css/style.css?v=1795000806"
+    ],
+    "scripts": [
+      "https://kalyanhospital.com/assets/js/tailwind.min.js",
+      "https://kalyanhospital.com/assets/js/script.js?v=1794994878",
+      "https://kalyanhospital.com/chatbot/chatbot.js",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=kalyanRenderAllTurnstiles"
+    ]
+  }
+}

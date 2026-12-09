@@ -1,0 +1,416 @@
+{
+  "url": "https://kalyanhospital.com/video-gallery/?category=Joint+Care",
+  "finalUrl": "https://kalyanhospital.com/video-gallery/?category=Joint+Care",
+  "slug": "video-gallery__q_category-Joint-Care",
+  "route": "/video-gallery/?category=Joint+Care",
+  "status": 200,
+  "redirected": false,
+  "sitemap": {
+    "inSitemap": false,
+    "lastmod": null,
+    "changefreq": null,
+    "priority": null
+  },
+  "seo": {
+    "title": "Our Testimonial and Treatment Procedures Videos",
+    "description": "Check out our testimonial videos of our satisfied patients and even watch the live procedures performed at our centre.",
+    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, video gallery",
+    "robots": "index, follow",
+    "canonical": "https://kalyanhospital.com/video-gallery/",
+    "openGraph": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Our Testimonial and Treatment Procedures Videos",
+      "description": "Check out our testimonial videos of our satisfied patients and even watch the live procedures performed at our centre.",
+      "url": "https://kalyanhospital.com/video-gallery/",
+      "site_name": "Kalyan Hospital",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:type": "image/png",
+      "image:alt": "Kalyan Hospital"
+    },
+    "twitter": {
+      "card": "summary",
+      "title": "Our Testimonial and Treatment Procedures Videos",
+      "description": "Check out our testimonial videos of our satisfied patients and even watch the live procedures performed at our centre.",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": "X-UA-Compatible",
+        "content": "ie=edge"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Hospital",
+        "@id": "https://kalyanhospital.com/#hospital",
+        "name": "Kalyan Hospital",
+        "alternateName": "Kalyan Hospital Ludhiana",
+        "description": "Premier NABH accredited orthopedic hospital in Ludhiana specializing in robotic knee replacement and endoscopic spine surgery.",
+        "url": "https://kalyanhospital.com/",
+        "logo": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "image": "https://kalyanhospital.com/assets/images/about/about-hospital-building.jpg",
+        "telephone": "+91-99150-48877",
+        "emergencyTelephone": "+91-99151-48877",
+        "email": "kalyanhospitalhelpline@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Div. No. 3 Chowk, Samrala Road, Ludhiana",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141008",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.9084,
+          "longitude": 75.8573
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "22:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/kalyanhospitalludhiana/",
+          "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+          "https://www.instagram.com/kalyan__hospital/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "VideoObject",
+            "position": 1,
+            "name": "Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana",
+            "description": "🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\n\n🎾 You don’t have to play tennis to experience tennis elbow.\n\nRepetitive wrist and forearm movements can contribute to this condition, causing pain on the outer side of the elbow—especially when gripping, lifting or moving your wrist.\n\n⚠️ Don’t ignore persistent elbow pain. Proper medical evaluation can help identify the cause.\n\n🩺 Pain deserves attention. Get it checked.\n\n👉 Save this reel and share it with someone who needs to know!\n\n#KalyanHospital #TennisElbow #ElbowPain #OrthopaedicCare #SportsInjury #JointHealth #Physiotherapy #Ludhiana #LudhianaHospital #BoneAndJointHealth #HealthAwareness",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/dL1JG4vCJuc/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-26T13:05:30+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=dL1JG4vCJuc",
+            "embedUrl": "https://www.youtube.com/embed/dL1JG4vCJuc"
+          },
+          {
+            "@type": "VideoObject",
+            "position": 2,
+            "name": "Hip Joint Pain & Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana",
+            "description": "🦴 Hip Pain & Stiffness? Understand What’s Happening!\n\nCartilage helps your hip joint move smoothly. With age or osteoarthritis, cartilage can wear down, potentially causing pain, stiffness and difficulty moving.\n\n⚠️ Don’t ignore persistent hip pain. Consult a healthcare professional for proper evaluation.\n\n📌 Save & share this important reminder!\n\nTo know more information:\n\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\n📞 91151-11509 , 98779-77422\n🌐 https://kalyanhospital.com/\n\n#HipJointPain #Osteoarthritis #JointHealth #HipPain #OrthopedicCare #BoneHealth #KalyanHospital #ludhiana",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/gG2wmy_JKts/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-10-23T12:12:39+00:00",
+            "contentUrl": "https://www.youtube.com/watch?v=gG2wmy_JKts",
+            "embedUrl": "https://www.youtube.com/embed/gG2wmy_JKts"
+          }
+        ]
+      }
+    ]
+  },
+  "content": {
+    "h1": [
+      "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana"
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h2",
+        "text": "Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h3",
+        "text": "Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h3",
+        "text": "Hip Joint Pain & Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana"
+      },
+      {
+        "tag": "h3",
+        "text": "Subscribe to Kalyan Hospital Official YouTube Channel"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Video Gallery",
+        "href": null
+      }
+    ],
+    "cleanText": "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana\n\nWatch robotic knee replacement surgeries, endoscopic spine procedures, patient recovery testimonials, and doctor talks from Kalyan Hospital Ludhiana.\n\nHome\n\nHome\n\nVideo Gallery\n\n★ Featured Showcase\n\nJoint Care \n\nElbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana \n\n🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\n\n🎾 You don’t have to play tennis to experience tennis elbow.\n\nRepetitive wrist and forearm movements can contribute to this condition, causing pain on the outer side of the elbow—especially when gripping, lifting or moving your wrist.\n\n⚠️ Don’t ignore persistent elbow pain. Proper medical evaluation can help identify the cause.\n\n🩺 Pain deserves attention. Get it checked.\n\n👉 Save this reel and share it with someone who needs to know!\n\n#KalyanHospital #TennisElbow #ElbowPain #OrthopaedicCare #SportsInjury #JointHealth #Physiotherapy #Ludhiana #LudhianaHospital #BoneAndJointHealth #HealthAwareness \n\nWatch Full Video\n\nAll Videos (2)\n\nJoint Care \n\nOrthopedics \n\nRobotic Knee Surgery \n\nSpine Surgery \n\nVisit YouTube Channel →\n\nJoint Care\n\nElbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana \n\n🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\n\n🎾 You don’t have to play tennis to experience t...\n\nOct 2026 \n\nWatch Now\n\nJoint Care\n\nHip Joint Pain & Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana \n\n🦴 Hip Pain & Stiffness? Understand What’s Happening!\n\nCartilage helps your hip joint move smoothly. With age o...\n\nOct 2026 \n\nWatch Now\n\nOfficial Hospital Channel\n\nSubscribe to Kalyan Hospital Official YouTube Channel\n\nGet weekly expert doctor guidance, walking tests of joint replacement patients, live robotic surgery demonstrations, and spine health tips directly on YouTube.\n\nReal Patient Recoveries\n\nRobotic Surgery Demos\n\nSpine Health Tips\n\nSubscribe on YouTube\n\nVideo Player\n×",
+    "wordCount": 284,
+    "mainHtml": "\n\n<!-- Custom CSS for Video Gallery -->\n<style>\n    .video-card {\n        background: #ffffff;\n        border-radius: 14px;\n        overflow: hidden;\n        border: 1px solid #e2e8f0;\n        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);\n        display: flex;\n        flex-direction: column;\n        transition: transform 0.25s ease, box-shadow 0.25s ease;\n        cursor: pointer;\n    }\n    .video-card:hover {\n        transform: translateY(-5px);\n        box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.12);\n    }\n    .video-thumb-wrap {\n        position: relative;\n        width: 100%;\n        padding-bottom: 56.25%; /* 16:9 Aspect Ratio */\n        background: #0f172a;\n        overflow: hidden;\n    }\n    .video-thumb-img {\n        position: absolute;\n        top: 0;\n        left: 0;\n        width: 100%;\n        height: 100%;\n        object-fit: cover;\n        transition: transform 0.3s ease;\n    }\n    .video-card:hover .video-thumb-img {\n        transform: scale(1.05);\n    }\n    .video-play-btn {\n        position: absolute;\n        top: 50%;\n        left: 50%;\n        transform: translate(-50%, -50%);\n        width: 54px;\n        height: 54px;\n        border-radius: 50%;\n        background: #ef4444;\n        color: #ffffff;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        font-size: 1.25rem;\n        box-shadow: 0 8px 20px rgba(239, 68, 68, 0.5);\n        transition: transform 0.2s ease, background-color 0.2s ease;\n    }\n    .video-card:hover .video-play-btn {\n        transform: translate(-50%, -50%) scale(1.15);\n        background: #dc2626;\n    }\n    .video-cat-badge {\n        position: absolute;\n        bottom: 12px;\n        left: 12px;\n        background: rgba(15, 23, 42, 0.85);\n        backdrop-filter: blur(4px);\n        color: #ffffff;\n        font-size: 0.75rem;\n        font-weight: 700;\n        padding: 4px 10px;\n        border-radius: 20px;\n    }\n    .video-modal-overlay {\n        position: fixed;\n        inset: 0;\n        background: rgba(15, 23, 42, 0.85);\n        backdrop-filter: blur(6px);\n        display: none;\n        align-items: center;\n        justify-content: center;\n        z-index: 99999;\n        padding: 20px;\n    }\n    .video-modal-overlay.active {\n        display: flex;\n    }\n    .video-modal-container {\n        width: 100%;\n        max-width: 900px;\n        background: #000000;\n        border-radius: 16px;\n        overflow: hidden;\n        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);\n    }\n    .video-modal-iframe-wrap {\n        position: relative;\n        padding-bottom: 56.25%;\n        height: 0;\n    }\n    .video-modal-iframe-wrap iframe {\n        position: absolute;\n        top: 0;\n        left: 0;\n        width: 100%;\n        height: 100%;\n        border: none;\n    }\n    .video-modal-bar {\n        background: #0f172a;\n        padding: 14px 20px;\n        display: flex;\n        align-items: center;\n        justify-content: space-between;\n    }\n\n    /* Featured Video Spotlight */\n    .featured-video-spotlight {\n        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);\n        border-radius: 20px;\n        padding: 32px;\n        color: #ffffff;\n        margin-bottom: 48px;\n        box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.3);\n        border: 1px solid rgba(255, 255, 255, 0.08);\n    }\n    .featured-video-grid {\n        display: grid;\n        grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);\n        gap: 32px;\n        align-items: center;\n    }\n    .featured-video-title {\n        font-size: 1.6rem;\n        font-weight: 800;\n        line-height: 1.35;\n        margin-bottom: 14px;\n        color: #ffffff;\n    }\n    .featured-video-desc {\n        color: #94a3b8;\n        font-size: 0.95rem;\n        line-height: 1.6;\n        margin-bottom: 24px;\n    }\n    .featured-video-btn {\n        padding: 12px 28px;\n        border-radius: 30px;\n        font-weight: 700;\n        display: inline-flex;\n        align-items: center;\n        gap: 10px;\n        background: #ef4444;\n        color: #ffffff;\n        border: none;\n        cursor: pointer;\n        transition: all 0.2s ease;\n        box-shadow: 0 8px 20px -4px rgba(239, 68, 68, 0.5);\n        font-size: 0.95rem;\n    }\n    .featured-video-btn:hover {\n        background: #dc2626;\n        transform: translateY(-2px);\n        box-shadow: 0 12px 24px -4px rgba(239, 68, 68, 0.6);\n    }\n\n    /* Category Filter Tabs Wrap */\n    .video-filter-bar {\n        display: flex;\n        flex-wrap: wrap;\n        justify-content: space-between;\n        align-items: center;\n        gap: 16px;\n        margin-bottom: 36px;\n        padding-bottom: 18px;\n        border-bottom: 1px solid #e2e8f0;\n    }\n\n    /* Video Cards Grid */\n    .video-grid-container {\n        display: grid;\n        grid-template-columns: repeat(3, minmax(0, 1fr));\n        gap: 28px;\n    }\n\n    /* Responsive Breakpoints */\n    @media (max-width: 991px) {\n        .featured-video-spotlight {\n            padding: 24px;\n            margin-bottom: 36px;\n            border-radius: 18px;\n        }\n        .featured-video-grid {\n            grid-template-columns: 1fr;\n            gap: 24px;\n        }\n        .featured-video-title {\n            font-size: 1.35rem;\n            line-height: 1.35;\n            margin-bottom: 12px;\n        }\n        .featured-video-desc {\n            font-size: 0.9rem;\n            line-height: 1.55;\n            margin-bottom: 20px;\n        }\n        .video-grid-container {\n            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;\n            gap: 20px !important;\n        }\n    }\n\n    @media (max-width: 767px) {\n        .featured-video-spotlight {\n            padding: 16px;\n            margin-bottom: 28px;\n            border-radius: 16px;\n        }\n        .featured-video-grid {\n            grid-template-columns: 1fr;\n            gap: 18px;\n        }\n        .featured-video-title {\n            font-size: 1.15rem;\n            line-height: 1.35;\n            margin-bottom: 10px;\n        }\n        .featured-video-desc {\n            font-size: 0.86rem;\n            line-height: 1.5;\n            margin-bottom: 16px;\n        }\n        .featured-video-btn {\n            width: 100%;\n            justify-content: center;\n            padding: 12px 20px;\n            font-size: 0.92rem;\n        }\n        .video-cat-badge {\n            font-size: 0.7rem;\n            padding: 3px 8px;\n            bottom: 8px;\n            left: 8px;\n        }\n        .video-play-btn {\n            width: 46px;\n            height: 46px;\n            font-size: 1.1rem;\n        }\n        .video-filter-bar {\n            flex-direction: column;\n            align-items: flex-start;\n            gap: 14px;\n            margin-bottom: 24px;\n            padding-bottom: 14px;\n        }\n        .video-grid-container {\n            grid-template-columns: 1fr !important;\n            gap: 18px !important;\n        }\n        .video-modal-overlay {\n            padding: 10px;\n        }\n        .video-modal-container {\n            border-radius: 12px;\n        }\n        .video-modal-bar {\n            padding: 10px 14px;\n        }\n        #modalVideoTitle {\n            font-size: 0.85rem !important;\n        }\n        .video-subscribe-banner {\n            padding: 30px 16px !important;\n            margin-top: 36px !important;\n            border-radius: 16px !important;\n        }\n        .video-subscribe-btn {\n            width: 100% !important;\n            justify-content: center !important;\n            padding: 12px 20px !important;\n        }\n    }\n</style>\n\n<!-- Page Hero -->\n<section class=\"page-hero\">\n    <div class=\"container\">\n        <h1 class=\"page-hero-title\">Video Gallery &amp; Patient Recovery Stories | Kalyan Hospital Ludhiana</h1>\n        <p class=\"page-hero-subtitle\">Watch robotic knee replacement surgeries, endoscopic spine procedures, patient recovery testimonials, and doctor talks from Kalyan Hospital Ludhiana.</p>\n    </div>\n</section>\n\n<!-- Breadcrumbs -->\n<nav class=\"breadcrumbs-nav\" aria-label=\"Breadcrumb\"><div class=\"container\"><ol class=\"breadcrumbs-list\"><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item\"><a href=\"/\">Home</a></li><li class=\"breadcrumb-item active\" aria-current=\"page\">Video Gallery</li></ol></div></nav>\n<!-- Main Content -->\n<div class=\"container section\">\n    <!-- Featured Video Spotlight -->\n            <div class=\"featured-video-spotlight\">\n            <div class=\"featured-video-grid\">\n                <div class=\"video-thumb-wrap\" style=\"border-radius:14px; cursor:pointer;\" onclick=\"openVideoPlayer('dL1JG4vCJuc', 'Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana')\">\n                    <img src=\"https://i.ytimg.com/vi/dL1JG4vCJuc/maxresdefault.jpg\" alt=\"Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/dL1JG4vCJuc/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/dL1JG4vCJuc/mqdefault.jpg';}\">\n                    <div class=\"video-play-btn\">\n                        <i class=\"fa-solid fa-play\"></i>\n                    </div>\n                    <span class=\"video-cat-badge\">★ Featured Showcase</span>\n                </div>\n                <div class=\"featured-video-content\">\n                    <div style=\"font-size:0.8rem; text-transform:uppercase; letter-spacing:1px; color:#f87171; font-weight:700; margin-bottom:8px;\">\n                        Joint Care                    </div>\n                    <h2 class=\"featured-video-title\">\n                        Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana                    </h2>\n                    <p class=\"featured-video-desc\">\n                        🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\n\n🎾 You don’t have to play tennis to experience tennis elbow.\n\nRepetitive wrist and forearm movements can contribute to this condition, causing pain on the outer side of the elbow—especially when gripping, lifting or moving your wrist.\n\n⚠️ Don’t ignore persistent elbow pain. Proper medical evaluation can help identify the cause.\n\n🩺 Pain deserves attention. Get it checked.\n\n👉 Save this reel and share it with someone who needs to know!\n\n#KalyanHospital #TennisElbow #ElbowPain #OrthopaedicCare #SportsInjury #JointHealth #Physiotherapy #Ludhiana #LudhianaHospital #BoneAndJointHealth #HealthAwareness                    </p>\n                    <button type=\"button\" class=\"featured-video-btn\" onclick=\"openVideoPlayer('dL1JG4vCJuc', 'Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana')\">\n                        <i class=\"fa-solid fa-play\"></i> Watch Full Video\n                    </button>\n                </div>\n            </div>\n        </div>\n    \n    <!-- Category Filter Tabs -->\n    <div class=\"video-filter-bar\">\n        <div style=\"display:flex; flex-wrap:wrap; gap:8px;\">\n            <a href=\"/video-gallery/\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                All Videos (2)\n            </a>\n                            <a href=\"/video-gallery/?category=Joint+Care\" class=\"btn btn-primary\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Joint Care                </a>\n                            <a href=\"/video-gallery/?category=Orthopedics\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Orthopedics                </a>\n                            <a href=\"/video-gallery/?category=Robotic+Knee+Surgery\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Robotic Knee Surgery                </a>\n                            <a href=\"/video-gallery/?category=Spine+Surgery\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Spine Surgery                </a>\n                    </div>\n\n        <a href=\"https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#ef4444; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:8px; font-size:0.92rem;\">\n            <i class=\"fa-brands fa-youtube\" style=\"font-size:1.3rem;\"></i> Visit YouTube Channel →\n        </a>\n    </div>\n\n    <!-- Video Cards Grid -->\n            <div class=\"grid-3 video-grid-container\">\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('dL1JG4vCJuc', 'Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/dL1JG4vCJuc/maxresdefault.jpg\" alt=\"Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/dL1JG4vCJuc/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/dL1JG4vCJuc/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Joint Care</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\n\n🎾 You don’t have to play tennis to experience t...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('gG2wmy_JKts', 'Hip Joint Pain &amp; Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/gG2wmy_JKts/maxresdefault.jpg\" alt=\"Hip Joint Pain &amp; Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/gG2wmy_JKts/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/gG2wmy_JKts/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Joint Care</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Hip Joint Pain &amp; Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Hip Pain &amp; Stiffness? Understand What’s Happening!\n\nCartilage helps your hip joint move smoothly. With age o...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                    </div>\n    \n    <!-- YouTube Channel Subscribe Banner (Modern Dark Slate Edition) -->\n    <div class=\"video-subscribe-banner\" style=\"background:linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border:1px solid rgba(255,255,255,0.08); border-radius:20px; padding:44px 24px; margin-top:54px; text-align:center; position:relative; overflow:hidden; box-shadow:0 20px 40px -15px rgba(15,23,42,0.25);\">\n        <!-- Subtle Top Ambient Glow -->\n        <div style=\"position:absolute; top:-50px; left:50%; transform:translateX(-50%); width:320px; height:150px; background:radial-gradient(circle, rgba(239,68,68,0.18) 0%, transparent 70%); pointer-events:none;\"></div>\n\n        <!-- Official Channel Pill -->\n        <div style=\"display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.12); padding:6px 16px; border-radius:30px; margin-bottom:18px;\">\n            <i class=\"fa-brands fa-youtube\" style=\"color:#ef4444; font-size:1.1rem;\"></i>\n            <span style=\"color:#e2e8f0; font-size:0.85rem; font-weight:600; letter-spacing:0.02em;\">Official Hospital Channel</span>\n        </div>\n\n        <h3 style=\"font-size:clamp(1.35rem, 2.4vw, 1.85rem); font-weight:800; color:#ffffff; margin-bottom:10px; letter-spacing:-0.02em;\">\n            Subscribe to Kalyan Hospital Official YouTube Channel\n        </h3>\n        \n        <p style=\"color:#94a3b8; max-width:620px; margin:0 auto 22px; font-size:0.95rem; line-height:1.65;\">\n            Get weekly expert doctor guidance, walking tests of joint replacement patients, live robotic surgery demonstrations, and spine health tips directly on YouTube.\n        </p>\n\n        <!-- Trust Highlights -->\n        <div style=\"display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; margin-bottom:26px;\">\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Real Patient Recoveries\n            </span>\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Robotic Surgery Demos\n            </span>\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Spine Health Tips\n            </span>\n        </div>\n\n        <a href=\"https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"video-subscribe-btn\" style=\"background:#ef4444; color:#ffffff; padding:13px 34px; border-radius:30px; font-weight:700; font-size:0.98rem; display:inline-flex; align-items:center; gap:10px; box-shadow:0 10px 25px -5px rgba(239,68,68,0.45); text-decoration:none;\">\n            <i class=\"fa-brands fa-youtube\" style=\"font-size:1.25rem;\"></i>\n            <span>Subscribe on YouTube</span>\n            <i class=\"fa-solid fa-arrow-up-right-from-square\" style=\"font-size:0.8rem; opacity:0.85;\"></i>\n        </a>\n    </div>\n</div>\n\n<!-- Modal YouTube Player -->\n<div class=\"video-modal-overlay\" id=\"publicVideoModal\" onclick=\"closeVideoPlayer()\">\n    <div class=\"video-modal-container\" onclick=\"event.stopPropagation()\">\n        <div class=\"video-modal-bar\">\n            <span id=\"modalVideoTitle\" style=\"color:#ffffff; font-weight:700; font-size:0.95rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:80%;\">Video Player</span>\n            <button type=\"button\" onclick=\"closeVideoPlayer()\" style=\"background:none; border:none; color:#94a3b8; font-size:1.4rem; cursor:pointer;\">×</button>\n        </div>\n        <div class=\"video-modal-iframe-wrap\">\n            <iframe id=\"publicVideoIframe\" src=\"\" allowfullscreen=\"\" allow=\"autoplay; encrypted-media\"></iframe>\n        </div>\n    </div>\n</div>\n\n<!-- Video Schema.org JSON-LD -->\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"ItemList\",\n  \"itemListElement\": [\n    {\"@type\":\"VideoObject\",\"position\":1,\"name\":\"Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana\",\"description\":\"🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\\n\\n🎾 You don’t have to play tennis to experience tennis elbow.\\n\\nRepetitive wrist and forearm movements can contribute to this condition, causing pain on the outer side of the elbow—especially when gripping, lifting or moving your wrist.\\n\\n⚠️ Don’t ignore persistent elbow pain. Proper medical evaluation can help identify the cause.\\n\\n🩺 Pain deserves attention. Get it checked.\\n\\n👉 Save this reel and share it with someone who needs to know!\\n\\n#KalyanHospital #TennisElbow #ElbowPain #OrthopaedicCare #SportsInjury #JointHealth #Physiotherapy #Ludhiana #LudhianaHospital #BoneAndJointHealth #HealthAwareness\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/dL1JG4vCJuc/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-26T13:05:30+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=dL1JG4vCJuc\",\"embedUrl\":\"https://www.youtube.com/embed/dL1JG4vCJuc\"},\n    {\"@type\":\"VideoObject\",\"position\":2,\"name\":\"Hip Joint Pain & Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana\",\"description\":\"🦴 Hip Pain & Stiffness? Understand What’s Happening!\\n\\nCartilage helps your hip joint move smoothly. With age or osteoarthritis, cartilage can wear down, potentially causing pain, stiffness and difficulty moving.\\n\\n⚠️ Don’t ignore persistent hip pain. Consult a healthcare professional for proper evaluation.\\n\\n📌 Save & share this important reminder!\\n\\nTo know more information:\\n\\n📍Baba Than Singh Chowk, Div. no. 3,Samrala Road, Ludhiana\\n📞 91151-11509 , 98779-77422\\n🌐 https://kalyanhospital.com/\\n\\n#HipJointPain #Osteoarthritis #JointHealth #HipPain #OrthopedicCare #BoneHealth #KalyanHospital #ludhiana\",\"thumbnailUrl\":[\"https://i.ytimg.com/vi/gG2wmy_JKts/maxresdefault.jpg\"],\"uploadDate\":\"2026-10-23T12:12:39+00:00\",\"contentUrl\":\"https://www.youtube.com/watch?v=gG2wmy_JKts\",\"embedUrl\":\"https://www.youtube.com/embed/gG2wmy_JKts\"}  ]\n}\n</script>\n\n<script>\n    function openVideoPlayer(ytId, title) {\n        document.getElementById('modalVideoTitle').textContent = title || 'Hospital Video';\n        document.getElementById('publicVideoIframe').src = 'https://www.youtube.com/embed/' + ytId + '?autoplay=1&rel=0';\n        document.getElementById('publicVideoModal').classList.add('active');\n    }\n\n    function closeVideoPlayer() {\n        document.getElementById('publicVideoModal').classList.remove('active');\n        document.getElementById('publicVideoIframe').src = '';\n    }\n\n    // Close on Escape key\n    document.addEventListener('keydown', function(e) {\n        if (e.key === 'Escape') closeVideoPlayer();\n    });\n</script>\n\n",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "page-hero",
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana"
+          }
+        ],
+        "text": "Video Gallery & Patient Recovery Stories | Kalyan Hospital Ludhiana\n\nWatch robotic knee replacement surgeries, endoscopic spine procedures, patient recovery testimonials, and doctor talks from Kalyan Hospital Ludhiana.",
+        "html": "<section class=\"page-hero\">\n    <div class=\"container\">\n        <h1 class=\"page-hero-title\">Video Gallery &amp; Patient Recovery Stories | Kalyan Hospital Ludhiana</h1>\n        <p class=\"page-hero-subtitle\">Watch robotic knee replacement surgeries, endoscopic spine procedures, patient recovery testimonials, and doctor talks from Kalyan Hospital Ludhiana.</p>\n    </div>\n</section>"
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "id": null,
+        "className": "container section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana"
+          },
+          {
+            "tag": "h3",
+            "text": "Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana"
+          },
+          {
+            "tag": "h3",
+            "text": "Hip Joint Pain & Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana"
+          },
+          {
+            "tag": "h3",
+            "text": "Subscribe to Kalyan Hospital Official YouTube Channel"
+          }
+        ],
+        "text": "★ Featured Showcase\n\nJoint Care \n\nElbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana \n\n🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\n\n🎾 You don’t have to play tennis to experience tennis elbow.\n\nRepetitive wrist and forearm movements can contribute to this condition, causing pain on the outer side of the elbow—especially when gripping, lifting or moving your wrist.\n\n⚠️ Don’t ignore persistent elbow pain. Proper medical evaluation can help identify the cause.\n\n🩺 Pain deserves attention. Get it checked.\n\n👉 Save this reel and share it with someone who needs to know!\n\n#KalyanHospital #TennisElbow #ElbowPain #OrthopaedicCare #SportsInjury #JointHealth #Physiotherapy #Ludhiana #LudhianaHospital #BoneAndJointHealth #HealthAwareness \n\nWatch Full Video\n\nAll Videos (2)\n\nJoint Care \n\nOrthopedics \n\nRobotic Knee Surgery \n\nSpine Surgery \n\nVisit YouTube Channel →\n\nJoint Care\n\nElbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana \n\n🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\n\n🎾 You don’t have to play tennis to experience t...\n\nOct 2026 \n\nWatch Now\n\nJoint Care\n\nHip Joint Pain & Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana \n\n🦴 Hip Pain & Stiffness? Understand What’s Happening!\n\nCartilage helps your hip joint move smoothly. With age o...\n\nOct 2026 \n\nWatch Now\n\nOfficial Hospital Channel\n\nSubscribe to Kalyan Hospital Official YouTube Channel\n\nGet weekly expert doctor guidance, walking tests of joint replacement patients, live robotic surgery demonstrations, and spine health tips directly on YouTube.\n\nReal Patient Recoveries\n\nRobotic Surgery Demos\n\nSpine Health Tips\n\nSubscribe on YouTube",
+        "html": "<div class=\"container section\">\n    <!-- Featured Video Spotlight -->\n            <div class=\"featured-video-spotlight\">\n            <div class=\"featured-video-grid\">\n                <div class=\"video-thumb-wrap\" style=\"border-radius:14px; cursor:pointer;\" onclick=\"openVideoPlayer('dL1JG4vCJuc', 'Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana')\">\n                    <img src=\"https://i.ytimg.com/vi/dL1JG4vCJuc/maxresdefault.jpg\" alt=\"Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/dL1JG4vCJuc/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/dL1JG4vCJuc/mqdefault.jpg';}\">\n                    <div class=\"video-play-btn\">\n                        <i class=\"fa-solid fa-play\"></i>\n                    </div>\n                    <span class=\"video-cat-badge\">★ Featured Showcase</span>\n                </div>\n                <div class=\"featured-video-content\">\n                    <div style=\"font-size:0.8rem; text-transform:uppercase; letter-spacing:1px; color:#f87171; font-weight:700; margin-bottom:8px;\">\n                        Joint Care                    </div>\n                    <h2 class=\"featured-video-title\">\n                        Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana                    </h2>\n                    <p class=\"featured-video-desc\">\n                        🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\n\n🎾 You don’t have to play tennis to experience tennis elbow.\n\nRepetitive wrist and forearm movements can contribute to this condition, causing pain on the outer side of the elbow—especially when gripping, lifting or moving your wrist.\n\n⚠️ Don’t ignore persistent elbow pain. Proper medical evaluation can help identify the cause.\n\n🩺 Pain deserves attention. Get it checked.\n\n👉 Save this reel and share it with someone who needs to know!\n\n#KalyanHospital #TennisElbow #ElbowPain #OrthopaedicCare #SportsInjury #JointHealth #Physiotherapy #Ludhiana #LudhianaHospital #BoneAndJointHealth #HealthAwareness                    </p>\n                    <button type=\"button\" class=\"featured-video-btn\" onclick=\"openVideoPlayer('dL1JG4vCJuc', 'Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana')\">\n                        <i class=\"fa-solid fa-play\"></i> Watch Full Video\n                    </button>\n                </div>\n            </div>\n        </div>\n    \n    <!-- Category Filter Tabs -->\n    <div class=\"video-filter-bar\">\n        <div style=\"display:flex; flex-wrap:wrap; gap:8px;\">\n            <a href=\"/video-gallery/\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                All Videos (2)\n            </a>\n                            <a href=\"/video-gallery/?category=Joint+Care\" class=\"btn btn-primary\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Joint Care                </a>\n                            <a href=\"/video-gallery/?category=Orthopedics\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Orthopedics                </a>\n                            <a href=\"/video-gallery/?category=Robotic+Knee+Surgery\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Robotic Knee Surgery                </a>\n                            <a href=\"/video-gallery/?category=Spine+Surgery\" class=\"btn btn-outline\" style=\"padding:7px 18px; font-size:0.88rem; border-radius:24px;\">\n                    Spine Surgery                </a>\n                    </div>\n\n        <a href=\"https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color:#ef4444; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:8px; font-size:0.92rem;\">\n            <i class=\"fa-brands fa-youtube\" style=\"font-size:1.3rem;\"></i> Visit YouTube Channel →\n        </a>\n    </div>\n\n    <!-- Video Cards Grid -->\n            <div class=\"grid-3 video-grid-container\">\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('dL1JG4vCJuc', 'Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/dL1JG4vCJuc/maxresdefault.jpg\" alt=\"Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/dL1JG4vCJuc/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/dL1JG4vCJuc/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Joint Care</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Elbow Pain When You Grip or Lift? It Could Be Tennis Elbow!\n\n🎾 You don’t have to play tennis to experience t...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"video-card\" onclick=\"openVideoPlayer('gG2wmy_JKts', 'Hip Joint Pain &amp; Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana')\">\n                    <div class=\"video-thumb-wrap\">\n                        <img src=\"https://i.ytimg.com/vi/gG2wmy_JKts/maxresdefault.jpg\" alt=\"Hip Joint Pain &amp; Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana\" class=\"video-thumb-img\" loading=\"lazy\" onerror=\"if(this.src.indexOf('maxresdefault')!==-1){this.src='https://i.ytimg.com/vi/gG2wmy_JKts/hqdefault.jpg';}else if(this.src.indexOf('hqdefault')!==-1){this.src='https://i.ytimg.com/vi/gG2wmy_JKts/mqdefault.jpg';}\">\n                        <div class=\"video-play-btn\">\n                            <i class=\"fa-solid fa-play\"></i>\n                        </div>\n                        <span class=\"video-cat-badge\">Joint Care</span>\n                    </div>\n                    <div style=\"padding:20px; display:flex; flex-direction:column; flex:1;\">\n                        <h3 style=\"font-size:1.05rem; font-weight:700; color:#0f172a; line-height:1.4; margin-bottom:10px;\">\n                            Hip Joint Pain &amp; Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana                        </h3>\n                                                    <p style=\"font-size:0.88rem; color:#64748b; line-height:1.55; margin-bottom:16px; flex:1;\">\n                                🦴 Hip Pain &amp; Stiffness? Understand What’s Happening!\n\nCartilage helps your hip joint move smoothly. With age o...\n                            </p>\n                                                <div style=\"display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f1f5f9;\">\n                            <span style=\"font-size:0.8rem; color:#94a3b8; font-weight:500;\">\n                                Oct 2026                            </span>\n                            <span style=\"color:#ef4444; font-weight:700; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                                <i class=\"fa-solid fa-circle-play\"></i> Watch Now\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                    </div>\n    \n    <!-- YouTube Channel Subscribe Banner (Modern Dark Slate Edition) -->\n    <div class=\"video-subscribe-banner\" style=\"background:linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border:1px solid rgba(255,255,255,0.08); border-radius:20px; padding:44px 24px; margin-top:54px; text-align:center; position:relative; overflow:hidden; box-shadow:0 20px 40px -15px rgba(15,23,42,0.25);\">\n        <!-- Subtle Top Ambient Glow -->\n        <div style=\"position:absolute; top:-50px; left:50%; transform:translateX(-50%); width:320px; height:150px; background:radial-gradient(circle, rgba(239,68,68,0.18) 0%, transparent 70%); pointer-events:none;\"></div>\n\n        <!-- Official Channel Pill -->\n        <div style=\"display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.12); padding:6px 16px; border-radius:30px; margin-bottom:18px;\">\n            <i class=\"fa-brands fa-youtube\" style=\"color:#ef4444; font-size:1.1rem;\"></i>\n            <span style=\"color:#e2e8f0; font-size:0.85rem; font-weight:600; letter-spacing:0.02em;\">Official Hospital Channel</span>\n        </div>\n\n        <h3 style=\"font-size:clamp(1.35rem, 2.4vw, 1.85rem); font-weight:800; color:#ffffff; margin-bottom:10px; letter-spacing:-0.02em;\">\n            Subscribe to Kalyan Hospital Official YouTube Channel\n        </h3>\n        \n        <p style=\"color:#94a3b8; max-width:620px; margin:0 auto 22px; font-size:0.95rem; line-height:1.65;\">\n            Get weekly expert doctor guidance, walking tests of joint replacement patients, live robotic surgery demonstrations, and spine health tips directly on YouTube.\n        </p>\n\n        <!-- Trust Highlights -->\n        <div style=\"display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; margin-bottom:26px;\">\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Real Patient Recoveries\n            </span>\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Robotic Surgery Demos\n            </span>\n            <span style=\"color:#cbd5e1; font-size:0.85rem; display:inline-flex; align-items:center; gap:6px;\">\n                <i class=\"fa-solid fa-circle-check\" style=\"color:#22c55e;\"></i> Spine Health Tips\n            </span>\n        </div>\n\n        <a href=\"https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"video-subscribe-btn\" style=\"background:#ef4444; color:#ffffff; padding:13px 34px; border-radius:30px; font-weight:700; font-size:0.98rem; display:inline-flex; align-items:center; gap:10px; box-shadow:0 10px 25px -5px rgba(239,68,68,0.45); text-decoration:none;\">\n            <i class=\"fa-brands fa-youtube\" style=\"font-size:1.25rem;\"></i>\n            <span>Subscribe on YouTube</span>\n            <i class=\"fa-solid fa-arrow-up-right-from-square\" style=\"font-size:0.8rem; opacity:0.85;\"></i>\n        </a>\n    </div>\n</div>"
+      }
+    ],
+    "forms": [],
+    "tables": [],
+    "internalLinks": [
+      "/",
+      "/about-hospital/",
+      "/dr-rajinder-singh/",
+      "/dr-vikas-anand/",
+      "/our-team/",
+      "/testimonials/",
+      "/press-release/",
+      "/facilities/",
+      "/equipment/",
+      "/orthopedic-services-and-treatments/",
+      "/endoscopic-spine-surgery/",
+      "/aclpcl-arthroscopy-surgery/",
+      "/arthritis/",
+      "/arthroscopy/",
+      "/backpain-treatment-in-ludhiana/",
+      "/truma-surgery/",
+      "/hip-replacement-surgery/",
+      "/pediatric-orthopedic-hospital/",
+      "/physiotherapy/",
+      "/revision-knee-replacement/",
+      "/shoulder-replacement-surgery/",
+      "/sports-injuries/",
+      "/total-joint-replacement/",
+      "/knee-replacement/",
+      "/robotic-knee-surgery-in-ludhiana/",
+      "/hi-tech-laboratory-and-diagnostic-centre/",
+      "/colour-doppler-test-in-ludhiana/",
+      "/ct-scan-centre-in-ludhiana/",
+      "/digital-x-ray-cost-in-ludhiana/",
+      "/echocardiography-test-in-punjab/",
+      "/fibro-scan-in-ludhiana/",
+      "/mammography-test-in-ludhiana/",
+      "/mri-scan-centre-in-ludhiana/",
+      "/ultrasound-scan-in-ludhiana/",
+      "/orthopedic-hospital-in-srinagar/",
+      "/spine-surgery-in-jammu/",
+      "/knee-replacement-in-srinagar/",
+      "/ortho-hospital-near-bathinda/",
+      "/ortho-hospital-near-firozpur/",
+      "/ortho-hospital-near-jagraon/",
+      "/ortho-hospital-near-moga/",
+      "/ortho-hospital-near-patiala/",
+      "/ortho-hospital-near-sangrur/",
+      "/robotic-knee-replacement-in-amritsar/",
+      "/robotic-knee-replacement-in-hoshiarpur/",
+      "/robotic-knee-replacement-in-patiala/",
+      "/robotic-knee-replacement-in-jalandhar/",
+      "/robotic-knee-replacement-in-phagwara/",
+      "/robotic-knee-replacement-in-sanaur/",
+      "/insurance/",
+      "/clinic-tour/",
+      "/video-gallery/",
+      "/contact-us/",
+      "/appointment/",
+      "/video-gallery/?category=Joint+Care",
+      "/video-gallery/?category=Orthopedics",
+      "/video-gallery/?category=Robotic+Knee+Surgery",
+      "/video-gallery/?category=Spine+Surgery",
+      "/faqs/",
+      "/get-a-free-quote/",
+      "/blog/",
+      "/knee-health-assessment/"
+    ],
+    "externalLinks": [
+      {
+        "href": "https://www.facebook.com/kalyanhospitalludhiana/",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/kalyan__hospital/",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/919915048877",
+        "text": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital Logo",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited Hospital",
+        "title": null,
+        "width": "46",
+        "height": "46",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/dL1JG4vCJuc/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/dL1JG4vCJuc/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/dL1JG4vCJuc/maxresdefault.jpg",
+        "alt": "Elbow Pain When Gripping? | Tennis Elbow | Kalyan Hospital Ludhiana",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": null,
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://i.ytimg.com/vi/gG2wmy_JKts/maxresdefault.jpg",
+        "resolvedUrl": "https://i.ytimg.com/vi/gG2wmy_JKts/maxresdefault.jpg",
+        "localPublicPath": "/external-media/i.ytimg.com/vi/gG2wmy_JKts/maxresdefault.jpg",
+        "alt": "Hip Joint Pain & Stiffness | Osteoarthritis Explained | Kalyan Hospital Ludhiana",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital",
+        "title": null,
+        "width": "50",
+        "height": "50",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "localPublicPath": "/assets/images/logo/nabh-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      }
+    ],
+    "videos": [],
+    "iframes": [],
+    "documents": []
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "https://kalyanhospital.com/assets/css/style.css?v=1795000806"
+    ],
+    "scripts": [
+      "https://kalyanhospital.com/assets/js/tailwind.min.js",
+      "https://kalyanhospital.com/assets/js/script.js?v=1794994878",
+      "https://kalyanhospital.com/chatbot/chatbot.js",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=kalyanRenderAllTurnstiles"
+    ]
+  }
+}

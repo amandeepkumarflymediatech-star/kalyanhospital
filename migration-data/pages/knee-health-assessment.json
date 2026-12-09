@@ -1,0 +1,567 @@
+{
+  "url": "https://kalyanhospital.com/knee-health-assessment/",
+  "finalUrl": "https://kalyanhospital.com/knee-health-assessment/",
+  "slug": "knee-health-assessment",
+  "route": "/knee-health-assessment/",
+  "status": 200,
+  "redirected": false,
+  "sitemap": {
+    "inSitemap": true,
+    "lastmod": "2026-11-18",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Knee Health Assessment - Know Your Knee Age Now",
+    "description": "Get a professional joint health assessment at Kalyan Hospital. Our evaluation helps understand knee function and find the right treatment options for you.",
+    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, knee health assessment",
+    "robots": "index, follow",
+    "canonical": "https://kalyanhospital.com/knee-health-assessment/",
+    "openGraph": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Knee Health Assessment - Know Your Knee Age Now",
+      "description": "Get a professional joint health assessment at Kalyan Hospital. Our evaluation helps understand knee function and find the right treatment options for you.",
+      "url": "https://kalyanhospital.com/knee-health-assessment/",
+      "site_name": "Kalyan Hospital",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:type": "image/png",
+      "image:alt": "Kalyan Hospital"
+    },
+    "twitter": {
+      "card": "summary",
+      "title": "Knee Health Assessment - Know Your Knee Age Now",
+      "description": "Get a professional joint health assessment at Kalyan Hospital. Our evaluation helps understand knee function and find the right treatment options for you.",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": "X-UA-Compatible",
+        "content": "ie=edge"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "@id": "https://kalyanhospital.com/knee-health-assessment#webpage",
+        "url": "https://kalyanhospital.com/knee-health-assessment",
+        "name": "Knee Health Assessment - Know Your Knee Age Now",
+        "description": "Get a professional joint health assessment at Kalyan Hospital. Our evaluation helps understand knee function and find the right treatment options for you.",
+        "about": {
+          "@type": "MedicalProcedure",
+          "name": "Knee Health Assessment",
+          "procedureType": "SurgicalProcedure",
+          "howPerformed": "Robotic-assisted & Minimally Invasive Keyhole Endoscopic Surgery"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": [
+      "Knee Health Assessment."
+    ],
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Knee Health Assessment."
+      },
+      {
+        "tag": "h2",
+        "text": "Let’s understand your knee health"
+      },
+      {
+        "tag": "h3",
+        "text": "Biometric Information"
+      },
+      {
+        "tag": "h3",
+        "text": "Lifestyle"
+      },
+      {
+        "tag": "h3",
+        "text": "Pain Level"
+      },
+      {
+        "tag": "h3",
+        "text": "Clinical Indicators"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Interactive",
+        "href": "/orthopedic-services-and-treatments/"
+      },
+      {
+        "text": "Knee Health Assessment",
+        "href": null
+      }
+    ],
+    "cleanText": "Interactive Diagnostic Tool\n\nKnee Health Assessment.\n\nA professional preliminary evaluation to understand your joint health. This assessment provides immediate insight into knee function and potential intervention pathways.\n\nHome\n\nInteractive\n\nKnee Health Assessment\n\nYour assessment\n\nLet’s understand your knee health\n\nBiometric Information\n\nFull Name\n\nAge\n\nCity\n\nWeight (kg)\n\nPhone Number\n\nHeight (cm)\n\nLifestyle\n\nOccupation\n\nSelect your occupation\nSedentary (Desk Job)\nModerate (Walking/Standing)\nHeavy (Manual Labor)\nProfessional Athlete\n\nWhen does pain occur?\n\nDo you experience knee pain?\n\nYes\n\nNo\n\nPain Level\n\n1 (No Pain) – 10 (Severe)\n6 / 10\n\nChoose a number from 1 for no pain to 10 for severe pain.\n\nClinical Indicators\n\nOptional\n\nClimb stairs without support?\n\nYes\nNo\n\nCan sit cross-legged or squat?\n\nYes\nNo\n\nMorning stiffness?\n\nYes\nNo\n\nClicking/cracking sounds?\n\nYes\nNo\n\nKnee swelling?\n\nYes\nNo\n\nGenerate Health Profile\n\nYour information stays in this browser. It is not submitted or stored.\n\nYour preliminary profile\n\nThis self-assessment is for preliminary information only. It does not diagnose a condition or replace an evaluation by a qualified healthcare professional.\n\nBook an Appointment →\nStart again",
+    "wordCount": 175,
+    "mainHtml": "\n\n<section class=\"knee-assessment-hero\">\n    <img class=\"knee-assessment-hero-background\" src=\"/assets/images/about/doctor-consultation.jpg\" alt=\"Doctor speaking with a patient during a consultation.\" width=\"1000\" height=\"667\" fetchpriority=\"high\">\n    <div class=\"knee-assessment-hero-shade\">\n        <div class=\"container knee-assessment-hero-inner\">\n            <span class=\"knee-hero-eyebrow\">Interactive Diagnostic Tool</span>\n            <h1>Knee Health Assessment.</h1>\n            <p>A professional preliminary evaluation to understand your joint health. This assessment provides immediate insight into knee function and potential intervention pathways.</p>\n            <nav class=\"knee-assessment-breadcrumbs\" aria-label=\"Breadcrumb\">\n                <ol>\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/orthopedic-services-and-treatments/\">Interactive</a></li>\n                    <li aria-current=\"page\">Knee Health Assessment</li>\n                </ol>\n            </nav>\n        </div>\n    </div>\n</section>\n\n<section class=\"knee-assessment-section\">\n    <div class=\"container\">\n        <div class=\"knee-assessment-heading\">\n            <span class=\"knee-section-kicker\">Your assessment</span>\n            <h2>Let’s understand your knee health</h2>\n\n        </div>\n\n        <form id=\"kneeAssessmentForm\" class=\"knee-assessment-card\">\n            <section class=\"knee-form-section\" aria-labelledby=\"biometric-heading\">\n                <div class=\"knee-form-section-heading\">\n                    <span class=\"knee-section-icon\" aria-hidden=\"true\">\n                        <svg viewBox=\"0 0 24 24\" fill=\"none\"><circle cx=\"12\" cy=\"8\" r=\"3.2\"></circle><path d=\"M5.5 19.5c.5-3.3 2.7-5 6.5-5s6 1.7 6.5 5\"></path></svg>\n                    </span>\n                    <h3 id=\"biometric-heading\">Biometric Information</h3>\n                </div>\n                <div class=\"knee-form-grid\">\n                    <div class=\"knee-field\">\n                        <label for=\"patient-name\">Full Name</label>\n                        <input id=\"patient-name\" name=\"fullName\" type=\"text\" placeholder=\"Enter your name\" autocomplete=\"name\" required=\"\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-age\">Age</label>\n                        <input id=\"patient-age\" name=\"age\" type=\"number\" min=\"1\" max=\"120\" placeholder=\"Years\" inputmode=\"numeric\" required=\"\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-city\">City</label>\n                        <input id=\"patient-city\" name=\"city\" type=\"text\" placeholder=\"Enter your city\" autocomplete=\"address-level2\" required=\"\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-weight\">Weight (kg)</label>\n                        <input id=\"patient-weight\" name=\"weight\" type=\"number\" min=\"1\" max=\"500\" step=\"0.1\" placeholder=\"kg\" inputmode=\"decimal\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-phone\">Phone Number</label>\n                        <input id=\"patient-phone\" name=\"phone\" type=\"tel\" placeholder=\"Enter phone number\" autocomplete=\"tel\" minlength=\"7\" maxlength=\"18\" required=\"\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-height\">Height (cm)</label>\n                        <input id=\"patient-height\" name=\"height\" type=\"number\" min=\"40\" max=\"250\" step=\"0.1\" placeholder=\"cm\" inputmode=\"decimal\">\n                    </div>\n                </div>\n            </section>\n\n            <section class=\"knee-form-section\" aria-labelledby=\"lifestyle-heading\">\n                <div class=\"knee-form-section-heading\">\n                    <span class=\"knee-section-icon\" aria-hidden=\"true\">\n                        <svg viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"4\" y=\"7\" width=\"16\" height=\"13\" rx=\"2\"></rect><path d=\"M9 7V5h6v2M4 12h16M10 12v2h4v-2\"></path></svg>\n                    </span>\n                    <h3 id=\"lifestyle-heading\">Lifestyle</h3>\n                </div>\n                <div class=\"knee-form-grid\">\n                    <div class=\"knee-field\">\n                        <label for=\"occupation\">Occupation</label>\n                        <select id=\"occupation\" name=\"occupation\" required=\"\">\n                            <option value=\"\" selected=\"\" disabled=\"\">Select your occupation</option>\n                            <option value=\"sedentary\">Sedentary (Desk Job)</option>\n                            <option value=\"moderate\">Moderate (Walking/Standing)</option>\n                            <option value=\"heavy\">Heavy (Manual Labor)</option>\n                            <option value=\"athlete\">Professional Athlete</option>\n                        </select>\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"pain-trigger\">When does pain occur?</label>\n                        <input id=\"pain-trigger\" name=\"painTrigger\" type=\"text\" placeholder=\"e.g. walking, stairs\">\n                    </div>\n                </div>\n                <fieldset class=\"knee-question-group knee-pain-question\">\n                    <legend>Do you experience knee pain?</legend>\n                    <div class=\"knee-choice-row\">\n                        <label class=\"knee-choice\">\n                            <input type=\"radio\" name=\"kneePain\" value=\"yes\" required=\"\">\n                            <span>Yes</span>\n                        </label>\n                        <label class=\"knee-choice\">\n                            <input type=\"radio\" name=\"kneePain\" value=\"no\" required=\"\">\n                            <span>No</span>\n                        </label>\n                    </div>\n                </fieldset>\n            </section>\n\n            <section class=\"knee-form-section knee-pain-level-section\" aria-labelledby=\"pain-level-heading\">\n                <div class=\"knee-form-section-heading\">\n                    <span class=\"knee-section-icon knee-section-icon-pain\" aria-hidden=\"true\">\n                        <svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"m4 16 5-5 3 3 7-8M14 6h5v5\"></path></svg>\n                    </span>\n                    <h3 id=\"pain-level-heading\">Pain Level</h3>\n                </div>\n                <div class=\"knee-range-label-row\">\n                    <label for=\"pain-level\">1 (No Pain) – 10 (Severe)</label>\n                    <output id=\"pain-level-value\" for=\"pain-level\">6 / 10</output>\n                </div>\n                <input id=\"pain-level\" class=\"knee-range\" name=\"painLevel\" type=\"range\" min=\"1\" max=\"10\" value=\"6\" aria-describedby=\"pain-level-help\">\n                <span id=\"pain-level-help\" class=\"knee-sr-only\">Choose a number from 1 for no pain to 10 for severe pain.</span>\n            </section>\n\n            <section class=\"knee-form-section knee-clinical-section\" aria-labelledby=\"clinical-heading\">\n                <div class=\"knee-form-section-heading\">\n                    <h3 id=\"clinical-heading\">Clinical Indicators</h3>\n                    <span class=\"knee-optional-label\">Optional</span>\n                </div>\n                <div class=\"knee-indicators-grid\">\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Climb stairs without support?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"stairs\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"stairs\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Can sit cross-legged or squat?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"squat\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"squat\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Morning stiffness?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"stiffness\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"stiffness\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Clicking/cracking sounds?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"clicking\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"clicking\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Knee swelling?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"swelling\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"swelling\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                </div>\n            </section>\n\n            <button id=\"kneeGenerateProfile\" type=\"button\" class=\"knee-submit-button\">\n                Generate Health Profile\n                <svg viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 10h11m-4-4 4 4-4 4\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>\n            </button>\n            <p class=\"knee-privacy-note\">\n                <svg viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><rect x=\"4.5\" y=\"8.5\" width=\"11\" height=\"8\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"></rect><path d=\"M7 8.5V6a3 3 0 0 1 6 0v2.5\" stroke=\"currentColor\" stroke-width=\"1.5\"></path></svg>\n                Your information stays in this browser. It is not submitted or stored.\n            </p>\n        </form>\n\n        <section id=\"kneeAssessmentResult\" class=\"knee-result-card\" aria-live=\"polite\" aria-labelledby=\"knee-result-title\" hidden=\"\">\n            <div class=\"knee-result-mark\" aria-hidden=\"true\">\n                <svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"m6 12.5 4 4L18.5 8\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>\n            </div>\n            <div class=\"knee-result-content\">\n                <span class=\"knee-section-kicker\">Your preliminary profile</span>\n                <h2 id=\"knee-result-title\"></h2>\n                <p id=\"knee-result-summary\"></p>\n                <p id=\"knee-result-guidance\" class=\"knee-result-guidance\"></p>\n                <p class=\"knee-result-disclaimer\">This self-assessment is for preliminary information only. It does not diagnose a condition or replace an evaluation by a qualified healthcare professional.</p>\n                <div class=\"knee-result-actions\">\n                    <a href=\"/appointment/\" class=\"knee-submit-button\">Book an Appointment <span aria-hidden=\"true\">→</span></a>\n                    <button type=\"button\" id=\"kneeAssessmentReset\" class=\"knee-reset-button\">Start again</button>\n                </div>\n            </div>\n        </section>\n    </div>\n</section>\n\n<script src=\"/assets/js/knee-health-assessment.js\" defer=\"\"></script>\n\n",
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "id": null,
+        "className": "knee-assessment-hero",
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Knee Health Assessment."
+          }
+        ],
+        "text": "Interactive Diagnostic Tool\n\nKnee Health Assessment.\n\nA professional preliminary evaluation to understand your joint health. This assessment provides immediate insight into knee function and potential intervention pathways.\n\nHome\n\nInteractive\n\nKnee Health Assessment",
+        "html": "<section class=\"knee-assessment-hero\">\n    <img class=\"knee-assessment-hero-background\" src=\"/assets/images/about/doctor-consultation.jpg\" alt=\"Doctor speaking with a patient during a consultation.\" width=\"1000\" height=\"667\" fetchpriority=\"high\">\n    <div class=\"knee-assessment-hero-shade\">\n        <div class=\"container knee-assessment-hero-inner\">\n            <span class=\"knee-hero-eyebrow\">Interactive Diagnostic Tool</span>\n            <h1>Knee Health Assessment.</h1>\n            <p>A professional preliminary evaluation to understand your joint health. This assessment provides immediate insight into knee function and potential intervention pathways.</p>\n            <nav class=\"knee-assessment-breadcrumbs\" aria-label=\"Breadcrumb\">\n                <ol>\n                    <li><a href=\"/\">Home</a></li>\n                    <li><a href=\"/orthopedic-services-and-treatments/\">Interactive</a></li>\n                    <li aria-current=\"page\">Knee Health Assessment</li>\n                </ol>\n            </nav>\n        </div>\n    </div>\n</section>"
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "id": null,
+        "className": "knee-assessment-section",
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Let’s understand your knee health"
+          },
+          {
+            "tag": "h3",
+            "text": "Biometric Information"
+          },
+          {
+            "tag": "h3",
+            "text": "Lifestyle"
+          },
+          {
+            "tag": "h3",
+            "text": "Pain Level"
+          },
+          {
+            "tag": "h3",
+            "text": "Clinical Indicators"
+          }
+        ],
+        "text": "Your assessment\n\nLet’s understand your knee health\n\nBiometric Information\n\nFull Name\n\nAge\n\nCity\n\nWeight (kg)\n\nPhone Number\n\nHeight (cm)\n\nLifestyle\n\nOccupation\n\nSelect your occupation\nSedentary (Desk Job)\nModerate (Walking/Standing)\nHeavy (Manual Labor)\nProfessional Athlete\n\nWhen does pain occur?\n\nDo you experience knee pain?\n\nYes\n\nNo\n\nPain Level\n\n1 (No Pain) – 10 (Severe)\n6 / 10\n\nChoose a number from 1 for no pain to 10 for severe pain.\n\nClinical Indicators\n\nOptional\n\nClimb stairs without support?\n\nYes\nNo\n\nCan sit cross-legged or squat?\n\nYes\nNo\n\nMorning stiffness?\n\nYes\nNo\n\nClicking/cracking sounds?\n\nYes\nNo\n\nKnee swelling?\n\nYes\nNo\n\nGenerate Health Profile\n\nYour information stays in this browser. It is not submitted or stored.\n\nYour preliminary profile\n\nThis self-assessment is for preliminary information only. It does not diagnose a condition or replace an evaluation by a qualified healthcare professional.\n\nBook an Appointment →\nStart again",
+        "html": "<section class=\"knee-assessment-section\">\n    <div class=\"container\">\n        <div class=\"knee-assessment-heading\">\n            <span class=\"knee-section-kicker\">Your assessment</span>\n            <h2>Let’s understand your knee health</h2>\n\n        </div>\n\n        <form id=\"kneeAssessmentForm\" class=\"knee-assessment-card\">\n            <section class=\"knee-form-section\" aria-labelledby=\"biometric-heading\">\n                <div class=\"knee-form-section-heading\">\n                    <span class=\"knee-section-icon\" aria-hidden=\"true\">\n                        <svg viewBox=\"0 0 24 24\" fill=\"none\"><circle cx=\"12\" cy=\"8\" r=\"3.2\"></circle><path d=\"M5.5 19.5c.5-3.3 2.7-5 6.5-5s6 1.7 6.5 5\"></path></svg>\n                    </span>\n                    <h3 id=\"biometric-heading\">Biometric Information</h3>\n                </div>\n                <div class=\"knee-form-grid\">\n                    <div class=\"knee-field\">\n                        <label for=\"patient-name\">Full Name</label>\n                        <input id=\"patient-name\" name=\"fullName\" type=\"text\" placeholder=\"Enter your name\" autocomplete=\"name\" required=\"\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-age\">Age</label>\n                        <input id=\"patient-age\" name=\"age\" type=\"number\" min=\"1\" max=\"120\" placeholder=\"Years\" inputmode=\"numeric\" required=\"\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-city\">City</label>\n                        <input id=\"patient-city\" name=\"city\" type=\"text\" placeholder=\"Enter your city\" autocomplete=\"address-level2\" required=\"\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-weight\">Weight (kg)</label>\n                        <input id=\"patient-weight\" name=\"weight\" type=\"number\" min=\"1\" max=\"500\" step=\"0.1\" placeholder=\"kg\" inputmode=\"decimal\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-phone\">Phone Number</label>\n                        <input id=\"patient-phone\" name=\"phone\" type=\"tel\" placeholder=\"Enter phone number\" autocomplete=\"tel\" minlength=\"7\" maxlength=\"18\" required=\"\">\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"patient-height\">Height (cm)</label>\n                        <input id=\"patient-height\" name=\"height\" type=\"number\" min=\"40\" max=\"250\" step=\"0.1\" placeholder=\"cm\" inputmode=\"decimal\">\n                    </div>\n                </div>\n            </section>\n\n            <section class=\"knee-form-section\" aria-labelledby=\"lifestyle-heading\">\n                <div class=\"knee-form-section-heading\">\n                    <span class=\"knee-section-icon\" aria-hidden=\"true\">\n                        <svg viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"4\" y=\"7\" width=\"16\" height=\"13\" rx=\"2\"></rect><path d=\"M9 7V5h6v2M4 12h16M10 12v2h4v-2\"></path></svg>\n                    </span>\n                    <h3 id=\"lifestyle-heading\">Lifestyle</h3>\n                </div>\n                <div class=\"knee-form-grid\">\n                    <div class=\"knee-field\">\n                        <label for=\"occupation\">Occupation</label>\n                        <select id=\"occupation\" name=\"occupation\" required=\"\">\n                            <option value=\"\" selected=\"\" disabled=\"\">Select your occupation</option>\n                            <option value=\"sedentary\">Sedentary (Desk Job)</option>\n                            <option value=\"moderate\">Moderate (Walking/Standing)</option>\n                            <option value=\"heavy\">Heavy (Manual Labor)</option>\n                            <option value=\"athlete\">Professional Athlete</option>\n                        </select>\n                    </div>\n                    <div class=\"knee-field\">\n                        <label for=\"pain-trigger\">When does pain occur?</label>\n                        <input id=\"pain-trigger\" name=\"painTrigger\" type=\"text\" placeholder=\"e.g. walking, stairs\">\n                    </div>\n                </div>\n                <fieldset class=\"knee-question-group knee-pain-question\">\n                    <legend>Do you experience knee pain?</legend>\n                    <div class=\"knee-choice-row\">\n                        <label class=\"knee-choice\">\n                            <input type=\"radio\" name=\"kneePain\" value=\"yes\" required=\"\">\n                            <span>Yes</span>\n                        </label>\n                        <label class=\"knee-choice\">\n                            <input type=\"radio\" name=\"kneePain\" value=\"no\" required=\"\">\n                            <span>No</span>\n                        </label>\n                    </div>\n                </fieldset>\n            </section>\n\n            <section class=\"knee-form-section knee-pain-level-section\" aria-labelledby=\"pain-level-heading\">\n                <div class=\"knee-form-section-heading\">\n                    <span class=\"knee-section-icon knee-section-icon-pain\" aria-hidden=\"true\">\n                        <svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"m4 16 5-5 3 3 7-8M14 6h5v5\"></path></svg>\n                    </span>\n                    <h3 id=\"pain-level-heading\">Pain Level</h3>\n                </div>\n                <div class=\"knee-range-label-row\">\n                    <label for=\"pain-level\">1 (No Pain) – 10 (Severe)</label>\n                    <output id=\"pain-level-value\" for=\"pain-level\">6 / 10</output>\n                </div>\n                <input id=\"pain-level\" class=\"knee-range\" name=\"painLevel\" type=\"range\" min=\"1\" max=\"10\" value=\"6\" aria-describedby=\"pain-level-help\">\n                <span id=\"pain-level-help\" class=\"knee-sr-only\">Choose a number from 1 for no pain to 10 for severe pain.</span>\n            </section>\n\n            <section class=\"knee-form-section knee-clinical-section\" aria-labelledby=\"clinical-heading\">\n                <div class=\"knee-form-section-heading\">\n                    <h3 id=\"clinical-heading\">Clinical Indicators</h3>\n                    <span class=\"knee-optional-label\">Optional</span>\n                </div>\n                <div class=\"knee-indicators-grid\">\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Climb stairs without support?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"stairs\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"stairs\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Can sit cross-legged or squat?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"squat\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"squat\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Morning stiffness?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"stiffness\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"stiffness\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Clicking/cracking sounds?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"clicking\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"clicking\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                    <fieldset class=\"knee-question-group\">\n                        <legend>Knee swelling?</legend>\n                        <div class=\"knee-choice-row\">\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"swelling\" value=\"yes\"><span>Yes</span></label>\n                            <label class=\"knee-choice\"><input type=\"radio\" name=\"swelling\" value=\"no\"><span>No</span></label>\n                        </div>\n                    </fieldset>\n                </div>\n            </section>\n\n            <button id=\"kneeGenerateProfile\" type=\"button\" class=\"knee-submit-button\">\n                Generate Health Profile\n                <svg viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 10h11m-4-4 4 4-4 4\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>\n            </button>\n            <p class=\"knee-privacy-note\">\n                <svg viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><rect x=\"4.5\" y=\"8.5\" width=\"11\" height=\"8\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"></rect><path d=\"M7 8.5V6a3 3 0 0 1 6 0v2.5\" stroke=\"currentColor\" stroke-width=\"1.5\"></path></svg>\n                Your information stays in this browser. It is not submitted or stored.\n            </p>\n        </form>\n\n        <section id=\"kneeAssessmentResult\" class=\"knee-result-card\" aria-live=\"polite\" aria-labelledby=\"knee-result-title\" hidden=\"\">\n            <div class=\"knee-result-mark\" aria-hidden=\"true\">\n                <svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"m6 12.5 4 4L18.5 8\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>\n            </div>\n            <div class=\"knee-result-content\">\n                <span class=\"knee-section-kicker\">Your preliminary profile</span>\n                <h2 id=\"knee-result-title\"></h2>\n                <p id=\"knee-result-summary\"></p>\n                <p id=\"knee-result-guidance\" class=\"knee-result-guidance\"></p>\n                <p class=\"knee-result-disclaimer\">This self-assessment is for preliminary information only. It does not diagnose a condition or replace an evaluation by a qualified healthcare professional.</p>\n                <div class=\"knee-result-actions\">\n                    <a href=\"/appointment/\" class=\"knee-submit-button\">Book an Appointment <span aria-hidden=\"true\">→</span></a>\n                    <button type=\"button\" id=\"kneeAssessmentReset\" class=\"knee-reset-button\">Start again</button>\n                </div>\n            </div>\n        </section>\n    </div>\n</section>"
+      }
+    ],
+    "forms": [
+      {
+        "id": "kneeAssessmentForm",
+        "className": "knee-assessment-card",
+        "action": null,
+        "method": "GET",
+        "fields": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "fullName",
+            "id": "patient-name",
+            "placeholder": "Enter your name",
+            "required": true,
+            "label": "Full Name"
+          },
+          {
+            "tag": "input",
+            "type": "number",
+            "name": "age",
+            "id": "patient-age",
+            "placeholder": "Years",
+            "required": true,
+            "label": "Age"
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "city",
+            "id": "patient-city",
+            "placeholder": "Enter your city",
+            "required": true,
+            "label": "City"
+          },
+          {
+            "tag": "input",
+            "type": "number",
+            "name": "weight",
+            "id": "patient-weight",
+            "placeholder": "kg",
+            "required": false,
+            "label": "Weight (kg)"
+          },
+          {
+            "tag": "input",
+            "type": "tel",
+            "name": "phone",
+            "id": "patient-phone",
+            "placeholder": "Enter phone number",
+            "required": true,
+            "label": "Phone Number"
+          },
+          {
+            "tag": "input",
+            "type": "number",
+            "name": "height",
+            "id": "patient-height",
+            "placeholder": "cm",
+            "required": false,
+            "label": "Height (cm)"
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "name": "occupation",
+            "id": "occupation",
+            "placeholder": null,
+            "required": true,
+            "label": "Occupation",
+            "options": [
+              {
+                "value": "",
+                "text": "Select your occupation"
+              },
+              {
+                "value": "sedentary",
+                "text": "Sedentary (Desk Job)"
+              },
+              {
+                "value": "moderate",
+                "text": "Moderate (Walking/Standing)"
+              },
+              {
+                "value": "heavy",
+                "text": "Heavy (Manual Labor)"
+              },
+              {
+                "value": "athlete",
+                "text": "Professional Athlete"
+              }
+            ]
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "painTrigger",
+            "id": "pain-trigger",
+            "placeholder": "e.g. walking, stairs",
+            "required": false,
+            "label": "When does pain occur?"
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "kneePain",
+            "id": null,
+            "placeholder": null,
+            "required": true,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "kneePain",
+            "id": null,
+            "placeholder": null,
+            "required": true,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "range",
+            "name": "painLevel",
+            "id": "pain-level",
+            "placeholder": null,
+            "required": false,
+            "label": "1 (No Pain) – 10 (Severe)"
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "stairs",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "stairs",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "squat",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "squat",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "stiffness",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "stiffness",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "clicking",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "clicking",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "swelling",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          },
+          {
+            "tag": "input",
+            "type": "radio",
+            "name": "swelling",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "label": null
+          }
+        ]
+      }
+    ],
+    "tables": [],
+    "internalLinks": [
+      "/",
+      "/about-hospital/",
+      "/dr-rajinder-singh/",
+      "/dr-vikas-anand/",
+      "/our-team/",
+      "/testimonials/",
+      "/press-release/",
+      "/facilities/",
+      "/equipment/",
+      "/orthopedic-services-and-treatments/",
+      "/endoscopic-spine-surgery/",
+      "/aclpcl-arthroscopy-surgery/",
+      "/arthritis/",
+      "/arthroscopy/",
+      "/backpain-treatment-in-ludhiana/",
+      "/truma-surgery/",
+      "/hip-replacement-surgery/",
+      "/pediatric-orthopedic-hospital/",
+      "/physiotherapy/",
+      "/revision-knee-replacement/",
+      "/shoulder-replacement-surgery/",
+      "/sports-injuries/",
+      "/total-joint-replacement/",
+      "/knee-replacement/",
+      "/robotic-knee-surgery-in-ludhiana/",
+      "/hi-tech-laboratory-and-diagnostic-centre/",
+      "/colour-doppler-test-in-ludhiana/",
+      "/ct-scan-centre-in-ludhiana/",
+      "/digital-x-ray-cost-in-ludhiana/",
+      "/echocardiography-test-in-punjab/",
+      "/fibro-scan-in-ludhiana/",
+      "/mammography-test-in-ludhiana/",
+      "/mri-scan-centre-in-ludhiana/",
+      "/ultrasound-scan-in-ludhiana/",
+      "/orthopedic-hospital-in-srinagar/",
+      "/spine-surgery-in-jammu/",
+      "/knee-replacement-in-srinagar/",
+      "/ortho-hospital-near-bathinda/",
+      "/ortho-hospital-near-firozpur/",
+      "/ortho-hospital-near-jagraon/",
+      "/ortho-hospital-near-moga/",
+      "/ortho-hospital-near-patiala/",
+      "/ortho-hospital-near-sangrur/",
+      "/robotic-knee-replacement-in-amritsar/",
+      "/robotic-knee-replacement-in-hoshiarpur/",
+      "/robotic-knee-replacement-in-patiala/",
+      "/robotic-knee-replacement-in-jalandhar/",
+      "/robotic-knee-replacement-in-phagwara/",
+      "/robotic-knee-replacement-in-sanaur/",
+      "/insurance/",
+      "/clinic-tour/",
+      "/video-gallery/",
+      "/contact-us/",
+      "/appointment/",
+      "/faqs/",
+      "/get-a-free-quote/",
+      "/blog/",
+      "/knee-health-assessment/"
+    ],
+    "externalLinks": [
+      {
+        "href": "https://www.facebook.com/kalyanhospitalludhiana/",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/kalyan__hospital/",
+        "text": ""
+      },
+      {
+        "href": "https://wa.me/919915048877",
+        "text": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital Logo",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited",
+        "title": null,
+        "width": "58",
+        "height": "58",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/nabh-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
+        "localPublicPath": "/assets/images/logo/nabh-logo.png",
+        "alt": "NABH Accredited Hospital",
+        "title": null,
+        "width": "46",
+        "height": "46",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/about/doctor-consultation.jpg",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/about/doctor-consultation.jpg",
+        "localPublicPath": "/assets/images/about/doctor-consultation.jpg",
+        "alt": "Doctor speaking with a patient during a consultation.",
+        "title": null,
+        "width": "1000",
+        "height": "667",
+        "loading": null,
+        "inMain": true,
+        "srcset": null
+      },
+      {
+        "originalSrc": "/assets/images/logo/kalyan-logo.png",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
+        "alt": "Kalyan Hospital",
+        "title": null,
+        "width": "50",
+        "height": "50",
+        "loading": null,
+        "inMain": false,
+        "srcset": null
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
+        "localPublicPath": "/assets/images/logo/kalyan-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      },
+      {
+        "originalSrc": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
+        "localPublicPath": "/assets/images/logo/nabh-logo.webp",
+        "type": "image/webp",
+        "inMain": false,
+        "fromPictureSource": true
+      }
+    ],
+    "videos": [],
+    "iframes": [],
+    "documents": []
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "https://kalyanhospital.com/assets/css/style.css?v=1795000806",
+      "https://kalyanhospital.com/assets/css/knee-health-assessment.css"
+    ],
+    "scripts": [
+      "https://kalyanhospital.com/assets/js/tailwind.min.js",
+      "https://kalyanhospital.com/assets/js/knee-health-assessment.js",
+      "https://kalyanhospital.com/assets/js/script.js?v=1794994878",
+      "https://kalyanhospital.com/chatbot/chatbot.js",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=kalyanRenderAllTurnstiles"
+    ]
+  }
+}

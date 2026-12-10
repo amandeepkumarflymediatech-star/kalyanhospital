@@ -18,6 +18,8 @@ export function MigratedPageView({ page }: MigratedPageViewProps) {
         !s.includes("font-awesome") &&
         !s.includes("fontawesome") &&
         !s.includes("/assets/css/style.css") &&
+        !s.includes("/assets/css/about-hospital.css") &&
+        !s.includes("/assets/css/knee-health-assessment.css") &&
         !s.includes("hospil-v2")
     );
 
@@ -51,7 +53,10 @@ export function MigratedPageView({ page }: MigratedPageViewProps) {
         <link key={href} rel="stylesheet" href={href} precedence="page" />
       ))}
       <PageHtmlContent html={mainHtml} />
-      <InnerPageScripts useTailwind={usesTailwind} extraScripts={scriptList} />
+      <InnerPageScripts
+        useTailwind={Boolean(page.isCustom && usesTailwind)}
+        extraScripts={scriptList}
+      />
       {isBlogArticle && <BlogViewTracker slug={page.slug} />}
     </>
   );

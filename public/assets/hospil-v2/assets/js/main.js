@@ -940,7 +940,7 @@
     function isInViewport(el) {
       const rect = el.getBoundingClientRect();
       const vh = window.innerHeight || document.documentElement.clientHeight;
-      return rect.top < vh * 1 && rect.bottom > 0;
+      return rect.top < vh * 1.15 && rect.bottom > 0;
     }
 
     titles.forEach(function (title) {
@@ -959,13 +959,24 @@
         // Below the fold — reveal once it scrolls into view.
         ScrollTrigger.create({
           trigger: title,
-          start: "top 85%",
+          start: "top 92%",
           once: true,
           onEnter: function () {
             tween.play();
           },
         });
       }
+
+      // Safety guard: never leave titles stuck invisible if ScrollTrigger lags on mobile or soft nav
+      setTimeout(function () {
+        if (tween.progress() === 0) {
+          const rect = title.getBoundingClientRect();
+          const vh = window.innerHeight || document.documentElement.clientHeight;
+          if (rect.top < vh * 1.25) {
+            tween.play();
+          }
+        }
+      }, 900);
     });
   }
   /*===========================================================

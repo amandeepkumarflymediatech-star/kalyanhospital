@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import React from "react";
 import { headers } from "next/headers";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -13,6 +13,12 @@ import { getTurnstileConfig } from "@/lib/turnstile";
 import "./globals.css";
 
 export const dynamic = "force-dynamic";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kalyanhospital.com"),
@@ -38,6 +44,8 @@ export default async function SiteRootLayout({
   const turnstile = await getTurnstileConfig();
   const reqHeaders = await headers();
   const pathname = reqHeaders.get("x-kalyan-pathname") || "/";
+  const normPath =
+    pathname === "/" ? "/" : pathname.endsWith("/") ? pathname : `${pathname}/`;
   const search = reqHeaders.get("x-kalyan-search") || "";
   const headJsonLd = await getHeadJsonLdForRoute(pathname, search);
 
@@ -54,7 +62,27 @@ export default async function SiteRootLayout({
           rel="stylesheet"
           href="/assets/hospil-v2/assets/css/fontawesome.min.css"
         />
+        {normPath !== "/" && (
+          <link rel="stylesheet" href="/assets/css/tailwind-pages.css" />
+        )}
         <link rel="stylesheet" href="/assets/css/style.css?v=1795000806" />
+        {normPath === "/" && (
+          <>
+            <link rel="stylesheet" href="/assets/hospil-v2/assets/css/bootstrap.min.css" />
+            <link rel="stylesheet" href="/assets/hospil-v2/assets/css/style.css?v=2.5" />
+            <link rel="stylesheet" href="/assets/hospil-v2/assets/css/kalyan-brand.css?v=2.5" />
+            <link rel="stylesheet" href="/assets/hospil-v2/assets/css/choices.min.css" />
+            <link rel="stylesheet" href="/assets/hospil-v2/assets/css/flatpickr.min.css" />
+            <link rel="stylesheet" href="/assets/hospil-v2/assets/css/odometer.min.css" />
+            <link rel="stylesheet" href="/assets/hospil-v2/assets/css/swiper.min.css" />
+          </>
+        )}
+        {normPath === "/about-hospital/" && (
+          <link rel="stylesheet" href="/assets/css/about-hospital.css" />
+        )}
+        {normPath === "/knee-health-assessment/" && (
+          <link rel="stylesheet" href="/assets/css/knee-health-assessment.css" />
+        )}
         <CustomHeadScripts html={globals.customHeadScripts} />
         <JsonLdScripts items={headJsonLd} />
       </head>

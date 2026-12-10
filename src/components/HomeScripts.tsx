@@ -41,10 +41,20 @@ export function HomeScripts() {
       }
 
       // If window load already fired before main.js loaded, trigger jQuery load handler
-      const jq = (window as unknown as { jQuery?: (el: Window) => { trigger: (e: string) => void } }).jQuery;
-      if (jq && document.readyState === "complete") {
+      const w = window as unknown as {
+        jQuery?: (el: Window) => { trigger: (e: string) => void };
+        ScrollTrigger?: { refresh: () => void };
+      };
+      if (w.jQuery && document.readyState === "complete") {
         try {
-          jq(window).trigger("load");
+          w.jQuery(window).trigger("load");
+        } catch {
+          // ignore
+        }
+      }
+      if (w.ScrollTrigger && typeof w.ScrollTrigger.refresh === "function") {
+        try {
+          w.ScrollTrigger.refresh();
         } catch {
           // ignore
         }

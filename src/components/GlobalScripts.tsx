@@ -8,6 +8,7 @@ declare global {
   interface Window {
     kalyanTurnstileSiteKey?: string;
     kalyanRenderAllTurnstiles?: () => void;
+    kalyanInitSiteUI?: () => void;
     turnstile?: {
       render: (
         el: HTMLElement,
@@ -326,6 +327,9 @@ export function GlobalScripts({ turnstileSiteKey = "" }: GlobalScriptsProps) {
 
     if (hasTurnstile && typeof window.kalyanRenderAllTurnstiles === "function") {
       window.kalyanRenderAllTurnstiles();
+    }
+    if (typeof window.kalyanInitSiteUI === "function") {
+      window.kalyanInitSiteUI();
     }
 
     return () => {

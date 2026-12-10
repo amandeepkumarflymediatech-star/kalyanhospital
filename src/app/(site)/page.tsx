@@ -12,16 +12,6 @@ export async function generateMetadata(): Promise<Metadata> {
   return buildNextMetadata("/");
 }
 
-const HOME_STYLESHEETS = [
-  "/assets/hospil-v2/assets/css/bootstrap.min.css",
-  "/assets/hospil-v2/assets/css/style.css?v=2.5",
-  "/assets/hospil-v2/assets/css/kalyan-brand.css?v=2.5",
-  "/assets/hospil-v2/assets/css/choices.min.css",
-  "/assets/hospil-v2/assets/css/flatpickr.min.css",
-  "/assets/hospil-v2/assets/css/odometer.min.css",
-  "/assets/hospil-v2/assets/css/swiper.min.css",
-];
-
 export default async function HomePage() {
   const page = await getPageByRoute("/");
   if (!page) notFound();
@@ -31,9 +21,6 @@ export default async function HomePage() {
 
   return (
     <>
-      {HOME_STYLESHEETS.map((href) => (
-        <link key={href} rel="stylesheet" href={href} precedence="hospil" />
-      ))}
       <PageHtmlContent html={mainHtml} />
       <HomeScripts />
     </>

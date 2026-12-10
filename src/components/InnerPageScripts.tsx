@@ -9,13 +9,28 @@ interface InnerPageScriptsProps {
 }
 
 export function InnerPageScripts({
-  useTailwind = true,
+  useTailwind = false,
   extraScripts = [],
 }: InnerPageScriptsProps) {
   return (
     <>
       {useTailwind && (
-        <Script src="/assets/js/tailwind.min.js" strategy="afterInteractive" />
+        <Script
+          src="/assets/js/tailwind.min.js"
+          strategy="afterInteractive"
+          onLoad={() => {
+            const w = window as unknown as {
+              tailwind?: { config?: Record<string, unknown> };
+            };
+            if (w.tailwind) {
+              w.tailwind.config = {
+                theme: {
+                  extend: { colors: { brand: "#db261d", "brand-dark": "#b31b1b" } },
+                },
+              };
+            }
+          }}
+        />
       )}
       {extraScripts.map((src) => (
         <Script key={src} src={src} strategy="afterInteractive" />

@@ -4,6 +4,29 @@
 
 function kalyanInitSiteUI() {
     // -------------------------------------------------------------
+    // 0. Sync Active Route Highlight in Navbar
+    // -------------------------------------------------------------
+    try {
+        var currPath = window.location.pathname || '/';
+        if (currPath !== '/' && !currPath.endsWith('/')) currPath += '/';
+        document.querySelectorAll('.site-header .nav-item').forEach(function (li) {
+            li.classList.remove('active');
+        });
+        document.querySelectorAll('.site-header .nav-menu > .nav-item').forEach(function (li) {
+            var links = li.querySelectorAll('a[href]');
+            for (var i = 0; i < links.length; i++) {
+                var href = links[i].getAttribute('href') || '';
+                if (!href || href === '#' || href.startsWith('http')) continue;
+                var normHref = href !== '/' && !href.endsWith('/') ? href + '/' : href;
+                if (normHref === currPath) {
+                    li.classList.add('active');
+                    break;
+                }
+            }
+        });
+    } catch (_) {}
+
+    // -------------------------------------------------------------
     // 1. Mobile Navigation & Off-Canvas Drawer Controller
     // -------------------------------------------------------------
     const mobileToggle = document.getElementById('mobileMenuToggle');
@@ -37,7 +60,8 @@ function kalyanInitSiteUI() {
         document.body.classList.remove('mobile-nav-lock');
     }
 
-    if (mobileToggle && navContainer) {
+    if (mobileToggle && navContainer && !mobileToggle.dataset.kalyanBound) {
+        mobileToggle.dataset.kalyanBound = '1';
         mobileToggle.addEventListener('click', function (e) {
             e.stopPropagation();
             if (navContainer.classList.contains('is-open')) {
@@ -48,42 +72,47 @@ function kalyanInitSiteUI() {
         });
     }
 
-    if (mobileClose) {
+    if (mobileClose && !mobileClose.dataset.kalyanBound) {
+        mobileClose.dataset.kalyanBound = '1';
         mobileClose.addEventListener('click', function (e) {
             e.stopPropagation();
             closeMobileMenu();
         });
     }
 
-    if (mobileBackdrop) {
+    if (mobileBackdrop && !mobileBackdrop.dataset.kalyanBound) {
+        mobileBackdrop.dataset.kalyanBound = '1';
         mobileBackdrop.addEventListener('click', function () {
             closeMobileMenu();
         });
     }
 
-    // Close when clicking outside menu container
-    document.addEventListener('click', function (e) {
-        if (navContainer && navContainer.classList.contains('is-open')) {
-            if (!navContainer.contains(e.target) && (!mobileToggle || !mobileToggle.contains(e.target))) {
+    if (!document.documentElement.dataset.kalyanDocBound) {
+        document.documentElement.dataset.kalyanDocBound = '1';
+        // Close when clicking outside menu container
+        document.addEventListener('click', function (e) {
+            if (navContainer && navContainer.classList.contains('is-open')) {
+                if (!navContainer.contains(e.target) && (!mobileToggle || !mobileToggle.contains(e.target))) {
+                    closeMobileMenu();
+                }
+            }
+        });
+
+        // Close on Escape Key
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && navContainer && navContainer.classList.contains('is-open')) {
+                closeMobileMenu();
+                if (mobileToggle) mobileToggle.focus();
+            }
+        });
+
+        // Auto-close drawer if viewport resized beyond mobile breakpoint (1024px)
+        window.addEventListener('resize', function () {
+            if (window.innerWidth > 1024 && navContainer && navContainer.classList.contains('is-open')) {
                 closeMobileMenu();
             }
-        }
-    });
-
-    // Close on Escape Key
-    document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && navContainer && navContainer.classList.contains('is-open')) {
-            closeMobileMenu();
-            if (mobileToggle) mobileToggle.focus();
-        }
-    });
-
-    // Auto-close drawer if viewport resized beyond mobile breakpoint (1024px)
-    window.addEventListener('resize', function () {
-        if (window.innerWidth > 1024 && navContainer && navContainer.classList.contains('is-open')) {
-            closeMobileMenu();
-        }
-    });
+        });
+    }
 
     // -------------------------------------------------------------
     // 2. Mobile Submenu Accordions (Smooth Expand / Collapse)
@@ -131,7 +160,8 @@ function kalyanInitSiteUI() {
             }
         }
 
-        if (toggleBtn) {
+        if (toggleBtn && !toggleBtn.dataset.kalyanBound) {
+            toggleBtn.dataset.kalyanBound = '1';
             toggleBtn.addEventListener('click', function (e) {
                 e.preventDefault();
                 e.stopPropagation();
@@ -140,7 +170,8 @@ function kalyanInitSiteUI() {
         }
 
         // On mobile, if user clicks the navLink of a dropdown item with '#' (like Location)
-        if (navLink && (navLink.getAttribute('href') === '#' || navLink.getAttribute('href') === '')) {
+        if (navLink && (navLink.getAttribute('href') === '#' || navLink.getAttribute('href') === '') && !navLink.dataset.kalyanBound) {
+            navLink.dataset.kalyanBound = '1';
             navLink.addEventListener('click', function (e) {
                 if (window.innerWidth <= 1024) {
                     e.preventDefault();
@@ -154,6 +185,8 @@ function kalyanInitSiteUI() {
     // Nested dropdown toggle on mobile (e.g., About Us -> About Dr.)
     const nestedToggles = document.querySelectorAll('.nested-toggle');
     nestedToggles.forEach(function (toggle) {
+        if (toggle.dataset.kalyanBound) return;
+        toggle.dataset.kalyanBound = '1';
         toggle.addEventListener('click', function (e) {
             if (window.innerWidth <= 1024) {
                 e.preventDefault();
@@ -173,6 +206,8 @@ function kalyanInitSiteUI() {
     // Close mobile menu when a terminal navigation link is clicked
     const menuLinks = document.querySelectorAll('.site-header .dropdown-link, .site-header .nav-item:not(.has-dropdown) .nav-link');
     menuLinks.forEach(function (link) {
+        if (link.dataset.kalyanBound) return;
+        link.dataset.kalyanBound = '1';
         link.addEventListener('click', function () {
             if (window.innerWidth <= 1024 && !link.classList.contains('nested-toggle')) {
                 closeMobileMenu();
@@ -200,7 +235,8 @@ function kalyanInitSiteUI() {
             const header = card.querySelector('.kalyan-faq-header');
             const body = card.querySelector('.kalyan-faq-body');
 
-            if (header && body) {
+            if (header && body && !header.dataset.kalyanFaqBound) {
+                header.dataset.kalyanFaqBound = '1';
                 if (card.classList.contains('active')) {
                     body.style.display = 'block';
                     header.setAttribute('aria-expanded', 'true');
@@ -253,7 +289,10 @@ function kalyanInitSiteUI() {
                 }
             }
         });
+    } catch (_) {}
 }
+
+window.kalyanInitSiteUI = kalyanInitSiteUI;
 
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', kalyanInitSiteUI);

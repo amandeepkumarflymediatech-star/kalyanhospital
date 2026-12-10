@@ -1157,9 +1157,6 @@ button, input, select, textarea {
     width: 100% !important;
     position: relative !important;
     z-index: 1000 !important;
-    contain: layout style !important;
-    transform: translateZ(0) !important;
-    backface-visibility: hidden !important;
 }
 
 .site-header,
@@ -1357,6 +1354,7 @@ button, input, select, textarea {
     margin: 0 !important;
     opacity: 0 !important;
     visibility: hidden !important;
+    pointer-events: none !important;
     transform: translateY(10px) !important;
     transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s !important;
     z-index: 1002 !important;
@@ -1374,6 +1372,7 @@ button, input, select, textarea {
 .site-header .nav-item:focus-within > .dropdown-menu {
     opacity: 1 !important;
     visibility: visible !important;
+    pointer-events: auto !important;
     transform: translateY(0) !important;
 }
 
@@ -1410,6 +1409,7 @@ button, input, select, textarea {
     padding: 6px 0 !important;
     opacity: 0 !important;
     visibility: hidden !important;
+    pointer-events: none !important;
     transform: translateX(10px) !important;
     transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s !important;
     z-index: 1003 !important;
@@ -1420,6 +1420,7 @@ button, input, select, textarea {
 .site-header .dropdown-item.has-nested:focus-within > .nested-dropdown-menu {
     opacity: 1 !important;
     visibility: visible !important;
+    pointer-events: auto !important;
     transform: translateX(0) !important;
 }
 
@@ -1506,8 +1507,9 @@ button, input, select, textarea {
     .site-header .layer-1-left {
         display: flex !important;
         align-items: center !important;
-        gap: 12px !important;
-        flex-wrap: nowrap !important;
+        gap: 6px 12px !important;
+        flex-wrap: wrap !important;
+        min-width: 0 !important;
     }
     .site-header .contact-email {
         display: none !important;
@@ -1552,6 +1554,7 @@ button, input, select, textarea {
     }
     .site-header .nav-full-container,
     .site-header .nav-floating-wrapper .container {
+        display: block !important;
         padding: 0 !important;
         width: 100% !important;
         max-width: 100% !important;
@@ -1750,6 +1753,7 @@ button, input, select, textarea {
         box-shadow: 0 16px 36px rgba(0, 0, 0, 0.18) !important;
         border-top: 1px solid #e2e8f0 !important;
         max-height: calc(100vh - 100px) !important;
+        max-height: calc(100dvh - 104px) !important;
         overflow-y: auto !important;
         -webkit-overflow-scrolling: touch !important;
         transform: none !important;
@@ -1809,18 +1813,20 @@ button, input, select, textarea {
 
     /* Mobile Submenu Accordion Toggle Button */
     .site-header .mobile-submenu-toggle {
+        position: static !important;
+        flex-shrink: 0 !important;
         display: inline-flex !important;
         align-items: center !important;
         justify-content: center !important;
-        width: 44px !important;
-        height: 44px !important;
+        width: 40px !important;
+        height: 40px !important;
         background: #f1f5f9 !important;
         border: 1px solid #e2e8f0 !important;
         border-radius: 6px !important;
         color: #475569 !important;
         cursor: pointer !important;
         padding: 0 !important;
-        margin-right: 12px !important;
+        margin: 0 12px 0 4px !important;
         transition: transform 0.25s ease, background 0.2s ease, color 0.2s ease !important;
     }
     .site-header .mobile-submenu-toggle.is-active,
@@ -1839,6 +1845,7 @@ button, input, select, textarea {
         display: none !important;
         opacity: 1 !important;
         visibility: visible !important;
+        pointer-events: auto !important;
         transform: none !important;
         box-shadow: none !important;
         border: none !important;
@@ -1877,6 +1884,7 @@ button, input, select, textarea {
         display: none !important;
         opacity: 1 !important;
         visibility: visible !important;
+        pointer-events: auto !important;
         transform: none !important;
         box-shadow: none !important;
         border: none !important;

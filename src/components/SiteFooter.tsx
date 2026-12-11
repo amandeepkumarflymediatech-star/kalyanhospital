@@ -8,7 +8,19 @@ function stripOuterTag(html: string, tagName: string): string {
 }
 
 const DEVELOPER_CREDIT_HTML =
-  '<p class="footer-developer-credit" style="width:100%;text-align:center;margin-top:6px;">Designed &amp; Developed by <a href="https://flymediatech.com/" target="_blank" rel="noopener noreferrer" style="color:#ffffff;font-weight:600;text-decoration:underline;">Flymedia Technology</a></p>';
+  '<p class="footer-developer-credit">Designed &amp; Developed by <a href="https://flymediatech.com/" target="_blank" rel="noopener noreferrer">Flymedia Technology</a></p>';
+
+function cleanFooterBottomInlineStyles(html: string): string {
+  return html
+    .replace(
+      /<p\b([^>]*class="[^"]*footer-developer-credit[^"]*"[^>]*)\s+style="[^"]*"([^>]*)>/gi,
+      "<p$1$2>"
+    )
+    .replace(
+      /<p>\s*(©\s*20\d{2}\s*Kalyan Hospital\.[^<]*)<\/p>/i,
+      '<p class="footer-copyright">$1</p>'
+    );
+}
 
 function ensureFooterDeveloperCredit(html: string): string {
   if (/flymediatech\.com/i.test(html)) return html;
@@ -27,10 +39,21 @@ function ensureFooterDeveloperCredit(html: string): string {
   return `${html}\n${DEVELOPER_CREDIT_HTML}`;
 }
 
+function sanitizeFooterCopyright(html: string): string {
+  return html.replace(
+    /(©\s*20\d{2}\s*Kalyan Hospital\.\s*All rights reserved\.)\s*Div\.\s*No\.\s*3\s*Chowk,\s*Samrala\s*Road,\s*Ludhiana,\s*Punjab\.?/gi,
+    "$1"
+  );
+}
+
 export async function SiteFooter() {
   const globals = await getSiteGlobals();
-  const footerInner = ensureFooterDeveloperCredit(
-    stripOuterTag(rewriteLocalUrls(globals.footerHtml), "footer")
+  const footerInner = cleanFooterBottomInlineStyles(
+    sanitizeFooterCopyright(
+      ensureFooterDeveloperCredit(
+        stripOuterTag(rewriteLocalUrls(globals.footerHtml), "footer")
+      )
+    )
   );
   const mobileStickyInner = stripOuterTag(
     rewriteLocalUrls(globals.mobileStickyFooterHtml),

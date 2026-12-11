@@ -10,7 +10,7 @@ export default function RootNotFoundPage() {
         <meta name="robots" content="noindex, follow" />
         <link
           rel="stylesheet"
-          href="/assets/css/style.css?v=1795000806"
+          href="/assets/css/style.css?v=1795000810"
           precedence="main"
         />
       </head>

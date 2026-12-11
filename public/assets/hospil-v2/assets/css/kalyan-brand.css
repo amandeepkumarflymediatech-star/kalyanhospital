@@ -285,6 +285,34 @@
   pointer-events: none !important;
 }
 
+/* Unified Site Footer Protection on Homepage (prevents Bootstrap/hospil-v2 container & list overrides) */
+.site-footer .container {
+  width: 100% !important;
+  max-width: 1240px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: clamp(16px, 3vw, 24px) !important;
+  padding-right: clamp(16px, 3vw, 24px) !important;
+}
+
+.site-footer ul,
+.site-footer ol {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.site-footer .footer-heading {
+  margin-top: 0 !important;
+  font-family: "Open Sans", system-ui, -apple-system, sans-serif !important;
+}
+
+.site-footer .footer-bottom-inner p,
+.site-footer .footer-bottom-inner a {
+  margin: 0 !important;
+  font-size: inherit !important;
+}
+
 
 /* ==========================================================================
    Responsive Fix for Reusable Dark "Get in Touch & Book Appointment" Section

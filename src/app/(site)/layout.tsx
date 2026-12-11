@@ -153,7 +153,7 @@ export default async function SiteRootLayout({
         )}
         <link
           rel="stylesheet"
-          href="/assets/css/style.css?v=1795000806"
+          href="/assets/css/style.css?v=1795000810"
           precedence="main"
         />
         {normPath === "/" && (
@@ -175,7 +175,7 @@ export default async function SiteRootLayout({
             />
             <link
               rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/kalyan-brand.css?v=2.5"
+              href="/assets/hospil-v2/assets/css/kalyan-brand.css?v=2.6"
               precedence="brand"
             />
             <link

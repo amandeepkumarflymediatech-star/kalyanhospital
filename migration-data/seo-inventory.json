@@ -3971,19 +3971,19 @@
     "slug": "back-pain-causes-diagnosis",
     "status": 200,
     "inSitemap": true,
-    "lastmod": "2026-11-18",
+    "lastmod": "2026-12-11",
     "priority": "0.8",
-    "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-    "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
-    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, endoscopic spine surgery, robotic knee replacement, Dr Rajinder Singh",
+    "title": "Back Pain: Causes, Treatment Options | Kalyan Hospital",
+    "description": "Back pain is a common problem experienced by people of different age groups. Learn the causes, diagnostic tests, and treatment options at Kalyan Hospital, Ludhiana.",
+    "keywords": "back pain causes, back pain diagnosis, back pain treatment ludhiana, Kalyan Hospital",
     "robots": "index, follow",
-    "canonical": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
+    "canonical": "https://kalyanhospital.com/back-pain-causes-diagnosis/",
     "openGraph": {
       "locale": "en_US",
       "type": "website",
-      "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-      "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
-      "url": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
+      "title": "Back Pain: Causes, Treatment Options | Kalyan Hospital",
+      "description": "Back pain is a common problem experienced by people of different age groups. Learn the causes, diagnostic tests, and treatment options at Kalyan Hospital, Ludhiana.",
+      "url": "https://kalyanhospital.com/back-pain-causes-diagnosis/",
       "site_name": "Kalyan Hospital",
       "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
       "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
@@ -3992,8 +3992,8 @@
     },
     "twitter": {
       "card": "summary",
-      "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-      "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
+      "title": "Back Pain: Causes, Treatment Options | Kalyan Hospital",
+      "description": "Back pain is a common problem experienced by people of different age groups. Learn the causes, diagnostic tests, and treatment options at Kalyan Hospital, Ludhiana.",
       "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
     },
     "otherMeta": [
@@ -4008,101 +4008,24 @@
         "property": null,
         "httpEquiv": "X-UA-Compatible",
         "content": "ie=edge"
-      },
-      {
-        "name": "google-site-verification",
-        "property": null,
-        "httpEquiv": null,
-        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
       }
     ],
     "jsonLd": [
       {
         "@context": "https://schema.org",
         "@type": "MedicalWebPage",
-        "@id": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis#webpage",
-        "url": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis",
-        "name": "Orthopedic Services | Kalyan Hospital",
-        "description": "",
+        "@id": "https://kalyanhospital.com/back-pain-causes-diagnosis#webpage",
+        "url": "https://kalyanhospital.com/back-pain-causes-diagnosis",
+        "name": "Back Pain: Causes, Treatment Options | Kalyan Hospital",
+        "description": "Back pain is a common problem experienced by people of different age groups. Learn the causes, diagnostic tests, and treatment options at Kalyan Hospital, Ludhiana.",
         "about": {
-          "@type": "MedicalProcedure",
-          "name": "Orthopedic Surgery",
-          "procedureType": "SurgicalProcedure",
-          "howPerformed": "Robotic-assisted & Minimally Invasive Keyhole Endoscopic Surgery"
+          "@type": "MedicalCondition",
+          "name": "Back Pain"
         }
       }
     ],
     "h1": [
-      "404"
-    ]
-  },
-  "/Back-Pain-Causes-Diagnosis/": {
-    "slug": "Back-Pain-Causes-Diagnosis",
-    "status": 404,
-    "inSitemap": false,
-    "lastmod": null,
-    "priority": null,
-    "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-    "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
-    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, endoscopic spine surgery, robotic knee replacement, Dr Rajinder Singh",
-    "robots": "index, follow",
-    "canonical": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
-    "openGraph": {
-      "locale": "en_US",
-      "type": "website",
-      "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-      "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
-      "url": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
-      "site_name": "Kalyan Hospital",
-      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
-      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
-      "image:type": "image/png",
-      "image:alt": "Kalyan Hospital"
-    },
-    "twitter": {
-      "card": "summary",
-      "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-      "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
-      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
-    },
-    "otherMeta": [
-      {
-        "name": "viewport",
-        "property": null,
-        "httpEquiv": null,
-        "content": "width=device-width, initial-scale=1.0"
-      },
-      {
-        "name": null,
-        "property": null,
-        "httpEquiv": "X-UA-Compatible",
-        "content": "ie=edge"
-      },
-      {
-        "name": "google-site-verification",
-        "property": null,
-        "httpEquiv": null,
-        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
-      }
-    ],
-    "jsonLd": [
-      {
-        "@context": "https://schema.org",
-        "@type": "MedicalWebPage",
-        "@id": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis#webpage",
-        "url": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis",
-        "name": "Orthopedic Services | Kalyan Hospital",
-        "description": "",
-        "about": {
-          "@type": "MedicalProcedure",
-          "name": "Orthopedic Surgery",
-          "procedureType": "SurgicalProcedure",
-          "howPerformed": "Robotic-assisted & Minimally Invasive Keyhole Endoscopic Surgery"
-        }
-      }
-    ],
-    "h1": [
-      "404"
+      "Back Pain: Causes, Diagnosis & Treatment Options"
     ]
   },
   "/back-pain-is-a-terrible-pain-how-to-get-rid-of-it/": {
@@ -49867,6 +49790,75 @@
     ],
     "h1": [
       "Worst Sports Injuries Of All Times"
+    ]
+  },
+  "/robotic-knee-replacement-in-jalandhar/": {
+    "slug": "robotic-knee-replacement-in-jalandhar",
+    "status": 200,
+    "inSitemap": true,
+    "lastmod": "2026-12-11",
+    "priority": "0.7",
+    "title": "Robotic Knee Replacement in Jalandhar | Kalyan Hospital",
+    "description": "Contact Kalyan Hospital for robotic knee replacement in Jalandhar. Our experienced orthopedic team uses advanced robotic technology for painless knee surgery.",
+    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, robotic knee replacement in jalandhar",
+    "robots": "index, follow",
+    "canonical": "https://kalyanhospital.com/robotic-knee-replacement-in-jalandhar/",
+    "openGraph": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Robotic Knee Replacement in Jalandhar | Kalyan Hospital",
+      "description": "Contact Kalyan Hospital for robotic knee replacement in Jalandhar. Our experienced orthopedic team uses advanced robotic technology for painless knee surgery.",
+      "url": "https://kalyanhospital.com/robotic-knee-replacement-in-jalandhar/",
+      "site_name": "Kalyan Hospital",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
+      "image:type": "image/png",
+      "image:alt": "Kalyan Hospital"
+    },
+    "twitter": {
+      "card": "summary",
+      "title": "Robotic Knee Replacement in Jalandhar | Kalyan Hospital",
+      "description": "Contact Kalyan Hospital for robotic knee replacement in Jalandhar. Our experienced orthopedic team uses advanced robotic technology for painless knee surgery.",
+      "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": "X-UA-Compatible",
+        "content": "ie=edge"
+      },
+      {
+        "name": "google-site-verification",
+        "property": null,
+        "httpEquiv": null,
+        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "@id": "https://kalyanhospital.com/robotic-knee-replacement-in-jalandhar#webpage",
+        "url": "https://kalyanhospital.com/robotic-knee-replacement-in-jalandhar",
+        "name": "Robotic Knee Replacement in Jalandhar | Kalyan Hospital",
+        "description": "Contact Kalyan Hospital for robotic knee replacement in Jalandhar. Our experienced orthopedic team uses advanced robotic technology for knee surgery.",
+        "about": {
+          "@type": "MedicalProcedure",
+          "name": "Robotic Knee Replacement in Jalandhar",
+          "procedureType": "SurgicalProcedure",
+          "howPerformed": "Robotic-assisted & Minimally Invasive Keyhole Endoscopic Surgery"
+        }
+      }
+    ],
+    "h1": [
+      "Robotic Knee Replacement in Jalandhar"
     ]
   }
 }

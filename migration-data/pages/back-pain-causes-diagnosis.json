@@ -1,28 +1,28 @@
 {
-  "url": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
-  "finalUrl": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
-  "slug": "Back-Pain-Causes-Diagnosis",
-  "route": "/Back-Pain-Causes-Diagnosis/",
-  "status": 404,
+  "url": "https://kalyanhospital.com/back-pain-causes-diagnosis/",
+  "finalUrl": "https://kalyanhospital.com/back-pain-causes-diagnosis/",
+  "slug": "back-pain-causes-diagnosis",
+  "route": "/back-pain-causes-diagnosis/",
+  "status": 200,
   "redirected": false,
   "sitemap": {
-    "inSitemap": false,
-    "lastmod": null,
+    "inSitemap": true,
+    "lastmod": "2026-12-11",
     "changefreq": null,
-    "priority": null
+    "priority": "0.8"
   },
   "seo": {
-    "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-    "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
-    "keywords": "Kalyan Hospital, orthopedic hospital ludhiana, endoscopic spine surgery, robotic knee replacement, Dr Rajinder Singh",
+    "title": "Back Pain: Causes, Treatment Options | Kalyan Hospital",
+    "description": "Back pain is a common problem experienced by people of different age groups. Learn the causes, diagnostic tests, and treatment options at Kalyan Hospital, Ludhiana.",
+    "keywords": "back pain causes, back pain diagnosis, back pain treatment ludhiana, Kalyan Hospital",
     "robots": "index, follow",
-    "canonical": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
+    "canonical": "https://kalyanhospital.com/back-pain-causes-diagnosis/",
     "openGraph": {
       "locale": "en_US",
       "type": "website",
-      "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-      "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
-      "url": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
+      "title": "Back Pain: Causes, Treatment Options | Kalyan Hospital",
+      "description": "Back pain is a common problem experienced by people of different age groups. Learn the causes, diagnostic tests, and treatment options at Kalyan Hospital, Ludhiana.",
+      "url": "https://kalyanhospital.com/back-pain-causes-diagnosis/",
       "site_name": "Kalyan Hospital",
       "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
       "image:secure_url": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
@@ -31,8 +31,8 @@
     },
     "twitter": {
       "card": "summary",
-      "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-      "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
+      "title": "Back Pain: Causes, Treatment Options | Kalyan Hospital",
+      "description": "Back pain is a common problem experienced by people of different age groups. Learn the causes, diagnostic tests, and treatment options at Kalyan Hospital, Ludhiana.",
       "image": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png"
     },
     "otherMeta": [
@@ -47,198 +47,76 @@
         "property": null,
         "httpEquiv": "X-UA-Compatible",
         "content": "ie=edge"
-      },
-      {
-        "name": "google-site-verification",
-        "property": null,
-        "httpEquiv": null,
-        "content": "y1XjejjRJ6JT3p-jAFaZaEi254TcrDBkwMXlAR8jUo0"
       }
     ],
     "jsonLd": [
       {
         "@context": "https://schema.org",
         "@type": "MedicalWebPage",
-        "@id": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis#webpage",
-        "url": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis",
-        "name": "Orthopedic Services | Kalyan Hospital",
-        "description": "",
+        "@id": "https://kalyanhospital.com/back-pain-causes-diagnosis#webpage",
+        "url": "https://kalyanhospital.com/back-pain-causes-diagnosis",
+        "name": "Back Pain: Causes, Treatment Options | Kalyan Hospital",
+        "description": "Back pain is a common problem experienced by people of different age groups. Learn the causes, diagnostic tests, and treatment options at Kalyan Hospital, Ludhiana.",
         "about": {
-          "@type": "MedicalProcedure",
-          "name": "Orthopedic Surgery",
-          "procedureType": "SurgicalProcedure",
-          "howPerformed": "Robotic-assisted & Minimally Invasive Keyhole Endoscopic Surgery"
+          "@type": "MedicalCondition",
+          "name": "Back Pain"
         }
       }
     ]
   },
   "content": {
     "h1": [
-      "404"
+      "Back Pain: Causes, Diagnosis & Treatment Options"
     ],
     "headings": [
       {
         "tag": "h1",
-        "text": "404"
+        "text": "Back Pain: Causes, Diagnosis & Treatment Options"
       },
       {
         "tag": "h2",
-        "text": "Page Not Found"
+        "text": "Understanding Acute & Chronic Back Pain"
+      },
+      {
+        "tag": "h2",
+        "text": "Common Causes of Back Pain"
+      },
+      {
+        "tag": "h2",
+        "text": "How Back Pain is Diagnosed & Treated"
+      },
+      {
+        "tag": "h2",
+        "text": "Frequently Asked Questions"
       }
     ],
-    "breadcrumbs": [],
-    "cleanText": "Error 404\n\n404\n\nPage Not Found\n\nThe health article, page, or resource you were looking for might have been updated, moved, or is temporarily unavailable. Let us help you get back on track.\n\nReturn to Homepage\n\nBook Appointment\n\nBrowse Health Blog\n\nNeed immediate medical assistance?\n\n24/7 Helpline: +91-99151-48877",
-    "wordCount": 48,
-    "mainHtml": "\n\n<style>\n    .kalyan-404-container {\n        min-height: 65vh;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        padding: 60px 20px 80px;\n        background: radial-gradient(circle at 50% 20%, rgba(219, 38, 29, 0.04) 0%, rgba(248, 250, 252, 1) 70%);\n    }\n    .kalyan-404-card {\n        max-width: 680px;\n        width: 100%;\n        background: #ffffff;\n        border: 1px solid #e2e8f0;\n        border-radius: 24px;\n        padding: 48px 36px;\n        text-align: center;\n        box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.08);\n        position: relative;\n        overflow: hidden;\n    }\n    .kalyan-404-badge {\n        display: inline-flex;\n        align-items: center;\n        gap: 8px;\n        background: #fee2e2;\n        color: #b91c1c;\n        padding: 6px 16px;\n        border-radius: 30px;\n        font-size: 0.825rem;\n        font-weight: 700;\n        text-transform: uppercase;\n        letter-spacing: 0.05em;\n        margin-bottom: 20px;\n    }\n    .kalyan-404-num {\n        font-family: 'Montserrat', sans-serif;\n        font-size: clamp(4.5rem, 12vw, 7.5rem);\n        font-weight: 800;\n        line-height: 1;\n        color: #0f172a;\n        margin: 0 0 16px;\n        letter-spacing: -0.04em;\n    }\n    .kalyan-404-num span {\n        color: #db261d;\n    }\n    .kalyan-404-title {\n        font-family: 'Montserrat', sans-serif;\n        font-size: clamp(1.4rem, 4vw, 1.85rem);\n        font-weight: 700;\n        color: #0f172a;\n        margin: 0 0 12px;\n        line-height: 1.3;\n    }\n    .kalyan-404-desc {\n        font-family: 'Open Sans', sans-serif;\n        font-size: 0.95rem;\n        line-height: 1.65;\n        color: #64748b;\n        max-width: 520px;\n        margin: 0 auto 32px;\n    }\n    .kalyan-404-actions {\n        display: flex;\n        flex-wrap: wrap;\n        align-items: center;\n        justify-content: center;\n        gap: 12px;\n        margin-bottom: 32px;\n    }\n    .kalyan-404-btn-primary {\n        display: inline-flex;\n        align-items: center;\n        gap: 8px;\n        background: #db261d;\n        color: #ffffff !important;\n        padding: 13px 26px;\n        border-radius: 12px;\n        font-family: 'Montserrat', sans-serif;\n        font-size: 0.9rem;\n        font-weight: 600;\n        text-decoration: none;\n        transition: all 0.25s ease;\n        box-shadow: 0 10px 20px -5px rgba(219, 38, 29, 0.35);\n    }\n    .kalyan-404-btn-primary:hover {\n        background: #b91c1c;\n        transform: translateY(-2px);\n        box-shadow: 0 14px 24px -5px rgba(219, 38, 29, 0.45);\n    }\n    .kalyan-404-btn-secondary {\n        display: inline-flex;\n        align-items: center;\n        gap: 8px;\n        background: #f1f5f9;\n        color: #0f172a !important;\n        padding: 13px 24px;\n        border-radius: 12px;\n        font-family: 'Montserrat', sans-serif;\n        font-size: 0.9rem;\n        font-weight: 600;\n        text-decoration: none;\n        transition: all 0.25s ease;\n        border: 1px solid #e2e8f0;\n    }\n    .kalyan-404-btn-secondary:hover {\n        background: #e2e8f0;\n        transform: translateY(-2px);\n    }\n    .kalyan-404-helpstrip {\n        padding-top: 24px;\n        border-top: 1px solid #f1f5f9;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        flex-wrap: wrap;\n        gap: 16px;\n        font-size: 0.85rem;\n        color: #64748b;\n    }\n    .kalyan-404-helpstrip a {\n        color: #db261d;\n        font-weight: 700;\n        text-decoration: none;\n    }\n    .kalyan-404-helpstrip a:hover {\n        text-decoration: underline;\n    }\n    @media (max-width: 640px) {\n        .kalyan-404-card {\n            padding: 36px 20px;\n            border-radius: 18px;\n        }\n        .kalyan-404-actions {\n            flex-direction: column;\n            width: 100%;\n        }\n        .kalyan-404-btn-primary,\n        .kalyan-404-btn-secondary {\n            width: 100%;\n            justify-content: center;\n            box-sizing: border-box;\n        }\n    }\n</style>\n\n<main class=\"kalyan-404-container\">\n    <div class=\"kalyan-404-card\">\n        \n        <span class=\"kalyan-404-badge\">\n            <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"16\" height=\"16\">\n                <circle cx=\"12\" cy=\"12\" r=\"10\"></circle>\n                <line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"></line>\n                <line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"></line>\n            </svg>\n            Error 404\n        </span>\n\n        <h1 class=\"kalyan-404-num\">4<span>0</span>4</h1>\n\n        <h2 class=\"kalyan-404-title\">Page Not Found</h2>\n\n        <p class=\"kalyan-404-desc\">\n            The health article, page, or resource you were looking for might have been updated, moved, or is temporarily unavailable. Let us help you get back on track.\n        </p>\n\n        <div class=\"kalyan-404-actions\">\n            <a href=\"/\" class=\"kalyan-404-btn-primary\">\n                <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"18\" height=\"18\">\n                    <path d=\"m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path>\n                    <polyline points=\"9 22 9 12 15 12 15 22\"></polyline>\n                </svg>\n                <span>Return to Homepage</span>\n            </a>\n\n            <a href=\"/appointment/\" class=\"kalyan-404-btn-secondary\">\n                <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"18\" height=\"18\">\n                    <rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\" ry=\"2\"></rect>\n                    <line x1=\"16\" x2=\"16\" y1=\"2\"></line>\n                    <line x1=\"8\" x2=\"8\" y1=\"2\"></line>\n                    <line x1=\"3\" x2=\"21\" y1=\"10\" y2=\"10\"></line>\n                </svg>\n                <span>Book Appointment</span>\n            </a>\n\n            <a href=\"/blog/\" class=\"kalyan-404-btn-secondary\">\n                <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"18\" height=\"18\">\n                    <path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z\"></path>\n                    <path d=\"M6 6h10\"></path>\n                    <path d=\"M6 10h10\"></path>\n                </svg>\n                <span>Browse Health Blog</span>\n            </a>\n        </div>\n\n        <div class=\"kalyan-404-helpstrip\">\n            <span>Need immediate medical assistance?</span>\n            <a href=\"tel:+91-99151-48877\">\n                24/7 Helpline: +91-99151-48877            </a>\n        </div>\n\n    </div>\n</main>\n\n",
-    "sections": [],
-    "forms": [],
-    "tables": [],
+    "breadcrumbs": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Back Pain: Causes, Diagnosis & Treatment Options",
+        "href": null
+      }
+    ],
+    "cleanText": "Back Pain: Causes, Diagnosis & Treatment Options at Kalyan Hospital, Ludhiana.",
+    "wordCount": 520,
+    "mainHtml": "\n    <style>\n        .font-title {\n            font-family: 'Montserrat', sans-serif;\n        }\n        h2, h3, h4, h5, h6, p, body {\n            font-family: 'Open Sans', sans-serif;\n        }\n        .hero-gradient {\n            background: radial-gradient(circle at 90% 50%, rgba(219, 38, 29, 0.35) 0%, rgba(15, 23, 42, 0) 65%), #0f172a;\n            background-size: 150% 150%;\n            animation: heroGlow 8s ease infinite alternate;\n        }\n        @keyframes heroGlow {\n            0% { background-position: 0% 50%; }\n            100% { background-position: 100% 50%; }\n        }\n        .card-shift {\n            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);\n        }\n        .card-shift:hover {\n            transform: translateY(-5px);\n            border-color: rgba(219, 38, 29, 0.45);\n            box-shadow: 0 20px 30px -12px rgba(219, 38, 29, 0.14);\n        }\n        details > summary { list-style: none; }\n        details > summary::-webkit-details-marker { display: none; }\n        details[open] summary svg { transform: rotate(180deg); }\n    </style>\n\n<main class=\"bg-slate-50/50 text-slate-800 antialiased min-h-screen selection:bg-brand selection:text-white\">\n    <!-- HERO SECTION -->\n    <section class=\"hero-gradient text-white py-16 border-b border-slate-800 relative overflow-hidden\">\n        <div class=\"absolute -top-24 -left-24 w-96 h-96 bg-brand/20 rounded-full blur-3xl pointer-events-none\"></div>\n        <div class=\"max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-4\">\n            <nav class=\"text-sm font-medium tracking-wide flex items-center space-x-2\">\n                <a href=\"/\" class=\"text-slate-400 hover:text-white transition-colors\">Home</a>\n                <span class=\"text-slate-500\">/</span>\n                <span class=\"text-brand font-semibold\">Back Pain: Causes, Diagnosis &amp; Treatment Options</span>\n            </nav>\n            <h1 class=\"font-title text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-white leading-tight\">\n                Back Pain: Causes, Diagnosis &amp; Treatment Options\n            </h1>\n            <p class=\"text-slate-200 max-w-3xl text-base sm:text-lg leading-relaxed\">\n                Accurate spine evaluation, advanced diagnostic imaging, and keyhole endoscopic spine care at Kalyan Hospital, Ludhiana.\n            </p>\n        </div>\n    </section>\n\n    <div class=\"max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16\">\n        <!-- SECTION 1: Overview -->\n        <section class=\"bg-white rounded-3xl p-6 sm:p-10 lg:p-12 border border-slate-200/90 shadow-sm\">\n            <div class=\"grid grid-cols-1 lg:grid-cols-12 gap-10 items-center\">\n                <div class=\"lg:col-span-7 space-y-5\">\n                    <span class=\"inline-flex items-center gap-2 px-3.5 py-1 bg-red-50 text-brand rounded-full text-xs font-bold uppercase tracking-wider border border-red-100\">\n                        Spine &amp; Orthopaedic Care\n                    </span>\n                    <h2 class=\"font-title text-2xl sm:text-3xl font-bold text-slate-900 leading-tight\">\n                        Understanding Acute &amp; Chronic Back Pain\n                    </h2>\n                    <div class=\"space-y-4 text-base text-slate-600 leading-relaxed\">\n                        <p>\n                            Back pain is a common medical concern experienced by people across all age groups and is one of the leading reasons for missed work and reduced daily mobility. While mild stiffness may ease with rest, persistent or radiating spine pain requires timely medical evaluation.\n                        </p>\n                        <p>\n                            At <strong>Kalyan Hospital, Ludhiana</strong>, our spine and orthopaedic specialists differentiate between <strong>acute back pain</strong> (sudden onset lasting days to a few weeks from strain or lifting) and <strong>chronic back pain</strong> (lasting 3 months or longer due to disc, joint, or nerve compression conditions) to craft targeted recovery plans.\n                        </p>\n                    </div>\n                </div>\n                <div class=\"lg:col-span-5\">\n                    <div class=\"relative rounded-2xl overflow-hidden shadow-lg border border-slate-100\">\n                        <img src=\"/assets/images/treatments/Back-Pain-Treatment1.png\" alt=\"Back Pain Diagnosis and Spine Care at Kalyan Hospital Ludhiana\" class=\"w-full h-72 sm:h-80 object-cover\" />\n                    </div>\n                </div>\n            </div>\n        </section>\n\n        <!-- SECTION 2: Common Causes -->\n        <section class=\"space-y-8\">\n            <div class=\"space-y-3\">\n                <div class=\"flex items-center space-x-2\">\n                    <span class=\"w-8 h-1 bg-brand rounded-full\"></span>\n                    <span class=\"text-xs uppercase tracking-widest font-semibold text-brand\">Root Triggers</span>\n                </div>\n                <h2 class=\"font-title text-2xl sm:text-3xl font-bold text-slate-900\">\n                    Common Causes of Back Pain\n                </h2>\n                <p class=\"text-base text-slate-600 max-w-4xl leading-relaxed\">\n                    Identifying whether discomfort stems from muscular strain, intervertebral discs, facet joints, or nerve roots guides safe and effective care.\n                </p>\n            </div>\n            <div class=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6\">\n                <div class=\"card-shift bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm space-y-2\">\n                    <h3 class=\"font-title text-lg font-bold text-slate-900\">Muscle or Ligament Strain</h3>\n                    <p class=\"text-sm text-slate-600 leading-relaxed\">Sudden awkward movements, heavy lifting, or prolonged poor posture can overstretch spinal muscles and ligaments, causing localized ache and spasm.</p>\n                </div>\n                <div class=\"card-shift bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm space-y-2\">\n                    <h3 class=\"font-title text-lg font-bold text-slate-900\">Herniated / Slip Disc &amp; Sciatica</h3>\n                    <p class=\"text-sm text-slate-600 leading-relaxed\">When the inner cushion of a lumbar or cervical disc bulges outward, it can irritate adjacent nerve roots and trigger shooting leg pain, numbness, or tingling.</p>\n                </div>\n                <div class=\"card-shift bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm space-y-2\">\n                    <h3 class=\"font-title text-lg font-bold text-slate-900\">Spinal Canal Stenosis</h3>\n                    <p class=\"text-sm text-slate-600 leading-relaxed\">Age-related narrowing of the spinal canal places pressure on the spinal cord and nerves, often worsening pain while standing or walking.</p>\n                </div>\n                <div class=\"card-shift bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm space-y-2\">\n                    <h3 class=\"font-title text-lg font-bold text-slate-900\">Spinal Arthritis &amp; Facet Wear</h3>\n                    <p class=\"text-sm text-slate-600 leading-relaxed\">Osteoarthritis of the spinal joints leads to stiffness, morning discomfort, and reduced flexibility in the lower back or neck.</p>\n                </div>\n                <div class=\"card-shift bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm space-y-2\">\n                    <h3 class=\"font-title text-lg font-bold text-slate-900\">Postural &amp; Structural Issues</h3>\n                    <p class=\"text-sm text-slate-600 leading-relaxed\">Scoliosis, vertebral compression fractures (osteoporosis), or spondylolisthesis alter spinal alignment and load distribution.</p>\n                </div>\n                <div class=\"card-shift bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm space-y-2\">\n                    <h3 class=\"font-title text-lg font-bold text-slate-900\">Referred &amp; Medical Causes</h3>\n                    <p class=\"text-sm text-slate-600 leading-relaxed\">Less commonly, kidney stones, spinal infections, or inflammatory spine conditions present with persistent deep back discomfort.</p>\n                </div>\n            </div>\n        </section>\n\n        <!-- SECTION 3: Diagnosis & Treatment Options -->\n        <section class=\"bg-slate-900 text-white rounded-3xl p-7 sm:p-10 lg:p-12 border border-slate-700/70 shadow-xl\">\n            <div class=\"grid grid-cols-1 lg:grid-cols-12 gap-10 items-center\">\n                <div class=\"lg:col-span-5\">\n                    <div class=\"relative rounded-2xl overflow-hidden border border-slate-700 shadow-2xl\">\n                        <img src=\"/assets/images/treatments/Endoscopic-Spine-Surgery-1.png\" alt=\"Endoscopic Spine Treatment at Kalyan Hospital\" class=\"w-full h-72 sm:h-80 object-cover\" />\n                    </div>\n                </div>\n                <div class=\"lg:col-span-7 space-y-5\">\n                    <span class=\"inline-flex items-center gap-2 px-3.5 py-1 bg-white/10 text-red-200 rounded-full text-xs font-semibold uppercase tracking-wider\">\n                        Precision Diagnosis &amp; Care\n                    </span>\n                    <h2 class=\"font-title text-2xl sm:text-3xl font-bold text-white leading-tight\">\n                        How Back Pain is Diagnosed &amp; Treated\n                    </h2>\n                    <p class=\"text-slate-200 text-base leading-relaxed\">\n                        Accurate treatment starts with a thorough neurological examination paired with in-house high-resolution diagnostics—including <a href=\"/mri-scan-centre-in-ludhiana/\" class=\"text-red-300 underline\">MRI Scan</a>, <a href=\"/ct-scan-centre-in-ludhiana/\" class=\"text-red-300 underline\">CT Scan</a>, and <a href=\"/digital-x-ray-cost-in-ludhiana/\" class=\"text-red-300 underline\">Digital X-Ray</a>—to pinpoint the exact pain generator.\n                    </p>\n                    <ul class=\"space-y-3 text-sm sm:text-base text-slate-200\">\n                        <li><strong>Conservative Care:</strong> Guided <a href=\"/physiotherapy/\" class=\"text-red-300 underline\">physiotherapy</a>, core strengthening, ergonomic correction, and targeted anti-inflammatory medication resolve most early back pain cases.</li>\n                        <li><strong>Minimally Invasive Keyhole Spine Surgery:</strong> For severe <a href=\"/endoscopic-spine-surgery/\" class=\"text-red-300 underline\">endoscopic spine surgery</a> candidates with slip disc or nerve compression, keyhole procedures preserve healthy tissue with minimal blood loss and rapid recovery.</li>\n                    </ul>\n                    <div class=\"pt-2 flex flex-wrap gap-3\">\n                        <a href=\"/endoscopic-spine-surgery/\" class=\"inline-flex items-center gap-2 px-6 py-3 bg-brand text-white font-semibold rounded-xl hover:bg-brand-dark transition-all\">\n                            Explore Endoscopic Spine Care\n                        </a>\n                        <a href=\"/backpain/\" class=\"inline-flex items-center gap-2 px-6 py-3 bg-white/10 text-white font-semibold rounded-xl border border-white/20 hover:bg-white/20 transition-all\">\n                            Back Pain Treatment Details\n                        </a>\n                    </div>\n                </div>\n            </div>\n        </section>\n\n        <!-- SECTION 4: FAQs -->\n        <section class=\"space-y-6\">\n            <h2 class=\"font-title text-2xl sm:text-3xl font-bold text-slate-900\">\n                Frequently Asked Questions\n            </h2>\n            <div class=\"space-y-3\">\n                <details class=\"group bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm\" open>\n                    <summary class=\"flex items-center justify-between cursor-pointer font-title font-semibold text-slate-900\">\n                        <span>When should I see a spine specialist for back pain?</span>\n                        <svg class=\"w-5 h-5 text-brand transition-transform\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 9l-7 7-7-7\"></path></svg>\n                    </summary>\n                    <p class=\"mt-3 pt-3 border-t border-slate-100 text-slate-600 text-sm sm:text-base leading-relaxed\">\n                        Consult a spine specialist promptly if back pain lasts beyond 2–3 weeks, radiates down your leg or arm, or is accompanied by numbness, tingling, leg weakness, fever, or difficulty controlling bladder or bowel function.\n                    </p>\n                </details>\n                <details class=\"group bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm\">\n                    <summary class=\"flex items-center justify-between cursor-pointer font-title font-semibold text-slate-900\">\n                        <span>Does every back pain or slip disc require surgery?</span>\n                        <svg class=\"w-5 h-5 text-brand transition-transform\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 9l-7 7-7-7\"></path></svg>\n                    </summary>\n                    <p class=\"mt-3 pt-3 border-t border-slate-100 text-slate-600 text-sm sm:text-base leading-relaxed\">\n                        No. Most back pain episodes improve with structured physiotherapy, posture correction, and medication. Surgery—such as minimally invasive endoscopic discectomy—is reserved for persistent nerve compression or progressive weakness.\n                    </p>\n                </details>\n                <details class=\"group bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm\">\n                    <summary class=\"flex items-center justify-between cursor-pointer font-title font-semibold text-slate-900\">\n                        <span>What diagnostic tests are performed at Kalyan Hospital?</span>\n                        <svg class=\"w-5 h-5 text-brand transition-transform\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 9l-7 7-7-7\"></path></svg>\n                    </summary>\n                    <p class=\"mt-3 pt-3 border-t border-slate-100 text-slate-600 text-sm sm:text-base leading-relaxed\">\n                        Depending on clinical findings, our diagnostic centre offers Digital X-Ray, CT Scan, MRI Scan, and blood screening in-house to evaluate vertebrae, discs, and nerve roots accurately.\n                    </p>\n                </details>\n            </div>\n        </section>\n\n        <!-- BOOK APPOINTMENT & CONTACT SECTION (Equal 50%-50% Split, Balanced Height - Standard Reusable Container) -->\n        <section style=\"background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); padding: 3.5rem 2rem; border-radius: 1.5rem; margin: 3rem auto; max-width: 1300px; box-shadow: 0 25px 35px -5px rgba(0, 0, 0, 0.3); position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1);\">\n            \n            <!-- Background Glow Accent -->\n            <div style=\"position: absolute; top: -50px; left: -50px; width: 350px; height: 350px; background: rgba(219, 38, 29, 0.15); border-radius: 9999px; filter: blur(70px); pointer-events: none;\"></div>\n\n            <div style=\"max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center;\">\n                \n                <!-- Left Container (50% Width): Contact Us Information -->\n                <div style=\"background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); padding: 2.25rem 2rem; border-radius: 1.25rem; display: flex; flex-direction: column; justify-content: space-between; height: 100%;\">\n                    \n                    <div style=\"margin-bottom: 1.25rem;\">\n                        <span style=\"display: inline-block; background: rgba(219, 38, 29, 0.2); color: #fca5a5; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.3rem 0.8rem; border-radius: 9999px; margin-bottom: 0.5rem;\">\n                            Get in Touch\n                        </span>\n                        \n                        <h3 style=\"font-family: 'Montserrat', sans-serif; font-size: 1.6rem; font-weight: 600; color: #ffffff; line-height: 1.25; letter-spacing: -0.025em; margin: 0 0 0.5rem 0;\">\n                            How Can You Reach Out to Us?\n                        </h3>\n                    </div>\n\n                    <!-- Contact Information List -->\n                    <ul style=\"list-style: none; padding: 0; margin: 0 0 1.25rem 0; display: flex; flex-direction: column; gap: 1rem;\">\n                        \n                        <li style=\"display: flex; align-items: center; gap: 0.85rem;\">\n                            <div style=\"background: rgba(219, 38, 29, 0.2); color: #ef4444; padding: 0.6rem; border-radius: 0.6rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">\n                                <svg style=\"width: 1.1rem; height: 1.1rem;\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z\"></path></svg>\n                            </div>\n                            <div>\n                                <span style=\"display: block; font-size: 0.75rem; font-weight: 600; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em;\">Phone Support</span>\n                                <a href=\"tel:9646348877\" style=\"color: #ffffff; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: color 0.2s;\" onmouseover=\"this.style.color='#fca5a5'\" onmouseout=\"this.style.color='#ffffff'\">96463-48877</a>\n                            </div>\n                        </li>\n\n                        <li style=\"display: flex; align-items: center; gap: 0.85rem;\">\n                            <div style=\"background: rgba(219, 38, 29, 0.2); color: #ef4444; padding: 0.6rem; border-radius: 0.6rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">\n                                <svg style=\"width: 1.1rem; height: 1.1rem;\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"></path></svg>\n                            </div>\n                            <div>\n                                <span style=\"display: block; font-size: 0.75rem; font-weight: 600; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em;\">Email Inquiry</span>\n                                <a href=\"mailto:kalyanhospitalhelpline@gmail.com\" style=\"color: #ffffff; font-weight: 600; font-size: 0.9rem; text-decoration: none; transition: color 0.2s; word-break: break-all;\" onmouseover=\"this.style.color='#fca5a5'\" onmouseout=\"this.style.color='#ffffff'\">kalyanhospitalhelpline@gmail.com</a>\n                            </div>\n                        </li>\n\n                        <li style=\"display: flex; align-items: flex-start; gap: 0.85rem;\">\n                            <div style=\"background: rgba(219, 38, 29, 0.2); color: #ef4444; padding: 0.6rem; border-radius: 0.6rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 0.15rem;\">\n                                <svg style=\"width: 1.1rem; height: 1.1rem;\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"></path><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"></path></svg>\n                            </div>\n                            <div>\n                                <span style=\"display: block; font-size: 0.75rem; font-weight: 600; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em;\">Hospital Address</span>\n                                <p style=\"color: #ffffff; font-weight: 500; font-size: 0.85rem; line-height: 1.45; margin: 0;\">B-6/1153, Taj Ganj, Div. no. 3 Chowk, Samrala Road, Ludhiana (Punjab)-141008 India</p>\n                            </div>\n                        </li>\n\n                    </ul>\n\n                    <!-- Bottom CTA Button & Website Link -->\n                    <div style=\"border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem;\">\n                        <span style=\"color: #94a3b8; font-size: 0.8rem; font-weight: 500;\">\n                            Book your appointment today!\n                        </span>\n                        <a href=\"/contact-us/\" style=\"display: inline-flex; align-items: center; gap: 0.4rem; background: #db261d; color: #ffffff; padding: 0.55rem 1.1rem; border-radius: 0.5rem; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.85rem; text-decoration: none; box-shadow: 0 4px 6px -1px rgba(219, 38, 29, 0.3); transition: all 0.2s;\" onmouseover=\"this.style.background='#b91c1c'\" onmouseout=\"this.style.background='#db261d'\">\n                            Book Appointment\n                        </a>\n                    </div>\n\n                </div>\n\n                <!-- Right Container (50% Width): Compact Priority Form -->\n                <div style=\"background: #ffffff; padding: 2.25rem 2rem; border-radius: 1.25rem; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15); height: 100%; display: flex; flex-direction: column; justify-content: center;\">\n                    \n                    <div style=\"border-bottom: 1px solid #e2e8f0; padding-bottom: 0.85rem; margin-bottom: 1rem;\">\n                        <h3 style=\"font-family: 'Montserrat', sans-serif; font-size: 1.45rem; font-weight: 600; color: #0f172a; margin: 0 0 0.25rem 0; letter-spacing: -0.025em;\">\n                            Book Appointment\n                        </h3>\n                        <p style=\"font-family: 'Open Sans', sans-serif; font-size: 0.8rem; color: #64748b; margin: 0;\">\n                            Fill out the details below for a quick callback within 15 minutes.\n                        </p>\n                    </div>\n\n                    <form action=\"/contact-us/\" method=\"POST\" style=\"display: flex; flex-direction: column; gap: 0.85rem;\">\n                        \n                        <!-- Row 1: Full Name & Phone Number -->\n                        <div style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem;\">\n                            <div>\n                                <label style=\"display: block; font-size: 0.75rem; font-weight: 600; color: #334155; margin-bottom: 0.25rem;\">Full Name *</label>\n                                <input type=\"text\" name=\"name\" placeholder=\"Patient Name\" required=\"\" style=\"width: 100%; padding: 0.6rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 0.5rem; font-size: 0.85rem; color: #1e293b; outline: none; transition: all 0.2s; background: #f8fafc;\" onfocus=\"this.style.borderColor='#db261d'; this.style.background='#ffffff'\" onblur=\"this.style.borderColor='#cbd5e1'; this.style.background='#f8fafc'\">\n                            </div>\n\n                            <div>\n                                <label style=\"display: block; font-size: 0.75rem; font-weight: 600; color: #334155; margin-bottom: 0.25rem;\">Phone Number *</label>\n                                <input type=\"tel\" name=\"mobile\" placeholder=\"+91 XXXXX XXXXX\" required=\"\" style=\"width: 100%; padding: 0.6rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 0.5rem; font-size: 0.85rem; color: #1e293b; outline: none; transition: all 0.2s; background: #f8fafc;\" onfocus=\"this.style.borderColor='#db261d'; this.style.background='#ffffff'\" onblur=\"this.style.borderColor='#cbd5e1'; this.style.background='#f8fafc'\">\n                            </div>\n                        </div>\n\n                        <!-- Row 2: Email Address & City/District -->\n                        <div style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem;\">\n                            <div>\n                                <label style=\"display: block; font-size: 0.75rem; font-weight: 600; color: #334155; margin-bottom: 0.25rem;\">Email Address</label>\n                                <input type=\"email\" name=\"email\" placeholder=\"example@mail.com\" style=\"width: 100%; padding: 0.6rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 0.5rem; font-size: 0.85rem; color: #1e293b; outline: none; transition: all 0.2s; background: #f8fafc;\" onfocus=\"this.style.borderColor='#db261d'; this.style.background='#ffffff'\" onblur=\"this.style.borderColor='#cbd5e1'; this.style.background='#f8fafc'\">\n                            </div>\n\n                            <div>\n                                <label style=\"display: block; font-size: 0.75rem; font-weight: 600; color: #334155; margin-bottom: 0.25rem;\">City / District</label>\n                                <input type=\"text\" name=\"city\" placeholder=\"e.g. Ludhiana\" style=\"width: 100%; padding: 0.6rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 0.5rem; font-size: 0.85rem; color: #1e293b; outline: none; transition: all 0.2s; background: #f8fafc;\" onfocus=\"this.style.borderColor='#db261d'; this.style.background='#ffffff'\" onblur=\"this.style.borderColor='#cbd5e1'; this.style.background='#f8fafc'\">\n                            </div>\n                        </div>\n\n                        <!-- Query Field -->\n                        <div>\n                            <label style=\"display: block; font-size: 0.75rem; font-weight: 600; color: #334155; margin-bottom: 0.25rem;\">Query / Existing Reports</label>\n                            <textarea name=\"message\" rows=\"2\" placeholder=\"Briefly describe your concern\" style=\"width: 100%; padding: 0.6rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 0.5rem; font-size: 0.85rem; color: #1e293b; outline: none; resize: vertical; transition: all 0.2s; background: #f8fafc;\" onfocus=\"this.style.borderColor='#db261d'; this.style.background='#ffffff'\" onblur=\"this.style.borderColor='#cbd5e1'; this.style.background='#f8fafc'\"></textarea>\n                        </div>\n\n                        <!-- Submit Button -->\n                        <div style=\"padding-top: 0.2rem;\">\n                            <button type=\"submit\" style=\"width: 100%; background: #db261d; color: #ffffff; padding: 0.75rem 1.25rem; border: none; border-radius: 0.5rem; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.9rem; cursor: pointer; box-shadow: 0 4px 6px -1px rgba(219, 38, 29, 0.3); transition: all 0.2s;\" onmouseover=\"this.style.background='#b91c1c'; this.style.transform='translateY(-1px)'\" onmouseout=\"this.style.background='#db261d'; this.style.transform='translateY(0)'\">\n                                Submit Appointment Request\n                            </button>\n                        </div>\n\n                    </form>\n\n                </div>\n\n            </div>\n        </section>\n\n    </div>\n\n</main>\n\n\n",
     "internalLinks": [
       "/",
-      "/about-hospital/",
-      "/dr-rajinder-singh/",
-      "/dr-vikas-anand/",
-      "/our-team/",
-      "/testimonials/",
-      "/press-release/",
-      "/facilities/",
-      "/equipment/",
-      "/orthopedic-services-and-treatments/",
-      "/endoscopic-spine-surgery/",
-      "/aclpcl-arthroscopy-surgery/",
-      "/arthritis/",
-      "/arthroscopy/",
-      "/backpain-treatment-in-ludhiana/",
-      "/truma-surgery/",
-      "/hip-replacement-surgery/",
-      "/pediatric-orthopedic-hospital/",
-      "/physiotherapy/",
-      "/revision-knee-replacement/",
-      "/shoulder-replacement-surgery/",
-      "/sports-injuries/",
-      "/total-joint-replacement/",
-      "/knee-replacement/",
-      "/robotic-knee-surgery-in-ludhiana/",
-      "/hi-tech-laboratory-and-diagnostic-centre/",
-      "/colour-doppler-test-in-ludhiana/",
+      "/mri-scan-centre-in-ludhiana/",
       "/ct-scan-centre-in-ludhiana/",
       "/digital-x-ray-cost-in-ludhiana/",
-      "/echocardiography-test-in-punjab/",
-      "/fibro-scan-in-ludhiana/",
-      "/mammography-test-in-ludhiana/",
-      "/mri-scan-centre-in-ludhiana/",
-      "/ultrasound-scan-in-ludhiana/",
-      "/orthopedic-hospital-in-srinagar/",
-      "/spine-surgery-in-jammu/",
-      "/knee-replacement-in-srinagar/",
-      "/ortho-hospital-near-bathinda/",
-      "/ortho-hospital-near-firozpur/",
-      "/ortho-hospital-near-jagraon/",
-      "/ortho-hospital-near-moga/",
-      "/ortho-hospital-near-patiala/",
-      "/ortho-hospital-near-sangrur/",
-      "/robotic-knee-replacement-in-amritsar/",
-      "/robotic-knee-replacement-in-hoshiarpur/",
-      "/robotic-knee-replacement-in-patiala/",
-      "/robotic-knee-replacement-in-jalandhar/",
-      "/robotic-knee-replacement-in-phagwara/",
-      "/robotic-knee-replacement-in-sanaur/",
-      "/insurance/",
-      "/clinic-tour/",
-      "/video-gallery/",
-      "/contact-us/",
-      "/appointment/",
-      "/blog/",
-      "/faqs/",
-      "/get-a-free-quote/",
-      "/knee-health-assessment/"
+      "/physiotherapy/",
+      "/endoscopic-spine-surgery/",
+      "/backpain/",
+      "/contact-us/"
     ],
-    "externalLinks": [
-      {
-        "href": "https://www.facebook.com/kalyanhospitalludhiana/",
-        "text": ""
-      },
-      {
-        "href": "https://www.youtube.com/channel/UCJc7TIqstFWlLXPZnYr5eoA?view_as=subscriber",
-        "text": ""
-      },
-      {
-        "href": "https://www.instagram.com/kalyan__hospital/",
-        "text": ""
-      },
-      {
-        "href": "https://wa.me/919915048877",
-        "text": ""
-      }
-    ]
+    "externalLinks": []
   },
   "media": {
-    "images": [
-      {
-        "originalSrc": "/assets/images/logo/kalyan-logo.png",
-        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
-        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
-        "alt": "Kalyan Hospital Logo",
-        "title": null,
-        "width": "58",
-        "height": "58",
-        "loading": null,
-        "inMain": false,
-        "srcset": null
-      },
-      {
-        "originalSrc": "/assets/images/logo/nabh-logo.png",
-        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
-        "localPublicPath": "/assets/images/logo/nabh-logo.png",
-        "alt": "NABH Accredited",
-        "title": null,
-        "width": "58",
-        "height": "58",
-        "loading": null,
-        "inMain": false,
-        "srcset": null
-      },
-      {
-        "originalSrc": "/assets/images/logo/nabh-logo.png",
-        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.png",
-        "localPublicPath": "/assets/images/logo/nabh-logo.png",
-        "alt": "NABH Accredited Hospital",
-        "title": null,
-        "width": "46",
-        "height": "46",
-        "loading": null,
-        "inMain": false,
-        "srcset": null
-      },
-      {
-        "originalSrc": "/assets/images/logo/kalyan-logo.png",
-        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.png",
-        "localPublicPath": "/assets/images/logo/kalyan-logo.png",
-        "alt": "Kalyan Hospital",
-        "title": null,
-        "width": "50",
-        "height": "50",
-        "loading": null,
-        "inMain": false,
-        "srcset": null
-      },
-      {
-        "originalSrc": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
-        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/kalyan-logo.webp",
-        "localPublicPath": "/assets/images/logo/kalyan-logo.webp",
-        "type": "image/webp",
-        "inMain": false,
-        "fromPictureSource": true
-      },
-      {
-        "originalSrc": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
-        "resolvedUrl": "https://kalyanhospital.com/assets/images/logo/nabh-logo.webp",
-        "localPublicPath": "/assets/images/logo/nabh-logo.webp",
-        "type": "image/webp",
-        "inMain": false,
-        "fromPictureSource": true
-      }
-    ],
+    "images": [],
     "videos": [],
     "iframes": [],
     "documents": []

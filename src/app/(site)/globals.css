@@ -1,3 +1,111 @@
+/* Critical Header & Anti-FOUC Layout Baseline (bundled synchronously into Next CSS) */
+.site-header {
+  width: 100%;
+  position: relative;
+  z-index: 1000;
+  background: #ffffff;
+}
+.site-header ul,
+.site-header ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.site-header a {
+  text-decoration: none;
+}
+.site-header svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+.site-header .contact-icon,
+.site-header .social-icon-link svg {
+  width: 16px;
+  height: 16px;
+}
+.site-header .pill-icon {
+  width: 24px;
+  height: 24px;
+  color: #ffffff;
+}
+.site-header .dropdown-chevron,
+.site-header .mobile-submenu-toggle svg {
+  width: 14px;
+  height: 14px;
+}
+.site-header .nested-chevron {
+  width: 12px;
+  height: 12px;
+}
+.site-header .header-layer-1 {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 7px 0;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+}
+.site-header .header-layer-2 {
+  background: #b31b1b;
+  color: #ffffff;
+  padding: 14px 0;
+  min-height: 86px;
+  display: flex;
+  align-items: center;
+}
+.site-header .brand-logo-img,
+.site-header .nabh-logo-img {
+  height: 58px;
+  width: 58px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.site-header .nav-floating-wrapper {
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  min-height: 52px;
+}
+.site-header .nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.site-header .dropdown-menu,
+.site-header .nested-dropdown-menu {
+  position: absolute;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.site-header .mobile-menu-toggle .hamburger-icon-close {
+  display: none;
+}
+@media (min-width: 1025px) {
+  .mobile-menu-backdrop,
+  .mobile-nav-header,
+  .mobile-submenu-toggle,
+  .nav-item-appointment-cta {
+    display: none !important;
+  }
+}
+@media (min-width: 769px) {
+  .mobile-sticky-footer {
+    display: none !important;
+  }
+}
+@media (max-width: 1024px) {
+  .site-header .header-layer-2,
+  .site-header .contact-email {
+    display: none !important;
+  }
+  .site-header .nav-menu-container:not(.is-open) {
+    display: none !important;
+  }
+}
+
 /* Global layout fixes and mobile responsive overrides migrated from site <head> */
 
 @media (max-width: 991px) {

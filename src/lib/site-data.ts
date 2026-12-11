@@ -677,7 +677,7 @@ export function rewriteLocalUrls(html: string): string {
  */
 export function sanitizeMigratedMainHtml(html: string): string {
   if (!html) return "";
-  let out = html;
+  let out = html.replace(/\/Back-Pain-Causes-Diagnosis\b/g, "/back-pain-causes-diagnosis");
 
   // 1. Strip any accidental duplicate footer / sticky-left / mobile-sticky block embedded inside mainHtml
   const dupFooterIdx = out.search(
@@ -717,6 +717,14 @@ export function sanitizeMigratedMainHtml(html: string): string {
     /(<div class="card-3d-tilt relative rounded-3xl overflow-hidden shadow-xl border border-slate-200 bg-slate-950 group">)\s*(<div class="absolute bottom-3 left-6 text-white)/i,
     '$1\n    <img src="/assets/images/hero-award-proud-moment.png" alt="Dr. Rajinder Singh Honoured at Zee TV Health Conclave" class="w-full max-h-[420px] object-contain mx-auto py-4" />\n    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none"></div>\n    $2'
   );
+
+  // 5. Avoid invalid <main> nested inside <main class="site-main"> and balance extra <main> opens
+  const mainOpens = (out.match(/<main\b/gi) || []).length;
+  const mainCloses = (out.match(/<\/main>/gi) || []).length;
+  out = out.replace(/<(\/?)main\b/gi, "<$1div");
+  if (mainOpens > mainCloses) {
+    out += "</div>".repeat(mainOpens - mainCloses);
+  }
 
   return out;
 }

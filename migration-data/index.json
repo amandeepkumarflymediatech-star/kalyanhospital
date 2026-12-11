@@ -1094,12 +1094,12 @@
       "finalUrl": "https://kalyanhospital.com/back-pain-causes-diagnosis/",
       "status": 200,
       "inSitemap": true,
-      "lastmod": "2026-11-18",
+      "lastmod": "2026-12-11",
       "priority": "0.8",
       "title": "Back Pain: Causes, Treatment Options | Kalyan Hospital",
-      "description": "Back pain is a common problem, which is experienced by people of different age groups. In other words, this is a common issue due to which people experience absence from work and undergo medical treatment.",
+      "description": "Back pain is a common problem experienced by people of different age groups. Learn the causes, diagnostic tests, and treatment options at Kalyan Hospital, Ludhiana.",
       "canonical": "https://kalyanhospital.com/back-pain-causes-diagnosis/",
-      "h1": "Back Pain: Causes Treatment Options",
+      "h1": "Back Pain: Causes, Diagnosis & Treatment Options",
       "jsonLdTypes": [
         "MedicalWebPage"
       ],
@@ -1110,30 +1110,6 @@
       "documentCount": 0,
       "dataFile": "pages/back-pain-causes-diagnosis.json",
       "rawHtmlFile": "raw-html/back-pain-causes-diagnosis.html"
-    },
-    {
-      "slug": "Back-Pain-Causes-Diagnosis",
-      "route": "/Back-Pain-Causes-Diagnosis/",
-      "url": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
-      "finalUrl": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
-      "status": 404,
-      "inSitemap": false,
-      "lastmod": null,
-      "priority": null,
-      "title": "404 - Page Not Found | Kalyan Hospital Ludhiana",
-      "description": "The requested medical page could not be found. Return to Kalyan Hospital homepage or call our 24/7 helpline at +91-99150-48877.",
-      "canonical": "https://kalyanhospital.com/Back-Pain-Causes-Diagnosis/",
-      "h1": "404",
-      "jsonLdTypes": [
-        "MedicalWebPage"
-      ],
-      "wordCount": 48,
-      "imageCount": 6,
-      "videoCount": 0,
-      "iframeCount": 0,
-      "documentCount": 0,
-      "dataFile": "pages/Back-Pain-Causes-Diagnosis.json",
-      "rawHtmlFile": "raw-html/Back-Pain-Causes-Diagnosis.html"
     },
     {
       "slug": "back-pain-is-a-terrible-pain-how-to-get-rid-of-it",
@@ -13715,6 +13691,30 @@
       "documentCount": 0,
       "dataFile": "pages/worst-sports-injuries-of-all-times.json",
       "rawHtmlFile": "raw-html/worst-sports-injuries-of-all-times.html"
+    },
+    {
+      "slug": "robotic-knee-replacement-in-jalandhar",
+      "route": "/robotic-knee-replacement-in-jalandhar/",
+      "url": "https://kalyanhospital.com/robotic-knee-replacement-in-jalandhar/",
+      "finalUrl": "https://kalyanhospital.com/robotic-knee-replacement-in-jalandhar/",
+      "status": 200,
+      "inSitemap": true,
+      "lastmod": "2026-12-11",
+      "priority": "0.7",
+      "title": "Robotic Knee Replacement in Jalandhar | Kalyan Hospital",
+      "description": "Contact Kalyan Hospital for robotic knee replacement in Jalandhar. Our experienced orthopedic team uses advanced robotic technology for painless knee surgery.",
+      "canonical": "https://kalyanhospital.com/robotic-knee-replacement-in-jalandhar/",
+      "h1": "Robotic Knee Replacement in Jalandhar",
+      "jsonLdTypes": [
+        "MedicalWebPage"
+      ],
+      "wordCount": 933,
+      "imageCount": 8,
+      "videoCount": 0,
+      "iframeCount": 0,
+      "documentCount": 0,
+      "dataFile": "pages/robotic-knee-replacement-in-jalandhar.json",
+      "rawHtmlFile": ""
     }
   ]
 }

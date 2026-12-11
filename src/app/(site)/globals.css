@@ -376,6 +376,12 @@ body > noscript {
   .site-main .blog-article-body {
     padding: 18px 16px !important;
   }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 0 !important;
+  }
 
   .site-footer {
     padding-bottom: 76px !important;

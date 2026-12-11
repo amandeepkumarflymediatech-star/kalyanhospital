@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  skipMiddlewareUrlNormalize: true,
   serverExternalPackages: ["mysql2", "nodemailer"],
   images: {
     unoptimized: true,

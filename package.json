@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "node server.js",
     "typecheck": "tsc --noEmit",
     "db:seed": "node scripts/seed-mysql.mjs"
   },

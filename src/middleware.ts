@@ -17,6 +17,30 @@ function getRawRequestPath(req: NextRequest): string {
   return req.nextUrl.pathname;
 }
 
+function hasDisallowedSpecialUrl(rawPath: string): boolean {
+  if (!rawPath) return false;
+  if (/\/\/+|\\/.test(rawPath)) return true;
+  if (
+    /^\/(?:_next|assets|uploads|chatbot|api|\.well-known|admin)(?:\/|$)/i.test(rawPath) ||
+    /^\/(?:favicon\.ico|sw\.js|sitemap\.xml|robots\.txt|llms\.txt|llms\.text|submit-inquiry\.php)$/i.test(
+      rawPath
+    )
+  ) {
+    return false;
+  }
+
+  let decoded = rawPath;
+  try {
+    decoded = decodeURIComponent(rawPath);
+  } catch {
+    return true;
+  }
+
+  if (/\/\/+|\\/.test(decoded)) return true;
+  if (decoded === "/") return false;
+  return !/^\/[a-zA-Z0-9/_-]+$/.test(decoded);
+}
+
 export function middleware(req: NextRequest) {
   const rawPath = getRawRequestPath(req);
 
@@ -29,16 +53,11 @@ export function middleware(req: NextRequest) {
     return NextResponse.redirect(canonicalUrl, 301);
   }
 
-  // Reject URLs containing consecutive slashes (e.g. https://kalyanhospital.com///////// or /foo//bar)
-  // by serving the branded 404 page instead of aliasing to the homepage.
-  if (/\/\/+/.test(rawPath)) {
-    const notFoundUrl = new URL("/__not-found-404__/", req.url);
-    const requestHeaders = new Headers(req.headers);
-    requestHeaders.set("x-kalyan-pathname", "/__not-found-404__/");
-    requestHeaders.set("x-kalyan-search", "");
-    return NextResponse.rewrite(notFoundUrl, {
-      request: { headers: requestHeaders },
-    });
+  // Redirect URLs containing consecutive slashes or special characters (e.g. ////##, /@test)
+  // cleanly to /404/ instead of aliasing to the homepage.
+  if (hasDisallowedSpecialUrl(rawPath)) {
+    const notFoundUrl = new URL("/404/", req.url);
+    return NextResponse.redirect(notFoundUrl, 302);
   }
 
   const requestHeaders = new Headers(req.headers);

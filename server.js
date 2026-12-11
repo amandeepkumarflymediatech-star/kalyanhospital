@@ -19,6 +19,32 @@ const dev = process.argv.includes("--dev");
 const app = next({ dev, hostname, port });
 const handle = app.getRequestHandler();
 
+function isInvalidSpecialPath(rawPath) {
+  if (!rawPath) return false;
+  if (/\/\/+|\\/.test(rawPath)) return true;
+
+  // Skip static/internal asset and API prefixes
+  if (
+    /^\/(?:_next|assets|uploads|chatbot|api|\.well-known|admin)(?:\/|$)/i.test(rawPath) ||
+    /^\/(?:favicon\.ico|sw\.js|sitemap\.xml|robots\.txt|llms\.txt|llms\.text|submit-inquiry\.php)$/i.test(
+      rawPath
+    )
+  ) {
+    return false;
+  }
+
+  let decoded = rawPath;
+  try {
+    decoded = decodeURIComponent(rawPath);
+  } catch {
+    return true;
+  }
+
+  if (/\/\/+|\\/.test(decoded)) return true;
+  if (decoded === "/") return false;
+  return !/^\/[a-zA-Z0-9/_-]+$/.test(decoded);
+}
+
 app.prepare().then(() => {
   const server = http.createServer((req, res) => {
     const rawUrl = req.url || "/";
@@ -30,10 +56,12 @@ app.prepare().then(() => {
       "";
     const origPath = String(headerOrig).split("?")[0];
 
-    // Return branded 404 page on URLs containing consecutive slashes (e.g. /////////)
-    // or backslashes before Next.js normalizes/redirects them to the homepage.
-    if (/\/\/+|\\/.test(rawPath) || /\/\/+|\\/.test(origPath)) {
-      req.url = "/__not_found_404__/";
+    // Redirect malformed URLs containing consecutive slashes, backslashes,
+    // or special characters to /404/ instead of normalizing to the homepage.
+    if (isInvalidSpecialPath(rawPath) || isInvalidSpecialPath(origPath)) {
+      res.writeHead(302, { Location: "/404/" });
+      res.end();
+      return;
     }
 
     const parsedUrl = parse(req.url || "/", true);

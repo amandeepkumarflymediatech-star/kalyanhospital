@@ -122,6 +122,12 @@ export default async function SiteRootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){try{var h=window.location.hash||'',p=window.location.pathname||'/';if(p==='/404/'||p==='/404')return;if(/^##+/.test(h)||(h&&h!=='#'&&!/^#[a-zA-Z0-9_-]+$/.test(h))||/\\/\\/+/.test(p)){window.location.replace('/404/');}}catch(e){}})();",
+          }}
+        />
         <style
           id="kalyan-critical-css"
           dangerouslySetInnerHTML={{ __html: CRITICAL_ABOVE_FOLD_CSS }}

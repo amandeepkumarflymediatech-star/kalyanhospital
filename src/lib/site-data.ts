@@ -669,6 +669,58 @@ export function rewriteLocalUrls(html: string): string {
     );
 }
 
+/**
+ * Normalizes known structural glitches in migrated/DB page HTML:
+ * 1. Strips accidental embedded footer / sticky-action blocks (prevents double footer).
+ * 2. Fixes premature </section></div> before Section 3 on Hi-Tech Lab page.
+ * 3. Fills empty clock metric card & Zee TV image box on Robotic Knee pages.
+ */
+export function sanitizeMigratedMainHtml(html: string): string {
+  if (!html) return "";
+  let out = html;
+
+  // 1. Strip any accidental duplicate footer / sticky-left / mobile-sticky block embedded inside mainHtml
+  const dupFooterIdx = out.search(
+    /(?:<\/main>\s*<!--\s*\/\.site-main\s*-->\s*)?(?:<!--\s*FOOTER\s*-->\s*)?<footer\b[^>]*class="[^"]*site-footer[^"]*"/i
+  );
+  if (dupFooterIdx !== -1) {
+    out = out.slice(0, dupFooterIdx).trimEnd();
+  }
+  const strayStickyIdx = out.search(
+    /<!--[^>]*Sticky Left Actions[^>]*-->|<aside\b[^>]*class="[^"]*sticky-left-actions[^"]*"/i
+  );
+  if (strayStickyIdx !== -1) {
+    out = out.slice(0, strayStickyIdx).trimEnd();
+  }
+  out = out.replace(/<\/main>\s*<!--\s*\/\.site-main\s*-->\s*$/i, "");
+
+  // 2. Fix premature container </div> closure before Section 3 on Hi-Tech Laboratory page
+  if (
+    out.includes("Why is Having a Hi-Tech Lab and Diagnostic Centre Important?") &&
+    /<\/section>\s*<\/div>\s*(?:\r?\n\s*)*<!--\s*SECTION 3:/i.test(out)
+  ) {
+    out = out.replace(
+      /(<\/section>)\s*<\/div>(\s*(?:\r?\n\s*)*<!--\s*SECTION 3:)/i,
+      "$1$2"
+    );
+    out = out.replace(/(<\/section>\s*)\r?\n(\s*<\/main>)/i, "$1\n    </div>\n$2");
+  }
+
+  // 3. Fix empty clock metric card on Knee Replacement / Robotic Knee Surgery pages
+  out = out.replace(
+    /(<path[^>]*d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"[^>]*><\/path>\s*<\/svg>\s*<\/div>)\s*(<\/div>)/i,
+    '$1\n                        <div class="font-title font-normal text-sm sm:text-base leading-snug">\n                            Quick recovery &amp; early walking within 24 hours\n                        </div>\n                    $2'
+  );
+
+  // 4. Fix empty Zee TV dark showcase card on Knee Replacement / Robotic Knee Surgery pages
+  out = out.replace(
+    /(<div class="card-3d-tilt relative rounded-3xl overflow-hidden shadow-xl border border-slate-200 bg-slate-950 group">)\s*(<div class="absolute bottom-3 left-6 text-white)/i,
+    '$1\n    <img src="/assets/images/hero-award-proud-moment.png" alt="Dr. Rajinder Singh Honoured at Zee TV Health Conclave" class="w-full max-h-[420px] object-contain mx-auto py-4" />\n    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none"></div>\n    $2'
+  );
+
+  return out;
+}
+
 function firstString(val: string | string[] | undefined): string | undefined {
   if (typeof val === "string") return val;
   if (Array.isArray(val) && val.length > 0) return val[0];

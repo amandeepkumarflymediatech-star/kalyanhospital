@@ -250,6 +250,41 @@
   display: block;
 }
 
+/* Eliminate excessive top hero whitespace on desktop & mobile */
+.kalyan-homepage .cs_hero_style_2,
+.kalyan-homepage .cs_hero_award_edition {
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 20px 0 36px !important;
+}
+
+.kalyan-homepage .cs_hero_style_2 .cs_hero_text,
+.kalyan-homepage .cs_hero_award_edition .cs_hero_text {
+  padding-block: 10px 14px !important;
+  padding-inline: 0 !important;
+}
+
+@media (max-width: 991px) {
+  .kalyan-homepage .cs_hero_style_2,
+  .kalyan-homepage .cs_hero_award_edition {
+    padding: 14px 0 28px !important;
+  }
+
+  .kalyan-homepage .cs_hero_style_2 .cs_hero_text,
+  .kalyan-homepage .cs_hero_award_edition .cs_hero_text {
+    padding-block: 4px 10px !important;
+    padding-inline: 0 !important;
+  }
+}
+
+/* Preloader never blocks First Contentful Paint */
+.cs_preloader {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
 
 /* ==========================================================================
    Responsive Fix for Reusable Dark "Get in Touch & Book Appointment" Section

@@ -45,7 +45,7 @@ body {
     color: var(--text-main);
     background-color: var(--bg-light);
     line-height: 1.6;
-    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 img {
@@ -1400,7 +1400,7 @@ button, input, select, textarea {
     display: block !important;
     position: absolute !important;
     top: 0 !important;
-    left: 100% !important;
+    left: calc(100% - 2px) !important;
     min-width: 220px !important;
     background-color: #ffffff !important;
     border-radius: 6px !important;
@@ -1410,12 +1410,25 @@ button, input, select, textarea {
     opacity: 0 !important;
     visibility: hidden !important;
     pointer-events: none !important;
-    transform: translateX(10px) !important;
+    transform: translateX(6px) !important;
     transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s !important;
     z-index: 1003 !important;
     list-style: none !important;
 }
 
+.site-header .nested-dropdown-menu::before {
+    content: "" !important;
+    position: absolute !important;
+    top: -12px !important;
+    left: -18px !important;
+    width: 20px !important;
+    bottom: -12px !important;
+    background: transparent !important;
+}
+
+.site-header .has-nested:hover > .nested-dropdown-menu,
+.site-header .has-nested:focus-within > .nested-dropdown-menu,
+.site-header .has-nested.is-nested-hover > .nested-dropdown-menu,
 .site-header .dropdown-item.has-nested:hover > .nested-dropdown-menu,
 .site-header .dropdown-item.has-nested:focus-within > .nested-dropdown-menu {
     opacity: 1 !important;
@@ -1454,8 +1467,8 @@ button, input, select, textarea {
 /* Homepage Hero Alignment with Master Full-Width Header */
 .kalyan-homepage .cs_hero_style_2 {
     height: auto !important;
-    min-height: 640px !important;
-    padding: 35px 0 35px 0 !important;
+    min-height: 0 !important;
+    padding: 20px 0 32px 0 !important;
 }
 
 .kalyan-homepage .site-main {
@@ -1718,43 +1731,51 @@ button, input, select, textarea {
         transform: rotate(-90deg) !important;
     }
 
-    /* 6. Backdrop Overlay (Below Header, Closes Menu On Tap) */
+    /* 6. Backdrop Overlay (Below Sticky Header, Closes Menu On Tap) */
     .mobile-menu-backdrop {
         position: fixed !important;
-        top: 0 !important;
+        top: var(--mobile-nav-top, 98px) !important;
         left: 0 !important;
         right: 0 !important;
         bottom: 0 !important;
         width: 100vw !important;
-        height: 100vh !important;
+        height: auto !important;
         background: rgba(15, 23, 42, 0.5) !important;
         backdrop-filter: blur(2px) !important;
         -webkit-backdrop-filter: blur(2px) !important;
         z-index: 1045 !important;
         opacity: 0 !important;
         visibility: hidden !important;
+        pointer-events: none !important;
         transition: opacity 0.25s ease, visibility 0.25s ease !important;
     }
     .mobile-menu-backdrop.is-visible {
         opacity: 1 !important;
         visibility: visible !important;
+        pointer-events: auto !important;
     }
 
-    /* 7. Dropdown Menu Container (Full-Width, Starts Right Below Header Bar) */
+    /* 7. Dropdown Menu Container (Pinned Right Below Sticky Mobile Header Bar) */
+    .site-header.mobile-menu-open {
+        position: sticky !important;
+        top: 0 !important;
+        z-index: 1060 !important;
+    }
     .site-header .nav-menu-container {
-        position: absolute !important;
-        top: 100% !important;
+        position: fixed !important;
+        top: var(--mobile-nav-top, 98px) !important;
         left: 0 !important;
         right: 0 !important;
         width: 100% !important;
         background: #ffffff !important;
-        z-index: 1050 !important;
+        z-index: 1055 !important;
         display: none !important;
         box-shadow: 0 16px 36px rgba(0, 0, 0, 0.18) !important;
         border-top: 1px solid #e2e8f0 !important;
-        max-height: calc(100vh - 100px) !important;
-        max-height: calc(100dvh - 104px) !important;
+        max-height: calc(100vh - var(--mobile-nav-top, 98px) - 64px) !important;
+        max-height: calc(100dvh - var(--mobile-nav-top, 98px) - 64px) !important;
         overflow-y: auto !important;
+        overscroll-behavior: contain !important;
         -webkit-overflow-scrolling: touch !important;
         transform: none !important;
         padding: 0 !important;
@@ -1764,8 +1785,7 @@ button, input, select, textarea {
         display: block !important;
     }
     body.mobile-nav-lock {
-        overflow: hidden !important;
-        touch-action: none !important;
+        overflow-x: clip !important;
     }
 
     /* 8. Menu Items List inside Dropdown */
@@ -3308,12 +3328,14 @@ button, input, select, textarea {
 
 .site-header .has-nested:hover > .nested-dropdown-menu,
 .site-header .has-nested:focus-within > .nested-dropdown-menu,
+.site-header .has-nested.is-nested-hover > .nested-dropdown-menu,
 .dropdown-menu > li.has-nested:hover > .nested-dropdown-menu,
 .dropdown-menu > li.has-nested:focus-within > .nested-dropdown-menu,
 .dropdown-item.has-nested:hover > .nested-dropdown-menu,
 .dropdown-item.has-nested:focus-within > .nested-dropdown-menu {
     opacity: 1 !important;
     visibility: visible !important;
+    pointer-events: auto !important;
     transform: translateX(0) !important;
 }
 
@@ -3332,8 +3354,8 @@ button, input, select, textarea {
 
 .kalyan-homepage .cs_hero_award_edition {
     height: auto !important;
-    min-height: 620px !important;
-    padding: 60px 0 65px 0 !important;
+    min-height: 0 !important;
+    padding: 20px 0 36px 0 !important;
 }
 
 /* Ensure hero uses proper centered container padding */

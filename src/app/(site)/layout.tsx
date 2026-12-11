@@ -68,6 +68,11 @@ export default async function SiteRootLayout({
         <link rel="stylesheet" href="/assets/css/style.css?v=1795000806" />
         {normPath === "/" && (
           <>
+            <link
+              rel="preload"
+              as="image"
+              href="/assets/images/hero-award-proud-moment.webp"
+            />
             <link rel="stylesheet" href="/assets/hospil-v2/assets/css/bootstrap.min.css" />
             <link rel="stylesheet" href="/assets/hospil-v2/assets/css/style.css?v=2.5" />
             <link rel="stylesheet" href="/assets/hospil-v2/assets/css/kalyan-brand.css?v=2.5" />
@@ -86,7 +91,7 @@ export default async function SiteRootLayout({
         <CustomHeadScripts html={globals.customHeadScripts} />
         <JsonLdScripts items={headJsonLd} />
       </head>
-      <body>
+      <body className={normPath === "/" ? "kalyan-homepage" : undefined}>
         <SiteHeader />
         {children}
         <SiteFooter />

@@ -288,10 +288,7 @@
   function preloader() {
     var $preloader = $(".cs_preloader");
     if (!$preloader.length) return;
-    $preloader.addClass("cs_loaded");
-    setTimeout(function () {
-      $preloader.remove();
-    }, 600);
+    $preloader.addClass("cs_loaded").remove();
   }
   /*=============================================================
     02. Mobile Menu

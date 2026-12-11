@@ -64,6 +64,7 @@
 
     cbWindow = document.createElement('div');
     cbWindow.id = 'cb-window';
+    cbWindow.setAttribute('data-lenis-prevent', '');
     cbWindow.classList.add('cb-hidden');
     cbWindow.innerHTML =
       '<div id="cb-header">' +
@@ -73,12 +74,20 @@
           '<button id="cb-close" aria-label="Close">' + iconSvgRaw('close-white') + '</button>' +
         '</div>' +
       '</div>' +
-      '<div id="cb-messages"></div>' +
+      '<div id="cb-messages" data-lenis-prevent></div>' +
       '<div id="cb-input-area"></div>';
     document.body.appendChild(cbWindow);
 
     messagesEl = cbWindow.querySelector('#cb-messages');
     inputArea  = cbWindow.querySelector('#cb-input-area');
+
+    // Keep wheel and touch scroll strictly inside the messages container (prevents Lenis/body hijacking)
+    messagesEl.addEventListener('wheel', function (e) {
+      e.stopPropagation();
+    }, { passive: true });
+    messagesEl.addEventListener('touchmove', function (e) {
+      e.stopPropagation();
+    }, { passive: true });
 
     cbBtn.addEventListener('click', toggleWindow);
     cbWindow.querySelector('#cb-close').addEventListener('click', closeWindow);
@@ -417,6 +426,7 @@
     showTyping(function () {
       addBotMessage(q.question_text);
       renderInput(q, index);
+      scrollBottom();
       if (q.field_type === 'thankyou' && !submitted) submitAnswers();
     });
   }
@@ -773,7 +783,15 @@
     xhr.send(JSON.stringify({ session_id: 'sess_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9), answers: answers, partial: partial ? true : false, condition: selectedCondition, category: selectedCategory }));
   }
 
-  function scrollBottom() { messagesEl.scrollTop = messagesEl.scrollHeight; }
+  function scrollBottom() {
+    if (!messagesEl) return;
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+    if (typeof requestAnimationFrame === 'function') {
+      requestAnimationFrame(function () {
+        messagesEl.scrollTop = messagesEl.scrollHeight;
+      });
+    }
+  }
 
   function escHtml(str) {
     return String(str)

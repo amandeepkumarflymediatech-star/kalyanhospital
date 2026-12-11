@@ -1,5 +1,5 @@
 import React from "react";
-import { PageRecord, rewriteLocalUrls } from "@/lib/site-data";
+import { PageRecord, rewriteLocalUrls, sanitizeMigratedMainHtml } from "@/lib/site-data";
 import { injectLiveBlogViews } from "@/lib/blog-template";
 import { PageHtmlContent } from "@/components/PageHtmlContent";
 import { InnerPageScripts } from "@/components/InnerPageScripts";
@@ -38,7 +38,7 @@ export function MigratedPageView({ page }: MigratedPageViewProps) {
     s.includes("tailwind.min.js")
   );
 
-  const rawMain = rewriteLocalUrls(page.content.mainHtml);
+  const rawMain = sanitizeMigratedMainHtml(rewriteLocalUrls(page.content.mainHtml));
   const isBlogArticle =
     Boolean(page.isBlog) &&
     page.slug !== "blog" &&

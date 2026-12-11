@@ -2,42 +2,50 @@
 
 import React, { useEffect } from "react";
 
-const HOME_SCRIPTS = [
-  "/assets/hospil-v2/assets/js/jquery.min.js",
-  "/assets/hospil-v2/assets/js/gsap.min.js",
-  "/assets/hospil-v2/assets/js/lenis.min.js",
-  "/assets/hospil-v2/assets/js/swiper.min.js",
-  "/assets/hospil-v2/assets/js/choices.min.js",
-  "/assets/hospil-v2/assets/js/flatpickr.js",
-  "/assets/hospil-v2/assets/js/odometer.min.js",
-  "/assets/hospil-v2/assets/js/SplitText.min.js?v=1794994883",
-  "/assets/hospil-v2/assets/js/ScrollTrigger.min.js",
-  "/assets/hospil-v2/assets/js/main.js?v=1794994883",
+const HOME_SCRIPT_BATCHES = [
+  [
+    "/assets/hospil-v2/assets/js/jquery.min.js",
+    "/assets/hospil-v2/assets/js/gsap.min.js",
+    "/assets/hospil-v2/assets/js/lenis.min.js",
+    "/assets/hospil-v2/assets/js/swiper.min.js",
+    "/assets/hospil-v2/assets/js/choices.min.js",
+    "/assets/hospil-v2/assets/js/flatpickr.js",
+    "/assets/hospil-v2/assets/js/odometer.min.js",
+  ],
+  [
+    "/assets/hospil-v2/assets/js/SplitText.min.js?v=1794994883",
+    "/assets/hospil-v2/assets/js/ScrollTrigger.min.js",
+  ],
+  ["/assets/hospil-v2/assets/js/main.js?v=1794994883"],
 ];
 
+function loadScriptOnce(src: string): Promise<void> {
+  const existing = document.querySelector(`script[data-home-src="${src}"]`);
+  if (existing) return Promise.resolve();
+
+  return new Promise<void>((resolve) => {
+    const s = document.createElement("script");
+    s.src = src;
+    s.async = false;
+    s.dataset.homeSrc = src;
+    s.onload = () => resolve();
+    s.onerror = () => resolve();
+    document.body.appendChild(s);
+  });
+}
+
 /**
- * Loads the homepage hospil-v2 vendor scripts sequentially in exact order
- * so jQuery, GSAP, Swiper, Choices, Flatpickr, and main.js initialize reliably.
+ * Loads the homepage hospil-v2 vendor scripts in minimal parallel dependency waves
+ * so jQuery, GSAP, Swiper, Choices, Flatpickr, and main.js initialize fast and reliably.
  */
 export function HomeScripts() {
   useEffect(() => {
     let cancelled = false;
 
-    async function loadSequential() {
-      for (const src of HOME_SCRIPTS) {
+    async function loadParallelWaves() {
+      for (const batch of HOME_SCRIPT_BATCHES) {
         if (cancelled) return;
-        const existing = document.querySelector(`script[data-home-src="${src}"]`);
-        if (existing) continue;
-
-        await new Promise<void>((resolve) => {
-          const s = document.createElement("script");
-          s.src = src;
-          s.async = false;
-          s.dataset.homeSrc = src;
-          s.onload = () => resolve();
-          s.onerror = () => resolve();
-          document.body.appendChild(s);
-        });
+        await Promise.all(batch.map(loadScriptOnce));
       }
 
       // If window load already fired before main.js loaded, trigger jQuery load handler
@@ -61,7 +69,7 @@ export function HomeScripts() {
       }
     }
 
-    loadSequential();
+    loadParallelWaves();
 
     return () => {
       cancelled = true;

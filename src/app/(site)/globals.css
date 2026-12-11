@@ -168,6 +168,38 @@ details[open].open\:border-brand\/40 {
   opacity: 1;
 }
 
+/* Robotic & Diagnostic Hero Gradients (fallback for all migrated & DB pages) */
+@keyframes hero3dFloat {
+  0% { background-position: 0% 40%; }
+  100% { background-position: 100% 60%; }
+}
+
+.hero-kinetic-gradient {
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 45%, #3b0d16 78%, #0f172a 100%);
+  background-size: 200% 200%;
+  animation: hero3dFloat 10s ease infinite alternate;
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 90% 50%, rgba(219, 38, 29, 0.35) 0%, rgba(15, 23, 42, 0) 65%), #0f172a;
+  background-size: 150% 150%;
+}
+
+/* Missing Tailwind v3 spacing utilities used in diagnostic-centre markup */
+.w-88 { width: 22rem; }
+.h-88 { height: 22rem; }
+@media (min-width: 640px) {
+  .sm\:h-88 { height: 22rem; }
+}
+
+/* Prevent full-screen preloader from blocking FCP/LCP */
+.cs_preloader {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
 body > noscript {
   display: none !important;
   position: absolute !important;

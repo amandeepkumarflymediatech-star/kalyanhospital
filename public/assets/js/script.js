@@ -33,9 +33,21 @@ function kalyanInitSiteUI() {
     const mobileClose = document.getElementById('mobileMenuClose');
     const mobileBackdrop = document.getElementById('mobileMenuBackdrop');
     const navContainer = document.getElementById('navMenuContainer');
+    const siteHeader = document.querySelector('.site-header');
+    const mobileNavHeader = document.querySelector('.site-header .mobile-nav-header');
+
+    function syncMobileNavOffset() {
+        var anchor = mobileNavHeader || siteHeader;
+        if (!anchor) return;
+        var rect = anchor.getBoundingClientRect();
+        var topPx = Math.max(54, Math.round(rect.bottom));
+        document.documentElement.style.setProperty('--mobile-nav-top', topPx + 'px');
+    }
 
     function openMobileMenu() {
         if (!navContainer) return;
+        syncMobileNavOffset();
+        if (siteHeader) siteHeader.classList.add('mobile-menu-open');
         navContainer.classList.add('is-open');
         if (mobileToggle) {
             mobileToggle.classList.add('is-active');
@@ -49,6 +61,7 @@ function kalyanInitSiteUI() {
 
     function closeMobileMenu() {
         if (!navContainer) return;
+        if (siteHeader) siteHeader.classList.remove('mobile-menu-open');
         navContainer.classList.remove('is-open');
         if (mobileToggle) {
             mobileToggle.classList.remove('is-active');
@@ -110,9 +123,38 @@ function kalyanInitSiteUI() {
         window.addEventListener('resize', function () {
             if (window.innerWidth > 1024 && navContainer && navContainer.classList.contains('is-open')) {
                 closeMobileMenu();
+            } else if (navContainer && navContainer.classList.contains('is-open')) {
+                syncMobileNavOffset();
             }
         });
+
+        window.addEventListener('scroll', function () {
+            if (navContainer && navContainer.classList.contains('is-open') && window.innerWidth <= 1024) {
+                syncMobileNavOffset();
+            }
+        }, { passive: true });
     }
+
+    // Desktop nested submenu hover grace period (prevents closing during diagonal cursor move)
+    document.querySelectorAll('.site-header .has-nested').forEach(function (item) {
+        if (item.dataset.kalyanHoverBound) return;
+        item.dataset.kalyanHoverBound = '1';
+        var closeTimer = null;
+        item.addEventListener('mouseenter', function () {
+            if (window.innerWidth <= 1024) return;
+            if (closeTimer) {
+                clearTimeout(closeTimer);
+                closeTimer = null;
+            }
+            item.classList.add('is-nested-hover');
+        });
+        item.addEventListener('mouseleave', function () {
+            if (window.innerWidth <= 1024) return;
+            closeTimer = setTimeout(function () {
+                item.classList.remove('is-nested-hover');
+            }, 160);
+        });
+    });
 
     // -------------------------------------------------------------
     // 2. Mobile Submenu Accordions (Smooth Expand / Collapse)

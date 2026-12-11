@@ -85,6 +85,8 @@
   position: fixed;
   bottom: 100px; right: 24px;
   width: 375px; height: 540px;
+  max-height: calc(100vh - 124px);
+  max-height: calc(100dvh - 124px);
   background: #fff;
   border-radius: 20px;
   box-shadow: 0 12px 48px rgba(0,0,0,0.18), 0 2px 8px rgba(0,0,0,0.08);
@@ -178,8 +180,13 @@
 
 /* ── Messages ── */
 #cb-messages {
-  flex: 1;
+  flex: 1 1 auto;
+  min-height: 0;
   overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
   padding: 16px;
   display: flex; flex-direction: column; gap: 10px;
   background: #f6f7fb;

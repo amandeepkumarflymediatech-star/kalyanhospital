@@ -210,6 +210,63 @@ async function main() {
         console.log(`Seeded ${faqItems.length} FAQs.`);
       }
     }
+
+    // 5. Seed videos from migration-data/pages/video-gallery*.json
+    const [existingVideoRows] = await conn.query("SELECT COUNT(*) AS cnt FROM videos");
+    if (existingVideoRows[0]?.cnt === 0) {
+      const vgFile = path.join(DATA_DIR, "pages", "video-gallery.json");
+      if (fs.existsSync(vgFile)) {
+        const vg = JSON.parse(fs.readFileSync(vgFile, "utf8"));
+        const itemList = (vg.seo?.jsonLd || []).find((j) => j["@type"] === "ItemList");
+        const list = itemList?.itemListElement || [];
+
+        const catMap = new Map();
+        const catFiles = [
+          ["Joint Care", "video-gallery__q_category-Joint-Care.json"],
+          ["Orthopedics", "video-gallery__q_category-Orthopedics.json"],
+          ["Robotic Knee Surgery", "video-gallery__q_category-Robotic-Knee-Surgery.json"],
+          ["Spine Surgery", "video-gallery__q_category-Spine-Surgery.json"],
+        ];
+        for (const [catName, fileName] of catFiles) {
+          const cf = path.join(DATA_DIR, "pages", fileName);
+          if (!fs.existsSync(cf)) continue;
+          const cd = JSON.parse(fs.readFileSync(cf, "utf8"));
+          const cList = (cd.seo?.jsonLd || []).find((j) => j["@type"] === "ItemList")?.itemListElement || [];
+          for (const item of cList) {
+            const match = String(item.embedUrl || item.contentUrl || "").match(/(?:embed\/|v=)([a-zA-Z0-9_-]{6,})/);
+            if (match) catMap.set(match[1], catName);
+          }
+        }
+
+        let videoSeedCount = 0;
+        for (let i = 0; i < list.length; i++) {
+          const v = list[i];
+          const match = String(v.embedUrl || v.contentUrl || "").match(/(?:embed\/|v=)([a-zA-Z0-9_-]{6,})/);
+          if (!match) continue;
+          const ytId = match[1];
+          const thumb = Array.isArray(v.thumbnailUrl) && v.thumbnailUrl[0]
+            ? v.thumbnailUrl[0]
+            : `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg`;
+          await conn.execute(
+            `INSERT IGNORE INTO videos
+              (youtube_id, title, description, category, thumbnail_url, published_at, is_featured, is_active, sort_order)
+             VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?)`,
+            [
+              ytId,
+              v.name || "Hospital Video",
+              v.description || "",
+              catMap.get(ytId) || "Orthopedics",
+              thumb,
+              v.uploadDate || new Date().toISOString(),
+              i === 0 ? 1 : 0,
+              i + 1,
+            ]
+          );
+          videoSeedCount++;
+        }
+        console.log(`Seeded ${videoSeedCount} videos.`);
+      }
+    }
   } finally {
     await conn.end();
   }

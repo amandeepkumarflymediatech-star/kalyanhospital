@@ -47,6 +47,7 @@ export function PagesManagerView({ variant }: PagesManagerViewProps) {
     "all" | "blogs" | "custom-blogs" | "core" | "seo-issues" | "custom-all"
   >(defaultFilter);
   const [loading, setLoading] = useState(true);
+  const [syncingVideos, setSyncingVideos] = useState(false);
   const [notice, setNotice] = useState<{ type: "ok" | "err"; text: string } | null>(null);
   const [readPage, setReadPage] = useState<ReadPageDetail | null>(null);
   const [editorState, setEditorState] = useState<EditorFormState | null>(null);
@@ -178,6 +179,28 @@ export function PagesManagerView({ variant }: PagesManagerViewProps) {
     }
   }
 
+  async function handleSyncVideos() {
+    setSyncingVideos(true);
+    try {
+      const res = await fetch("/api/admin/videos", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "sync" }),
+      });
+      const data = (await res.json()) as { success?: boolean; message?: string };
+      if (!res.ok || !data.success) {
+        showNotice("err", data.message || "Failed to fetch latest videos.");
+        return;
+      }
+      showNotice("ok", data.message || "Latest videos fetched and saved to DB.");
+      loadList();
+    } catch {
+      showNotice("err", "Failed to fetch latest videos.");
+    } finally {
+      setSyncingVideos(false);
+    }
+  }
+
   return (
     <div className="adm-card adm-card-fill">
       {notice && (
@@ -242,6 +265,16 @@ export function PagesManagerView({ variant }: PagesManagerViewProps) {
         </div>
 
         <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+          {variant === "pages" && (
+            <button
+              type="button"
+              className="adm-btn"
+              disabled={syncingVideos}
+              onClick={handleSyncVideos}
+            >
+              {syncingVideos ? "Syncing Videos..." : "Fetch Latest Videos"}
+            </button>
+          )}
           {(variant === "pages" || variant === "seo") && (
             <button
               type="button"

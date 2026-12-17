@@ -71,6 +71,16 @@ const NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
         ),
       },
       {
+        href: "/admin/videos/",
+        label: "Video Gallery",
+        icon: (
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <polygon points="23 7 16 12 23 17 23 7" />
+            <rect x="1" y="5" width="15" height="14" rx="2" />
+          </svg>
+        ),
+      },
+      {
         href: "/admin/media/",
         label: "Media Library",
         icon: (
@@ -157,6 +167,8 @@ const TITLES: Record<string, string> = {
   "/admin/pages/": "All Pages & Dynamic Builder",
   "/admin/faqs": "Dynamic FAQs Manager",
   "/admin/faqs/": "Dynamic FAQs Manager",
+  "/admin/videos": "Video Gallery & YouTube Sync",
+  "/admin/videos/": "Video Gallery & YouTube Sync",
   "/admin/media": "Media Library",
   "/admin/media/": "Media Library",
   "/admin/seo": "SEO & Structured Data Center",

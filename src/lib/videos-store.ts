@@ -1134,7 +1134,7 @@ export function buildVideoGalleryMainHtml(
             <button type="button" onclick="closeVideoPlayer()" style="background:none; border:none; color:#94a3b8; font-size:1.4rem; cursor:pointer;">×</button>
         </div>
         <div class="video-modal-iframe-wrap">
-            <iframe id="publicVideoIframe" src="" allowfullscreen="" allow="autoplay; encrypted-media"></iframe>
+            <iframe id="publicVideoIframe" src="about:blank" allowfullscreen="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
     </div>
 </div>
@@ -1147,13 +1147,15 @@ ${safeJsonLd}
 <script>
     function openVideoPlayer(ytId, title) {
         document.getElementById('modalVideoTitle').textContent = title || 'Hospital Video';
-        document.getElementById('publicVideoIframe').src = 'https://www.youtube.com/embed/' + ytId + '?autoplay=1&rel=0';
+        var iframe = document.getElementById('publicVideoIframe');
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.src = 'https://www.youtube.com/embed/' + ytId + '?autoplay=1&rel=0';
         document.getElementById('publicVideoModal').classList.add('active');
     }
 
     function closeVideoPlayer() {
         document.getElementById('publicVideoModal').classList.remove('active');
-        document.getElementById('publicVideoIframe').src = '';
+        document.getElementById('publicVideoIframe').src = 'about:blank';
     }
 
     document.addEventListener('keydown', function(e) {

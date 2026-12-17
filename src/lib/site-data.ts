@@ -726,6 +726,37 @@ export function sanitizeMigratedMainHtml(html: string): string {
     out += "</div>".repeat(mainOpens - mainCloses);
   }
 
+  // 6. Fix YouTube Error 153 ("Video player configuration error"):
+  // Ensure YouTube embed iframes and #publicVideoIframe send a valid Referer header
+  // via referrerpolicy="strict-origin-when-cross-origin" and avoid empty src="" reloads.
+  out = out.replace(/<iframe\b([^>]*)>/gi, (full, attrs: string) => {
+    const isYtOrModal =
+      /youtube(?:-nocookie)?\.com\/embed/i.test(attrs) ||
+      /id=["']publicVideoIframe["']/i.test(attrs);
+    if (!isYtOrModal) return full;
+
+    let nextAttrs = attrs.replace(/\sreferrerpolicy=["'][^"']*["']/gi, "");
+    if (/id=["']publicVideoIframe["']/i.test(nextAttrs)) {
+      nextAttrs = nextAttrs.replace(/\ssrc=["']\s*["']/gi, ' src="about:blank"');
+    }
+    if (!/\sallow=/i.test(nextAttrs)) {
+      nextAttrs +=
+        ' allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"';
+    }
+    return `<iframe${nextAttrs} referrerpolicy="strict-origin-when-cross-origin">`;
+  });
+
+  if (out.includes("publicVideoIframe")) {
+    out = out.replace(
+      /document\.getElementById\('publicVideoIframe'\)\.src\s*=\s*'';/g,
+      "document.getElementById('publicVideoIframe').src = 'about:blank';"
+    );
+    out = out.replace(
+      /document\.getElementById\('publicVideoIframe'\)\.src\s*=\s*'https:\/\/www\.youtube\.com\/embed\/'\s*\+\s*ytId\s*\+\s*'\?autoplay=1&rel=0';/g,
+      "var f=document.getElementById('publicVideoIframe');f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube.com/embed/'+ytId+'?autoplay=1&rel=0';"
+    );
+  }
+
   return out;
 }
 

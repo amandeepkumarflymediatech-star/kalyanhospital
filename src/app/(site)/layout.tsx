@@ -122,6 +122,7 @@ export default async function SiteRootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
         <script
           dangerouslySetInnerHTML={{
             __html:

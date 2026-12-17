@@ -267,6 +267,10 @@ body {
   flex-shrink: 0;
 }
 
+.adm-stats-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .adm-two-col {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -490,12 +494,13 @@ body {
   color: #334155;
 }
 
-/* Table (Zero horizontal scroll) */
+/* Table (Responsive internal scroll, keeps pagination pinned) */
 .adm-table-wrap {
   flex: 1;
   min-height: 0;
   width: 100%;
-  overflow: hidden;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .adm-table {
@@ -554,6 +559,15 @@ body {
 .adm-page-numbers {
   display: flex;
   gap: 4px;
+  flex-wrap: wrap;
+}
+
+.adm-page-indicator {
+  display: none;
+  font-size: 12px;
+  color: #475569;
+  padding: 0 4px;
+  white-space: nowrap;
 }
 
 .adm-notice {
@@ -671,10 +685,25 @@ body {
 
   .adm-content {
     padding: 10px 12px;
+    overflow-y: auto;
+  }
+
+  .adm-page-fill {
+    overflow: visible;
+    flex: 0 0 auto;
+  }
+
+  .adm-card-fill {
+    min-height: 360px;
   }
 
   .adm-card {
     padding: 12px 14px;
+  }
+
+  .adm-stats-grid,
+  .adm-stats-grid-3 {
+    grid-template-columns: 1fr;
   }
 
   .adm-two-col,
@@ -691,8 +720,46 @@ body {
     display: none;
   }
 
+  .adm-table {
+    table-layout: auto;
+  }
+
+  .adm-table th,
+  .adm-table td {
+    padding: 8px;
+  }
+
+  .adm-pagination {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding-top: 10px;
+  }
+
+  .adm-pagination-info {
+    text-align: center;
+    font-size: 12px;
+  }
+
+  .adm-pagination-controls {
+    justify-content: center;
+    width: 100%;
+    gap: 6px;
+  }
+
   .adm-page-numbers {
     display: none;
+  }
+
+  .adm-page-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .adm-pagination-controls .adm-btn-sm {
+    min-height: 32px;
+    padding: 5px 10px;
   }
 
   .adm-stat-card {

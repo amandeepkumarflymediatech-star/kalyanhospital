@@ -48,8 +48,10 @@ export interface FetchedYoutubeVideo {
   publishedAt: string;
 }
 
+export type VideoSyncSource = "youtube-api" | "youtube-rss" | "youtube-channel";
+
 export interface SyncVideosResult {
-  source: "youtube-api" | "youtube-rss";
+  source: VideoSyncSource;
   channelId: string;
   fetchedCount: number;
   insertedCount: number;
@@ -314,10 +316,312 @@ export async function listAdminVideos(params: {
   };
 }
 
+const YT_BROWSER_HEADERS: Record<string, string> = {
+  "User-Agent":
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "Accept-Language": "en-US,en;q=0.9",
+  Accept:
+    "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+  Cookie: "CONSENT=YES+cb.20210328-17-p0.en+FX+667; SOCS=CAI",
+};
+
+function extractBalancedJson(html: string, markers: string[]): Record<string, unknown> | null {
+  for (const marker of markers) {
+    const idx = html.indexOf(marker);
+    if (idx === -1) continue;
+    const startBrace = html.indexOf("{", idx + marker.length);
+    if (startBrace === -1) continue;
+
+    let depth = 0;
+    let inString = false;
+    let escaped = false;
+    for (let i = startBrace; i < html.length; i++) {
+      const ch = html[i];
+      if (inString) {
+        if (escaped) {
+          escaped = false;
+        } else if (ch === "\\") {
+          escaped = true;
+        } else if (ch === '"') {
+          inString = false;
+        }
+        continue;
+      }
+      if (ch === '"') {
+        inString = true;
+      } else if (ch === "{") {
+        depth++;
+      } else if (ch === "}") {
+        depth--;
+        if (depth === 0) {
+          const jsonText = html.slice(startBrace, i + 1);
+          try {
+            return JSON.parse(jsonText) as Record<string, unknown>;
+          } catch {
+            break;
+          }
+        }
+      }
+    }
+  }
+  return null;
+}
+
+function readYtText(obj: unknown): string {
+  if (!obj || typeof obj !== "object") return "";
+  const rec = obj as { simpleText?: unknown; runs?: Array<{ text?: string }> };
+  if (typeof rec.simpleText === "string") return rec.simpleText;
+  if (Array.isArray(rec.runs)) {
+    return rec.runs.map((r) => r?.text || "").join("");
+  }
+  return "";
+}
+
+function parseRelativeTimeToIso(text: string): string {
+  const clean = text.toLowerCase().trim();
+  const now = Date.now();
+  const m = clean.match(/(\d+)\s+(second|minute|hour|day|week|month|year)s?\s+ago/);
+  if (!m) return new Date(now).toISOString();
+  const qty = Number(m[1]);
+  const unit = m[2];
+  const msMap: Record<string, number> = {
+    second: 1000,
+    minute: 60_000,
+    hour: 3_600_000,
+    day: 86_400_000,
+    week: 7 * 86_400_000,
+    month: 30 * 86_400_000,
+    year: 365 * 86_400_000,
+  };
+  return new Date(now - qty * (msMap[unit] || 86_400_000)).toISOString();
+}
+
+function collectVideosFromYtInitialData(
+  root: unknown,
+  out: FetchedYoutubeVideo[],
+  seen: Set<string>
+): void {
+  if (!root || typeof root !== "object") return;
+  if (Array.isArray(root)) {
+    for (const item of root) collectVideosFromYtInitialData(item, out, seen);
+    return;
+  }
+
+  const obj = root as Record<string, unknown>;
+  const renderer = (obj.videoRenderer || obj.gridVideoRenderer) as
+    | Record<string, unknown>
+    | undefined;
+  if (renderer && typeof renderer.videoId === "string") {
+    const ytId = renderer.videoId.trim();
+    if (ytId && !seen.has(ytId)) {
+      seen.add(ytId);
+      const title = readYtText(renderer.title).trim() || "Hospital Video";
+      const description = readYtText(
+        renderer.descriptionSnippet || renderer.detailedMetadataSnippets
+      ).trim();
+      const publishedText = readYtText(renderer.publishedTimeText);
+      out.push({
+        youtubeId: ytId,
+        title,
+        description,
+        thumbnailUrl: `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg`,
+        publishedAt: parseRelativeTimeToIso(publishedText),
+      });
+    }
+  }
+
+  const reel = obj.reelItemRenderer as Record<string, unknown> | undefined;
+  if (reel && typeof reel.videoId === "string") {
+    const ytId = reel.videoId.trim();
+    if (ytId && !seen.has(ytId)) {
+      seen.add(ytId);
+      const title = readYtText(reel.headline).trim() || "Hospital Video";
+      out.push({
+        youtubeId: ytId,
+        title,
+        description: "",
+        thumbnailUrl: `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg`,
+        publishedAt: new Date().toISOString(),
+      });
+    }
+  }
+
+  const shortsVm = obj.shortsLockupViewModel as Record<string, unknown> | undefined;
+  if (shortsVm) {
+    const ytId = (
+      shortsVm.onTap as
+        | { innertubeCommand?: { reelWatchEndpoint?: { videoId?: string } } }
+        | undefined
+    )?.innertubeCommand?.reelWatchEndpoint?.videoId?.trim();
+    if (ytId && !seen.has(ytId)) {
+      seen.add(ytId);
+      const primary = (
+        shortsVm.overlayMetadata as
+          | { primaryText?: { content?: string } }
+          | undefined
+      )?.primaryText?.content;
+      out.push({
+        youtubeId: ytId,
+        title: (primary || "Hospital Video").trim(),
+        description: "",
+        thumbnailUrl: `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg`,
+        publishedAt: new Date().toISOString(),
+      });
+    }
+  }
+
+  for (const val of Object.values(obj)) {
+    if (val && typeof val === "object") {
+      collectVideosFromYtInitialData(val, out, seen);
+    }
+  }
+}
+
+async function enrichVideoFromWatchPage(video: FetchedYoutubeVideo): Promise<FetchedYoutubeVideo> {
+  try {
+    const res = await fetch(
+      `https://www.youtube.com/watch?v=${encodeURIComponent(video.youtubeId)}`,
+      {
+        headers: YT_BROWSER_HEADERS,
+        signal: AbortSignal.timeout(10000),
+        cache: "no-store",
+      }
+    );
+    if (!res.ok) return video;
+    const html = await res.text();
+    const player = extractBalancedJson(html, [
+      "var ytInitialPlayerResponse =",
+      "ytInitialPlayerResponse =",
+    ]);
+    const micro = (
+      player?.microformat as { playerMicroformatRenderer?: Record<string, unknown> } | undefined
+    )?.playerMicroformatRenderer;
+    const details = player?.videoDetails as Record<string, unknown> | undefined;
+
+    const title =
+      readYtText(micro?.title) ||
+      (typeof details?.title === "string" ? details.title : "") ||
+      video.title;
+    const description =
+      readYtText(micro?.description) ||
+      (typeof details?.shortDescription === "string" ? details.shortDescription : "") ||
+      video.description;
+    const uploadDate =
+      (typeof micro?.uploadDate === "string" && micro.uploadDate) ||
+      (typeof micro?.publishDate === "string" && micro.publishDate) ||
+      video.publishedAt;
+
+    return {
+      ...video,
+      title: title.trim() || video.title,
+      description: description.trim() || video.description,
+      publishedAt: uploadDate,
+    };
+  } catch {
+    return video;
+  }
+}
+
+async function fetchViaRss(channelId: string): Promise<FetchedYoutubeVideo[]> {
+  const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(
+    channelId
+  )}`;
+  const res = await fetch(rssUrl, {
+    headers: {
+      Accept: "application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+      "User-Agent": YT_BROWSER_HEADERS["User-Agent"],
+      "Accept-Language": "en-US,en;q=0.9",
+    },
+    signal: AbortSignal.timeout(12000),
+    cache: "no-store",
+  });
+
+  if (!res.ok) {
+    throw new Error(`HTTP ${res.status} ${res.statusText}`);
+  }
+
+  const xml = await res.text();
+  const entries = xml.match(/<entry>[\s\S]*?<\/entry>/g) || [];
+  if (entries.length === 0) {
+    throw new Error("No video entries found in RSS XML");
+  }
+
+  const videos: FetchedYoutubeVideo[] = [];
+  for (const entryXml of entries) {
+    const idMatch = entryXml.match(/<yt:videoId>([^<]+)<\/yt:videoId>/);
+    const ytId = idMatch?.[1]?.trim();
+    if (!ytId) continue;
+
+    const titleMatch = entryXml.match(/<title>([\s\S]*?)<\/title>/);
+    const publishedMatch = entryXml.match(/<published>([^<]+)<\/published>/);
+    const descMatch = entryXml.match(/<media:description>([\s\S]*?)<\/media:description>/);
+
+    videos.push({
+      youtubeId: ytId,
+      title: decodeXmlEntities(titleMatch?.[1] || "Hospital Video").trim(),
+      description: decodeXmlEntities(descMatch?.[1] || "").trim(),
+      thumbnailUrl: `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg`,
+      publishedAt: (publishedMatch?.[1] || new Date().toISOString()).trim(),
+    });
+  }
+  return videos;
+}
+
+async function fetchViaChannelHtml(channelId: string): Promise<FetchedYoutubeVideo[]> {
+  const seen = new Set<string>();
+  const collected: FetchedYoutubeVideo[] = [];
+  const tabs = ["videos", "streams", "shorts"];
+  let lastError = "";
+
+  for (const tab of tabs) {
+    try {
+      const res = await fetch(
+        `https://www.youtube.com/channel/${encodeURIComponent(channelId)}/${tab}`,
+        {
+          headers: YT_BROWSER_HEADERS,
+          signal: AbortSignal.timeout(15000),
+          cache: "no-store",
+        }
+      );
+      if (!res.ok) {
+        lastError = `HTTP ${res.status} ${res.statusText}`;
+        continue;
+      }
+      const html = await res.text();
+      const initialData = extractBalancedJson(html, [
+        "var ytInitialData =",
+        'window["ytInitialData"] =',
+        "ytInitialData =",
+      ]);
+      if (initialData) {
+        collectVideosFromYtInitialData(initialData, collected, seen);
+      }
+    } catch (err) {
+      lastError = (err as Error).message;
+    }
+  }
+
+  if (collected.length === 0) {
+    throw new Error(lastError || "Could not extract videos from YouTube channel page");
+  }
+
+  // Enrich the newest 15 videos with exact publishDate & full description from watch pages
+  const topCount = Math.min(15, collected.length);
+  const enrichedTop = await Promise.all(
+    collected.slice(0, topCount).map((v) => enrichVideoFromWatchPage(v))
+  );
+  const combined = [...enrichedTop, ...collected.slice(topCount)];
+  combined.sort(
+    (a, b) =>
+      (new Date(b.publishedAt).getTime() || 0) - (new Date(a.publishedAt).getTime() || 0)
+  );
+  return combined;
+}
+
 export async function fetchLatestYoutubeVideos(options?: {
   channelId?: string;
   apiKey?: string;
-}): Promise<{ source: "youtube-api" | "youtube-rss"; channelId: string; videos: FetchedYoutubeVideo[] }> {
+}): Promise<{ source: VideoSyncSource; channelId: string; videos: FetchedYoutubeVideo[] }> {
   const channelId = (options?.channelId || DEFAULT_YOUTUBE_CHANNEL_ID).trim();
   if (!/^UC[a-zA-Z0-9_-]{10,}$/.test(channelId)) {
     throw new Error("Invalid YouTube Channel ID. It should start with 'UC'.");
@@ -381,55 +685,25 @@ export async function fetchLatestYoutubeVideos(options?: {
     return { source: "youtube-api", channelId, videos };
   }
 
-  const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(
-    channelId
-  )}`;
-  const res = await fetch(rssUrl, {
-    headers: {
-      Accept: "application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-      "User-Agent": "KalyanHospitalCMS/1.0 (+https://kalyanhospital.com)",
-    },
-    signal: AbortSignal.timeout(15000),
-    cache: "no-store",
-  });
+  let rssError = "";
+  try {
+    const rssVideos = await fetchViaRss(channelId);
+    if (rssVideos.length > 0) {
+      return { source: "youtube-rss", channelId, videos: rssVideos };
+    }
+  } catch (err) {
+    rssError = (err as Error).message;
+  }
 
-  if (!res.ok) {
+  try {
+    const channelVideos = await fetchViaChannelHtml(channelId);
+    return { source: "youtube-channel", channelId, videos: channelVideos };
+  } catch (err) {
+    const htmlError = (err as Error).message;
     throw new Error(
-      `Failed to fetch YouTube RSS feed (HTTP ${res.status} ${res.statusText}).`
+      `YouTube RSS (${rssError}) and Channel Page (${htmlError}) both failed. You can optionally set YOUTUBE_API_KEY in .env.local or Source Settings to fetch reliably via YouTube Data API v3.`
     );
   }
-
-  const xml = await res.text();
-  const entries = xml.match(/<entry>[\s\S]*?<\/entry>/g) || [];
-  if (entries.length === 0) {
-    throw new Error("No video entries found in the YouTube channel RSS feed.");
-  }
-
-  const videos: FetchedYoutubeVideo[] = [];
-  for (const entryXml of entries) {
-    const idMatch = entryXml.match(/<yt:videoId>([^<]+)<\/yt:videoId>/);
-    const ytId = idMatch?.[1]?.trim();
-    if (!ytId) continue;
-
-    const titleMatch = entryXml.match(/<title>([\s\S]*?)<\/title>/);
-    const publishedMatch = entryXml.match(/<published>([^<]+)<\/published>/);
-    const descMatch = entryXml.match(/<media:description>([\s\S]*?)<\/media:description>/);
-
-    const title = decodeXmlEntities(titleMatch?.[1] || "Hospital Video").trim();
-    const description = decodeXmlEntities(descMatch?.[1] || "").trim();
-    const publishedAt = (publishedMatch?.[1] || new Date().toISOString()).trim();
-    const thumbnailUrl = `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg`;
-
-    videos.push({
-      youtubeId: ytId,
-      title,
-      description,
-      thumbnailUrl,
-      publishedAt,
-    });
-  }
-
-  return { source: "youtube-rss", channelId, videos };
 }
 
 function escapeJsSingleQuoted(input: string): string {

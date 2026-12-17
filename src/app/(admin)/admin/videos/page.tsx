@@ -168,7 +168,7 @@ export default function AdminVideosPage() {
   return (
     <div className="adm-page-fill">
       {/* Compact Stats Header */}
-      <div className="adm-stats-grid" style={{ gridTemplateColumns: "repeat(3, minmax(0, 1fr))" }}>
+      <div className="adm-stats-grid adm-stats-grid-3">
         <div className="adm-stat-card">
           <div className="adm-stat-label">Saved Videos</div>
           <div className="adm-stat-value">{total}</div>
@@ -258,15 +258,13 @@ export default function AdminVideosPage() {
 
         {showSyncSettings && (
           <div
+            className="adm-two-col"
             style={{
               background: "#f8fafc",
               border: "1px solid #e2e8f0",
               borderRadius: 10,
               padding: 12,
               marginBottom: 12,
-              display: "grid",
-              gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
-              gap: 12,
             }}
           >
             <div>
@@ -304,7 +302,7 @@ export default function AdminVideosPage() {
             <table className="adm-table">
               <thead>
                 <tr>
-                  <th style={{ width: "12%" }}>Preview</th>
+                  <th className="adm-hide-mobile" style={{ width: "12%" }}>Preview</th>
                   <th style={{ width: "35%" }}>Title &amp; YouTube ID</th>
                   <th style={{ width: "19%" }}>Category</th>
                   <th className="adm-hide-mobile" style={{ width: "12%" }}>
@@ -328,7 +326,7 @@ export default function AdminVideosPage() {
                     const isBusy = busyId === video.id;
                     return (
                       <tr key={video.id}>
-                        <td>
+                        <td className="adm-hide-mobile">
                           <a
                             href={`https://www.youtube.com/watch?v=${video.youtubeId}`}
                             target="_blank"

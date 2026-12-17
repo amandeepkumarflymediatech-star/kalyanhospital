@@ -3,7 +3,17 @@ import path from "node:path";
 import { NextRequest, NextResponse } from "next/server";
 import { getAdminSession } from "@/lib/admin-auth";
 
-const ALLOWED_EXT = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"]);
+const ALLOWED_EXT = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".avif"]);
+const MIME_TO_EXT: Record<string, string> = {
+  "image/jpeg": ".jpg",
+  "image/jpg": ".jpg",
+  "image/png": ".png",
+  "image/webp": ".webp",
+  "image/gif": ".gif",
+  "image/svg+xml": ".svg",
+  "image/avif": ".avif",
+};
+const MAX_UPLOAD_BYTES = 20 * 1024 * 1024;
 
 export async function POST(req: NextRequest) {
   const session = await getAdminSession();
@@ -26,7 +36,15 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const ext = path.extname(file.name || "").toLowerCase();
+    if (file.size > MAX_UPLOAD_BYTES) {
+      return NextResponse.json(
+        { success: false, message: "Image exceeds 20 MB limit." },
+        { status: 400 }
+      );
+    }
+
+    const rawExt = path.extname(file.name || "").toLowerCase();
+    const ext = ALLOWED_EXT.has(rawExt) ? rawExt : MIME_TO_EXT[file.type.toLowerCase()] || "";
     if (!ALLOWED_EXT.has(ext)) {
       return NextResponse.json(
         { success: false, message: "Unsupported image format." },
@@ -35,7 +53,7 @@ export async function POST(req: NextRequest) {
     }
 
     const safeBase = path
-      .basename(file.name, ext)
+      .basename(file.name || "media", rawExt)
       .toLowerCase()
       .replace(/[^a-z0-9-]+/g, "-")
       .replace(/^-|-$/g, "")

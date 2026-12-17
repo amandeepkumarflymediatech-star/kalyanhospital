@@ -22,6 +22,12 @@ export default function AdminMediaPage() {
   const [loading, setLoading] = useState(true);
   const [uploading, setUploading] = useState(false);
   const [copiedUrl, setCopiedUrl] = useState("");
+  const [notice, setNotice] = useState<{ type: "ok" | "err"; text: string } | null>(null);
+
+  const showNotice = (type: "ok" | "err", text: string) => {
+    setNotice({ type, text });
+    setTimeout(() => setNotice(null), 5000);
+  };
 
   const loadMedia = useCallback(async () => {
     setLoading(true);
@@ -56,17 +62,29 @@ export default function AdminMediaPage() {
     const file = e.target.files?.[0];
     if (!file) return;
     setUploading(true);
+    setNotice(null);
     try {
       const fd = new FormData();
       fd.append("file", file);
       fd.append("folder", "general");
       const res = await fetch("/api/admin/upload", { method: "POST", body: fd });
-      if (res.ok) {
-        setPage(1);
-        loadMedia();
+      const data = (await res.json().catch(() => ({}))) as {
+        success?: boolean;
+        url?: string;
+        message?: string;
+      };
+      if (!res.ok || !data.url) {
+        showNotice("err", data.message || `Upload failed (HTTP ${res.status}).`);
+        return;
       }
+      showNotice("ok", `Uploaded ${data.url}`);
+      setPage(1);
+      await loadMedia();
+    } catch {
+      showNotice("err", "Network error while uploading image.");
     } finally {
       setUploading(false);
+      e.target.value = "";
     }
   }
 
@@ -78,6 +96,16 @@ export default function AdminMediaPage() {
 
   return (
     <div className="adm-card adm-card-fill">
+      {notice && (
+        <div
+          className={`adm-notice ${
+            notice.type === "ok" ? "adm-notice-ok" : "adm-notice-err"
+          }`}
+        >
+          {notice.text}
+        </div>
+      )}
+
       <div className="adm-toolbar">
         <div className="adm-toolbar-group">
           <input

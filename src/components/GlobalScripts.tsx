@@ -340,11 +340,11 @@ export function GlobalScripts({ turnstileSiteKey = "" }: GlobalScriptsProps) {
   return (
     <>
       <Script src="/assets/js/script.js?v=1794994878" strategy="afterInteractive" />
-      <Script src="/chatbot/chatbot.js" strategy="afterInteractive" />
+      <Script src="/chatbot/chatbot.js" strategy="lazyOnload" />
       {Boolean(turnstileSiteKey) && (
         <Script
           src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=kalyanRenderAllTurnstiles"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
       )}
     </>

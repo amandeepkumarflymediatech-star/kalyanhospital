@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { cache } from "react";
 import type { Metadata } from "next";
 import type { RowDataPacket } from "mysql2/promise";
 import { dbExecute, dbQuery, ensureSchemaUpgrades, isMysqlConfigured } from "@/lib/db";
@@ -174,12 +175,34 @@ let cachedFallbackSeo: SeoInventory | null = null;
 let cachedFallbackGlobals: SiteGlobals | null = null;
 const fallbackPageCache = new Map<string, PageRecord>();
 
+const TTL_MS = 60_000;
+interface TimedEntry<T> {
+  value: T;
+  expiresAt: number;
+}
+let cachedGlobalsLive: TimedEntry<SiteGlobals> | null = null;
+const cachedPagesLive = new Map<string, TimedEntry<PageRecord | null>>();
+let cachedCustomBlogsLive: TimedEntry<CustomBlogSummary[]> | null = null;
+const webpExistsCache = new Map<string, boolean>();
+
+declare global {
+  var __kalyanCacheEpoch: number | undefined;
+}
+
+export function getCacheEpoch(): number {
+  return globalThis.__kalyanCacheEpoch || 0;
+}
+
 export function invalidateLocalDataCache(): void {
   cachedFallbackIndex = null;
   cachedFallbackRouteMap = null;
   cachedFallbackSeo = null;
   cachedFallbackGlobals = null;
   fallbackPageCache.clear();
+  cachedGlobalsLive = null;
+  cachedPagesLive.clear();
+  cachedCustomBlogsLive = null;
+  globalThis.__kalyanCacheEpoch = (globalThis.__kalyanCacheEpoch || 0) + 1;
 }
 
 export function getFallbackIndex(): PageIndexEntry[] {
@@ -243,7 +266,11 @@ export function normalizeRoute(
   return cleanPath;
 }
 
-export async function getSiteGlobals(): Promise<SiteGlobals> {
+async function loadSiteGlobalsUncached(): Promise<SiteGlobals> {
+  if (cachedGlobalsLive && cachedGlobalsLive.expiresAt > Date.now()) {
+    return cachedGlobalsLive.value;
+  }
+
   if (isMysqlConfigured()) {
     try {
       await ensureSchemaUpgrades();
@@ -266,7 +293,7 @@ export async function getSiteGlobals(): Promise<SiteGlobals> {
       );
       if (rows.length > 0) {
         const r = rows[0];
-        return {
+        const value: SiteGlobals = {
           headerHtml: r.header_html,
           footerHtml: r.footer_html,
           mobileStickyFooterHtml: r.mobile_sticky_footer_html,
@@ -280,6 +307,8 @@ export async function getSiteGlobals(): Promise<SiteGlobals> {
           navLinks: parseJsonCol(r.nav_links_json, []),
           footerLinks: parseJsonCol(r.footer_links_json, []),
         };
+        cachedGlobalsLive = { value, expiresAt: Date.now() + TTL_MS };
+        return value;
       }
     } catch (err) {
       console.warn(
@@ -309,10 +338,18 @@ export async function getSiteGlobals(): Promise<SiteGlobals> {
       hospitalJsonLd: raw.hospitalJsonLd || [],
     };
   }
+  cachedGlobalsLive = { value: cachedFallbackGlobals, expiresAt: Date.now() + TTL_MS };
   return cachedFallbackGlobals;
 }
 
-export async function getPageByRoute(route: string): Promise<PageRecord | null> {
+export const getSiteGlobals = cache(loadSiteGlobalsUncached);
+
+async function loadPageByRouteUncached(route: string): Promise<PageRecord | null> {
+  const cached = cachedPagesLive.get(route);
+  if (cached && cached.expiresAt > Date.now()) {
+    return cached.value;
+  }
+
   if (isMysqlConfigured()) {
     try {
       await ensureSchemaUpgrades();
@@ -366,7 +403,7 @@ export async function getPageByRoute(route: string): Promise<PageRecord | null> 
       if (rows.length > 0) {
         const r = rows[0];
         const isBlogIndex = r.slug === "blog" || r.slug.startsWith("blog__");
-        return {
+        const rec: PageRecord = {
           url: r.url,
           finalUrl: r.url,
           slug: r.slug,
@@ -414,7 +451,11 @@ export async function getPageByRoute(route: string): Promise<PageRecord | null> 
             scripts: parseJsonCol(r.scripts_json, []),
           },
         };
+        cachedPagesLive.set(route, { value: rec, expiresAt: Date.now() + TTL_MS });
+        return rec;
       }
+      cachedPagesLive.set(route, { value: null, expiresAt: Date.now() + TTL_MS });
+      return null;
     } catch (err) {
       console.warn(
         "[site-data] MySQL getPageByRoute failed, falling back to JSON:",
@@ -429,11 +470,14 @@ export async function getPageByRoute(route: string): Promise<PageRecord | null> 
     entry = map.get(route.split("?")[0]);
   }
   if (!entry || entry.status >= 400) {
+    cachedPagesLive.set(route, { value: null, expiresAt: Date.now() + TTL_MS });
     return null;
   }
 
   if (fallbackPageCache.has(entry.slug)) {
-    return fallbackPageCache.get(entry.slug)!;
+    const cachedPage = fallbackPageCache.get(entry.slug)!;
+    cachedPagesLive.set(route, { value: cachedPage, expiresAt: Date.now() + TTL_MS });
+    return cachedPage;
   }
 
   const filePath = path.join(DATA_DIR, entry.dataFile);
@@ -454,8 +498,11 @@ export async function getPageByRoute(route: string): Promise<PageRecord | null> 
     viewCount,
   };
   fallbackPageCache.set(entry.slug, enriched);
+  cachedPagesLive.set(route, { value: enriched, expiresAt: Date.now() + TTL_MS });
   return enriched;
 }
+
+export const getPageByRoute = cache(loadPageByRouteUncached);
 
 export async function getCustomBlogs(): Promise<CustomBlogSummary[]> {
   if (isMysqlConfigured()) {
@@ -669,6 +716,50 @@ export function rewriteLocalUrls(html: string): string {
     );
 }
 
+function resolveWebpAssetPath(src: string): string {
+  if (!src.startsWith("/assets/images/")) return src;
+  const cleanSrc = src.split("?")[0];
+  const webpRel = cleanSrc.replace(/\.(png|jpe?g)$/i, ".webp");
+  if (webpRel === cleanSrc) return src;
+
+  let exists = webpExistsCache.get(webpRel);
+  if (exists === undefined) {
+    exists = fs.existsSync(path.join(process.cwd(), "public", webpRel.replace(/^\/+/, "")));
+    webpExistsCache.set(webpRel, exists);
+  }
+  return exists ? webpRel : src;
+}
+
+export function optimizeHtmlImages(
+  html: string,
+  options?: { lazyBelowFold?: boolean }
+): string {
+  if (!html) return "";
+  const lazyBelowFold = Boolean(options?.lazyBelowFold);
+
+  return html.replace(/<img\b([^>]*)>/gi, (full, attrs: string) => {
+    let nextAttrs = attrs.replace(
+      /\bsrc=(["'])(\/assets\/images\/[^"']+\.(?:png|jpe?g)(?:\?[^"']*)?)\1/i,
+      (_m, quote: string, srcVal: string) => `src=${quote}${resolveWebpAssetPath(srcVal)}${quote}`
+    );
+
+    if (!/\bdecoding=/i.test(nextAttrs)) {
+      nextAttrs += ' decoding="async"';
+    }
+
+    if (
+      lazyBelowFold &&
+      !/\bloading=/i.test(nextAttrs) &&
+      !/\bfetchpriority=["']high["']/i.test(nextAttrs) &&
+      !/id=["']homeModalImg["']/i.test(nextAttrs)
+    ) {
+      nextAttrs += ' loading="lazy"';
+    }
+
+    return `<img${nextAttrs}>`;
+  });
+}
+
 /**
  * Normalizes known structural glitches in migrated/DB page HTML:
  * 1. Strips accidental embedded footer / sticky-action blocks (prevents double footer).
@@ -757,7 +848,7 @@ export function sanitizeMigratedMainHtml(html: string): string {
     );
   }
 
-  return out;
+  return optimizeHtmlImages(out, { lazyBelowFold: true });
 }
 
 function firstString(val: string | string[] | undefined): string | undefined {

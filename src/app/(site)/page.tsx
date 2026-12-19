@@ -1,7 +1,12 @@
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { buildNextMetadata, getPageByRoute, rewriteLocalUrls } from "@/lib/site-data";
+import {
+  buildNextMetadata,
+  getPageByRoute,
+  rewriteLocalUrls,
+  sanitizeMigratedMainHtml,
+} from "@/lib/site-data";
 import { getActiveFaqs, injectDynamicHomeFaqs } from "@/lib/faqs-store";
 import { PageHtmlContent } from "@/components/PageHtmlContent";
 import { HomeScripts } from "@/components/HomeScripts";
@@ -17,7 +22,10 @@ export default async function HomePage() {
   if (!page) notFound();
 
   const faqs = await getActiveFaqs("home");
-  const mainHtml = injectDynamicHomeFaqs(rewriteLocalUrls(page.content.mainHtml), faqs);
+  const mainHtml = injectDynamicHomeFaqs(
+    sanitizeMigratedMainHtml(rewriteLocalUrls(page.content.mainHtml)),
+    faqs
+  );
 
   return (
     <>

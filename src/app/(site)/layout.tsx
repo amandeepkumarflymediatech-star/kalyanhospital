@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import React from "react";
+import { Montserrat, Open_Sans } from "next/font/google";
 import { headers } from "next/headers";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -11,6 +12,20 @@ import { getSiteGlobals } from "@/lib/site-data";
 import { getHeadJsonLdForRoute } from "@/lib/head-schema";
 import { getTurnstileConfig } from "@/lib/turnstile";
 import "./globals.css";
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-montserrat",
+});
+
+const openSans = Open_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-open-sans",
+});
 
 export const dynamic = "force-dynamic";
 
@@ -36,12 +51,17 @@ export const metadata: Metadata = {
 };
 
 const CRITICAL_ABOVE_FOLD_CSS = `
-:root{--primary-red:#b31b1b;--primary-red-dark:#8e1414;--secondary-dark:#1e293b;--secondary-slate:#334155;--border-color:#e2e8f0;--bg-light:#f8fafc;--font-sans:'Open Sans',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+:root{--primary-red:#b31b1b;--primary-red-dark:#8e1414;--accent-color:#db261d;--primary-color:#1F2937;--secondary-dark:#1e293b;--secondary-slate:#334155;--border-color:#e2e8f0;--bg-light:#f8fafc;--primary-font:var(--font-montserrat),'Montserrat',sans-serif;--secondary-font:var(--font-open-sans),'Open Sans',sans-serif;--font-sans:var(--font-open-sans),'Open Sans',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{font-size:16px;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--font-sans);background:#f8fafc;color:#1f2937;line-height:1.6;overflow-x:clip}
+h1,h2,h3,h4,h5,h6{font-family:var(--primary-font);margin-top:0}
 img{max-width:100%;height:auto}
+a{text-decoration:none}
+.fa-solid,.fa-regular,.fa-brands,.fas,.far,.fab{display:inline-block;width:1.25em;text-align:center}
 .container{width:100%;max-width:1240px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px}
+.position-relative{position:relative}.position-absolute{position:absolute}.z-1{z-index:1}.d-flex{display:flex}.d-block{display:block}.flex-wrap{flex-wrap:wrap}.gap-3{gap:1rem}.align-items-center{align-items:center}.text-center{text-align:center}.img-fluid{max-width:100%;height:auto}.me-2{margin-right:.5rem}.text-warning{color:#f59e0b}
+.cs_mb_8{margin-bottom:8px}.cs_mb_12{margin-bottom:12px}.cs_mb_16{margin-bottom:16px}.cs_mb_24{margin-bottom:24px}.cs_mb_32{margin-bottom:32px}
 .site-header{width:100%;position:relative;z-index:1000;background:#fff}
 .site-header ul,.site-header ol{list-style:none;margin:0;padding:0}
 .site-header a{text-decoration:none}
@@ -79,7 +99,28 @@ img{max-width:100%;height:auto}
 .site-header .dropdown-menu,.site-header .nested-dropdown-menu{position:absolute;opacity:0;visibility:hidden;pointer-events:none}
 .site-header .mobile-menu-toggle .hamburger-icon-close{display:none}
 .cs_preloader{display:none!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important}
-.kalyan-homepage .cs_hero_style_2,.kalyan-homepage .cs_hero_award_edition{height:auto!important;min-height:0!important;padding:20px 0 36px!important}
+.kalyan-homepage .cs_hero_style_2,.kalyan-homepage .cs_hero_award_edition{background:radial-gradient(circle at 82% 25%,rgba(254,240,138,.32) 0%,rgba(255,255,255,0) 55%),radial-gradient(circle at 12% 80%,rgba(254,205,211,.28) 0%,rgba(255,255,255,0) 50%),linear-gradient(135deg,#f8fafc 0%,#fff 50%,#f1f5f9 100%)!important;position:relative!important;overflow:hidden!important;width:100%!important;height:auto!important;min-height:0!important;padding:20px 0 36px!important}
+.cs_hero_award_edition .container{width:100%!important;max-width:1280px!important;margin-left:auto!important;margin-right:auto!important;padding-left:24px!important;padding-right:24px!important}
+.cs_hero_award_edition .cs_hero_content{display:grid!important;grid-template-columns:1.15fr .85fr!important;gap:40px!important;align-items:center!important;width:100%!important}
+.cs_hero_award_edition .cs_hero_text{width:100%!important;max-width:640px!important;padding-block:10px 14px!important;margin:0!important;z-index:2!important}
+.cs_hero_award_pill{display:inline-flex!important;align-items:center!important;gap:8px!important;background:rgba(179,27,27,.08)!important;border:1px solid rgba(179,27,27,.22)!important;color:#b31b1b!important;font-size:.84rem!important;font-weight:700!important;text-transform:uppercase!important;letter-spacing:.06em!important;padding:6px 16px!important;border-radius:30px!important}
+.cs_hero_award_edition .cs_hero_title{color:#0f172a!important;font-size:clamp(2.1rem,3.4vw,3.1rem)!important;font-weight:700!important;line-height:1.15!important;letter-spacing:-.025em!important;margin-bottom:8px!important}
+.cs_hero_award_edition .cs_hero_dr_name{color:#b31b1b!important;font-size:clamp(1.9rem,3.1vw,2.7rem)!important;font-weight:800!important;letter-spacing:-.02em!important;margin-top:6px!important;display:block!important}
+.cs_hero_award_headline{color:#1e293b!important;font-size:clamp(1.05rem,1.25vw,1.2rem)!important;font-weight:600!important;line-height:1.48!important;margin-bottom:14px!important}
+.cs_hero_award_headline .cs_highlight_accent{color:#b31b1b!important;font-weight:700!important}
+.cs_hero_award_edition .cs_hero_desc{color:#475569!important;font-size:16px!important;line-height:1.65!important;max-width:580px!important;margin-bottom:24px!important}
+.cs_hero_trust_row{display:flex!important;flex-wrap:wrap!important;gap:10px 16px!important;margin-bottom:28px!important}
+.cs_hero_trust_item{display:inline-flex!important;align-items:center!important;gap:8px!important;background:#fff!important;border:1px solid #e2e8f0!important;padding:6px 14px!important;border-radius:20px!important;font-size:.85rem!important;font-weight:600!important;color:#334155!important}
+.cs_hero_trust_item i{color:#10b981!important}
+.cs_btn_style_1{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 25px;position:relative;overflow:hidden;border-radius:5px;font-weight:600}
+.cs_accent_bg{background-color:#db261d}.cs_white_bg{background-color:#fff}.cs_white_color{color:#fff}.cs_primary_color{color:#1F2937}.cs_radius_5{border-radius:5px}
+.cs_hero_btn_outline{background:#fff!important;border:1.5px solid #cbd5e1!important;color:#1e293b!important}
+.cs_hero_opd_strip{display:inline-flex!important;align-items:center!important;gap:10px!important;background:rgba(255,255,255,.92)!important;border:1px solid #e2e8f0!important;padding:7px 18px!important;border-radius:20px!important;font-size:.82rem!important;color:#475569!important}
+.cs_hero_opd_strip .cs_dot{width:8px!important;height:8px!important;border-radius:50%!important;background:#10b981!important;display:inline-block!important}
+.cs_hero_award_img_wrapper{position:relative!important;display:flex!important;justify-content:center!important;align-items:center!important;padding:10px 15px!important;z-index:2!important}
+.cs_award_graphic_container{position:relative!important;max-width:500px!important;width:100%!important;display:flex!important;justify-content:center!important}
+.cs_hero_award_img{width:100%!important;max-width:474px!important;max-height:540px!important;height:auto!important;aspect-ratio:474/560;object-fit:contain!important;display:block!important}
+.cs_hero_shape_1,.cs_hero_shape_2,.cs_hero_shape_3{position:absolute;pointer-events:none;opacity:.4}
 .site-footer{background:#0f172a;color:#cbd5e1}
 .site-footer ul,.site-footer ol{list-style:none;margin:0;padding:0}
 .site-footer a{text-decoration:none;color:inherit}
@@ -89,6 +130,24 @@ img{max-width:100%;height:auto}
 @media(min-width:1025px){.mobile-menu-backdrop,.mobile-nav-header,.mobile-submenu-toggle,.nav-item-appointment-cta{display:none!important}}
 @media(min-width:769px){.mobile-sticky-footer{display:none!important}}
 @media(max-width:768px){.sticky-left-actions{display:none!important}}
+@media(max-width:991px){
+.kalyan-homepage .cs_hero_style_2,.kalyan-homepage .cs_hero_award_edition{padding:14px 0 28px!important}
+.cs_hero_award_edition .container{padding-left:20px!important;padding-right:20px!important}
+.cs_hero_award_edition .cs_hero_content{grid-template-columns:1fr!important;gap:36px!important}
+.cs_hero_award_edition .cs_hero_text{max-width:100%!important;padding-block:4px 10px!important}
+.cs_award_graphic_container{max-width:440px!important;margin:0 auto!important}
+.cs_hero_award_img{max-height:400px!important}
+}
+@media(max-width:767px){
+.cs_hero_title,.kalyan-homepage .cs_hero_title{font-size:25px!important;line-height:1.25!important}
+.cs_hero_award_headline,.kalyan-homepage .cs_hero_award_headline{font-size:15px!important;line-height:1.45!important}
+.cs_hero_desc,.kalyan-homepage .cs_hero_desc{font-size:14px!important;line-height:1.55!important;margin-bottom:20px!important}
+.cs_btn_style_1{padding:10px 20px}
+}
+@media(max-width:575px){
+.cs_hero_award_edition .cs_hero_dr_name{font-size:1.6rem!important}
+.cs_hero_award_img{max-height:320px!important}
+}
 @media(max-width:1024px){
 .site-header{position:sticky;top:0;z-index:1050;box-shadow:0 2px 10px rgba(0,0,0,.08)}
 .site-header .header-layer-2,.site-header .contact-email{display:none!important}
@@ -119,8 +178,31 @@ export default async function SiteRootLayout({
   const search = reqHeaders.get("x-kalyan-search") || "";
   const headJsonLd = await getHeadJsonLdForRoute(pathname, search);
 
+  const asyncCssHrefs =
+    normPath === "/"
+      ? [
+          "/assets/hospil-v2/assets/css/bootstrap.min.css",
+          "/assets/hospil-v2/assets/css/style.css?v=2.5",
+          "/assets/hospil-v2/assets/css/kalyan-brand.css?v=2.6",
+          "/assets/css/style.css?v=1795000810",
+          "/assets/hospil-v2/assets/css/fontawesome.min.css",
+          "/assets/hospil-v2/assets/css/choices.min.css",
+          "/assets/hospil-v2/assets/css/flatpickr.min.css",
+          "/assets/hospil-v2/assets/css/odometer.min.css",
+          "/assets/hospil-v2/assets/css/swiper.min.css",
+        ]
+      : ["/assets/hospil-v2/assets/css/fontawesome.min.css"];
+
+  const asyncCssBootstrapScript = `(function(){var urls=${JSON.stringify(
+    asyncCssHrefs
+  )};for(var i=0;i<urls.length;i++){var l=document.createElement('link');l.rel='stylesheet';l.href=urls[i];l.media='print';l.onload=(function(el){return function(){el.media='all';};})(l);document.head.appendChild(l);setTimeout((function(el){return function(){if(el.media!=='all')el.media='all';};})(l),3000);}})();`;
+
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${montserrat.variable} ${openSans.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         <meta name="referrer" content="strict-origin-when-cross-origin" />
         <script
@@ -133,71 +215,26 @@ export default async function SiteRootLayout({
           id="kalyan-critical-css"
           dangerouslySetInnerHTML={{ __html: CRITICAL_ABOVE_FOLD_CSS }}
         />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
-          precedence="vendor"
-        />
-        <link
-          rel="stylesheet"
-          href="/assets/hospil-v2/assets/css/fontawesome.min.css"
-          precedence="vendor"
-        />
-        {normPath !== "/" && (
+        {normPath === "/" && (
           <link
-            rel="stylesheet"
-            href="/assets/css/tailwind-pages.css"
-            precedence="tailwind"
+            rel="preload"
+            as="image"
+            href="/assets/images/hero-award-proud-moment.webp"
+            type="image/webp"
+            fetchPriority="high"
           />
         )}
-        <link
-          rel="stylesheet"
-          href="/assets/css/style.css?v=1795000810"
-          precedence="main"
-        />
-        {normPath === "/" && (
+        {normPath !== "/" && (
           <>
             <link
-              rel="preload"
-              as="image"
-              href="/assets/images/hero-award-proud-moment.webp"
+              rel="stylesheet"
+              href="/assets/css/tailwind-pages.css"
+              precedence="tailwind"
             />
             <link
               rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/bootstrap.min.css"
-              precedence="vendor"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/style.css?v=2.5"
+              href="/assets/css/style.css?v=1795000810"
               precedence="main"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/kalyan-brand.css?v=2.6"
-              precedence="brand"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/choices.min.css"
-              precedence="vendor"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/flatpickr.min.css"
-              precedence="vendor"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/odometer.min.css"
-              precedence="vendor"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/swiper.min.css"
-              precedence="vendor"
             />
           </>
         )}
@@ -215,6 +252,7 @@ export default async function SiteRootLayout({
             precedence="brand"
           />
         )}
+        <script dangerouslySetInnerHTML={{ __html: asyncCssBootstrapScript }} />
         <CustomHeadScripts html={globals.customHeadScripts} />
         <JsonLdScripts items={headJsonLd} />
       </head>

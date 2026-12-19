@@ -710,6 +710,7 @@ export async function upsertAdminPage(
         JSON.stringify(scripts),
       ]
     );
+    invalidateLocalDataCache();
     return { route, slug: cleanSlug };
   }
 
@@ -856,6 +857,7 @@ export async function deleteAdminPage(slug: string): Promise<{ route: string }> 
     if (res.affectedRows === 0) {
       throw new Error(`Page "/${cleanSlug}/" not found.`);
     }
+    invalidateLocalDataCache();
     return { route };
   }
 
@@ -914,6 +916,7 @@ export async function saveGlobalScriptsConfig(input: {
       "UPDATE site_globals SET custom_head_scripts = ?, custom_footer_scripts = ? WHERE id = 1",
       [input.customHeadScripts || "", input.customFooterScripts || ""]
     );
+    invalidateLocalDataCache();
     return;
   }
 
@@ -1254,6 +1257,7 @@ export async function saveCrawlerFilesConfig(input: {
       "UPDATE site_globals SET robots_txt = ?, llms_txt = ? WHERE id = 1",
       [input.robotsTxt || "", input.llmsTxt || ""]
     );
+    invalidateLocalDataCache();
     return;
   }
 
@@ -1278,6 +1282,7 @@ export async function saveTurnstileConfig(input: {
       "UPDATE site_globals SET turnstile_site_key = ?, turnstile_secret_key = ? WHERE id = 1",
       [input.turnstileSiteKey.trim(), input.turnstileSecretKey.trim()]
     );
+    invalidateLocalDataCache();
     return;
   }
 

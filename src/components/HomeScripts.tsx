@@ -41,8 +41,23 @@ function loadScriptOnce(src: string): Promise<void> {
 export function HomeScripts() {
   useEffect(() => {
     let cancelled = false;
+    let started = false;
+    let timerId: ReturnType<typeof setTimeout> | null = null;
+    const interactionEvents: Array<keyof WindowEventMap> = [
+      "scroll",
+      "pointerdown",
+      "touchstart",
+      "keydown",
+    ];
 
     async function loadParallelWaves() {
+      if (started || cancelled) return;
+      started = true;
+      for (const evt of interactionEvents) {
+        window.removeEventListener(evt, startLoad);
+      }
+      if (timerId !== null) clearTimeout(timerId);
+
       for (const batch of HOME_SCRIPT_BATCHES) {
         if (cancelled) return;
         await Promise.all(batch.map(loadScriptOnce));
@@ -69,10 +84,21 @@ export function HomeScripts() {
       }
     }
 
-    loadParallelWaves();
+    function startLoad() {
+      void loadParallelWaves();
+    }
+
+    for (const evt of interactionEvents) {
+      window.addEventListener(evt, startLoad, { passive: true, once: true });
+    }
+    timerId = setTimeout(startLoad, 1800);
 
     return () => {
       cancelled = true;
+      if (timerId !== null) clearTimeout(timerId);
+      for (const evt of interactionEvents) {
+        window.removeEventListener(evt, startLoad);
+      }
     };
   }, []);
 

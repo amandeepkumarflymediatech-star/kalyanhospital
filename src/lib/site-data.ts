@@ -184,6 +184,89 @@ let cachedGlobalsLive: TimedEntry<SiteGlobals> | null = null;
 const cachedPagesLive = new Map<string, TimedEntry<PageRecord | null>>();
 let cachedCustomBlogsLive: TimedEntry<CustomBlogSummary[]> | null = null;
 const webpExistsCache = new Map<string, boolean>();
+const imageDimsCache = new Map<string, { width: number; height: number } | null>();
+
+function readLocalImageDimensions(src: string): { width: number; height: number } | null {
+  if (!src.startsWith("/")) return null;
+  const cleanSrc = src.split("?")[0];
+  if (imageDimsCache.has(cleanSrc)) {
+    return imageDimsCache.get(cleanSrc)!;
+  }
+
+  const filePath = path.join(process.cwd(), "public", cleanSrc.replace(/^\/+/, ""));
+  let dims: { width: number; height: number } | null = null;
+  try {
+    if (fs.existsSync(filePath)) {
+      const ext = path.extname(filePath).toLowerCase();
+      if (ext === ".svg") {
+        const txt = fs.readFileSync(filePath, "utf8").slice(0, 600);
+        const w = txt.match(/\bwidth=["']([\d.]+)/i);
+        const h = txt.match(/\bheight=["']([\d.]+)/i);
+        if (w && h) {
+          dims = { width: Math.round(Number(w[1])), height: Math.round(Number(h[1])) };
+        } else {
+          const vb = txt.match(
+            /viewBox=["']\s*[\d.-]+\s+[\d.-]+\s+([\d.]+)\s+([\d.]+)/i
+          );
+          if (vb) {
+            dims = { width: Math.round(Number(vb[1])), height: Math.round(Number(vb[2])) };
+          }
+        }
+      } else {
+        const buf = fs.readFileSync(filePath);
+        if (ext === ".webp" && buf.length >= 30) {
+          const chunk = buf.toString("ascii", 12, 16);
+          if (chunk === "VP8X") {
+            dims = {
+              width: 1 + (buf[24] | (buf[25] << 8) | (buf[26] << 16)),
+              height: 1 + (buf[27] | (buf[28] << 8) | (buf[29] << 16)),
+            };
+          } else if (chunk === "VP8 ") {
+            dims = {
+              width: buf.readUInt16LE(26) & 0x3fff,
+              height: buf.readUInt16LE(28) & 0x3fff,
+            };
+          } else if (chunk === "VP8L") {
+            const b = buf.readUInt32LE(21);
+            dims = {
+              width: (b & 0x3fff) + 1,
+              height: ((b >> 14) & 0x3fff) + 1,
+            };
+          }
+        } else if (ext === ".png" && buf.length >= 24) {
+          dims = { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+        } else if ((ext === ".jpg" || ext === ".jpeg") && buf.length >= 4) {
+          let i = 2;
+          while (i + 9 < buf.length) {
+            if (buf[i] !== 0xff) {
+              i++;
+              continue;
+            }
+            const marker = buf[i + 1];
+            const segLen = buf.readUInt16BE(i + 2);
+            if (
+              marker === 0xc0 ||
+              marker === 0xc1 ||
+              marker === 0xc2
+            ) {
+              dims = {
+                height: buf.readUInt16BE(i + 5),
+                width: buf.readUInt16BE(i + 7),
+              };
+              break;
+            }
+            i += 2 + segLen;
+          }
+        }
+      }
+    }
+  } catch {
+    dims = null;
+  }
+
+  imageDimsCache.set(cleanSrc, dims);
+  return dims;
+}
 
 declare global {
   var __kalyanCacheEpoch: number | undefined;
@@ -737,11 +820,28 @@ export function optimizeHtmlImages(
   if (!html) return "";
   const lazyBelowFold = Boolean(options?.lazyBelowFold);
 
-  return html.replace(/<img\b([^>]*)>/gi, (full, attrs: string) => {
+  return html.replace(/<img\b([^>]*)>/gi, (_full, attrs: string) => {
+    let resolvedSrc = "";
     let nextAttrs = attrs.replace(
-      /\bsrc=(["'])(\/assets\/images\/[^"']+\.(?:png|jpe?g)(?:\?[^"']*)?)\1/i,
-      (_m, quote: string, srcVal: string) => `src=${quote}${resolveWebpAssetPath(srcVal)}${quote}`
+      /\bsrc=(["'])(\/[^"']+)\1/i,
+      (_m, quote: string, srcVal: string) => {
+        resolvedSrc = srcVal.startsWith("/assets/images/")
+          ? resolveWebpAssetPath(srcVal)
+          : srcVal;
+        return `src=${quote}${resolvedSrc}${quote}`;
+      }
     );
+
+    if (
+      resolvedSrc &&
+      (!/\bwidth=/i.test(nextAttrs) || !/\bheight=/i.test(nextAttrs))
+    ) {
+      const dims = readLocalImageDimensions(resolvedSrc);
+      if (dims && dims.width > 0 && dims.height > 0) {
+        if (!/\bwidth=/i.test(nextAttrs)) nextAttrs += ` width="${dims.width}"`;
+        if (!/\bheight=/i.test(nextAttrs)) nextAttrs += ` height="${dims.height}"`;
+      }
+    }
 
     if (!/\bdecoding=/i.test(nextAttrs)) {
       nextAttrs += ' decoding="async"';

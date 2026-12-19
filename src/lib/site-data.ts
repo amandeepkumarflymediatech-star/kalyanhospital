@@ -844,7 +844,9 @@ export function optimizeHtmlImages(
     }
 
     if (!/\bdecoding=/i.test(nextAttrs)) {
-      nextAttrs += ' decoding="async"';
+      nextAttrs += /\bfetchpriority=["']high["']/i.test(nextAttrs)
+        ? ' decoding="sync"'
+        : ' decoding="async"';
     }
 
     if (

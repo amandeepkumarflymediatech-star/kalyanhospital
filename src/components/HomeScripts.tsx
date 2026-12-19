@@ -5,16 +5,8 @@ import React, { useEffect } from "react";
 const HOME_SCRIPT_BATCHES = [
   [
     "/assets/hospil-v2/assets/js/jquery.min.js",
-    "/assets/hospil-v2/assets/js/gsap.min.js",
-    "/assets/hospil-v2/assets/js/lenis.min.js",
     "/assets/hospil-v2/assets/js/swiper.min.js",
-    "/assets/hospil-v2/assets/js/choices.min.js",
-    "/assets/hospil-v2/assets/js/flatpickr.js",
     "/assets/hospil-v2/assets/js/odometer.min.js",
-  ],
-  [
-    "/assets/hospil-v2/assets/js/SplitText.min.js?v=1794994883",
-    "/assets/hospil-v2/assets/js/ScrollTrigger.min.js",
   ],
   ["/assets/hospil-v2/assets/js/main.js?v=1794994883"],
 ];
@@ -48,6 +40,7 @@ export function HomeScripts() {
       "pointerdown",
       "touchstart",
       "keydown",
+      "mousemove",
     ];
 
     async function loadParallelWaves() {
@@ -91,7 +84,7 @@ export function HomeScripts() {
     for (const evt of interactionEvents) {
       window.addEventListener(evt, startLoad, { passive: true, once: true });
     }
-    timerId = setTimeout(startLoad, 1800);
+    timerId = setTimeout(startLoad, 3500);
 
     return () => {
       cancelled = true;

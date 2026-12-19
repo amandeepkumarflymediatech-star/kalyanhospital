@@ -139,8 +139,6 @@ export default async function SiteRootLayout({
     normPath === "/"
       ? [
           "/assets/hospil-v2/assets/css/fontawesome.min.css",
-          "/assets/hospil-v2/assets/css/choices.min.css",
-          "/assets/hospil-v2/assets/css/flatpickr.min.css",
           "/assets/hospil-v2/assets/css/odometer.min.css",
           "/assets/hospil-v2/assets/css/swiper.min.css",
         ]

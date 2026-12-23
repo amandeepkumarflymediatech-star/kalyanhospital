@@ -537,8 +537,6 @@ async function loadPageByRouteUncached(route: string): Promise<PageRecord | null
         cachedPagesLive.set(route, { value: rec, expiresAt: Date.now() + TTL_MS });
         return rec;
       }
-      cachedPagesLive.set(route, { value: null, expiresAt: Date.now() + TTL_MS });
-      return null;
     } catch (err) {
       console.warn(
         "[site-data] MySQL getPageByRoute failed, falling back to JSON:",

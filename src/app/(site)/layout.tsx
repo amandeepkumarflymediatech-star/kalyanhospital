@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import React from "react";
-import { Montserrat, Open_Sans } from "next/font/google";
 import { headers } from "next/headers";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -12,20 +11,6 @@ import { getSiteGlobals } from "@/lib/site-data";
 import { getHeadJsonLdForRoute } from "@/lib/head-schema";
 import { getTurnstileConfig } from "@/lib/turnstile";
 import "./globals.css";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  display: "swap",
-  variable: "--font-montserrat",
-});
-
-const openSans = Open_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-  variable: "--font-open-sans",
-});
 
 export const dynamic = "force-dynamic";
 
@@ -51,7 +36,7 @@ export const metadata: Metadata = {
 };
 
 const CRITICAL_ABOVE_FOLD_CSS = `
-:root{--primary-red:#b31b1b;--primary-red-dark:#8e1414;--secondary-dark:#1e293b;--secondary-slate:#334155;--border-color:#e2e8f0;--bg-light:#f8fafc;--primary-font:var(--font-montserrat),'Montserrat',sans-serif;--secondary-font:var(--font-open-sans),'Open Sans',sans-serif;--font-sans:var(--font-open-sans),'Open Sans',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+:root{--primary-red:#b31b1b;--primary-red-dark:#8e1414;--secondary-dark:#1e293b;--secondary-slate:#334155;--border-color:#e2e8f0;--bg-light:#f8fafc;--primary-font:'Montserrat',sans-serif;--secondary-font:'Open Sans',sans-serif;--font-sans:'Open Sans',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{font-size:16px;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--font-sans);background:#f8fafc;color:#1f2937;line-height:1.6;overflow-x:clip}
@@ -138,24 +123,26 @@ export default async function SiteRootLayout({
   const asyncCssHrefs =
     normPath === "/"
       ? [
+          "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
           "/assets/hospil-v2/assets/css/fontawesome.min.css",
           "/assets/hospil-v2/assets/css/odometer.min.css",
           "/assets/hospil-v2/assets/css/swiper.min.css",
         ]
-      : ["/assets/hospil-v2/assets/css/fontawesome.min.css"];
+      : [
+          "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+          "/assets/hospil-v2/assets/css/fontawesome.min.css",
+        ];
 
   const asyncCssBootstrapScript = `(function(){var urls=${JSON.stringify(
     asyncCssHrefs
   )};for(var i=0;i<urls.length;i++){var l=document.createElement('link');l.rel='stylesheet';l.href=urls[i];l.media='print';l.onload=(function(el){return function(){el.media='all';};})(l);document.head.appendChild(l);setTimeout((function(el){return function(){if(el.media!=='all')el.media='all';};})(l),3000);}})();`;
 
   return (
-    <html
-      lang="en"
-      className={`${montserrat.variable} ${openSans.variable}`}
-      suppressHydrationWarning
-    >
+    <html lang="en" suppressHydrationWarning>
       <head>
         <meta name="referrer" content="strict-origin-when-cross-origin" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <script
           dangerouslySetInnerHTML={{
             __html:

@@ -1,8 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
+import { cache } from "react";
 import type { RowDataPacket } from "mysql2/promise";
 import { dbExecute, dbQuery, ensureSchemaUpgrades, isMysqlConfigured } from "@/lib/db";
 import { escapeHtml, stripHtmlToText } from "@/lib/blog-template";
+import { getCacheEpoch, invalidateLocalDataCache } from "@/lib/site-data";
 
 const FAQS_JSON_PATH = path.join(process.cwd(), "migration-data", "faqs.json");
 
@@ -70,7 +72,31 @@ async function ensureMysqlFaqsSeeded(): Promise<void> {
   }
 }
 
-export async function getActiveFaqs(target: "home" | "faqs_page"): Promise<FaqItem[]> {
+const FAQ_TTL_MS = 60_000;
+const faqMemCache = new Map<string, { epoch: number; expiresAt: number; items: FaqItem[] }>();
+
+function getCachedFaqQuery(key: string): FaqItem[] | null {
+  const hit = faqMemCache.get(key);
+  if (hit && hit.epoch === getCacheEpoch() && hit.expiresAt > Date.now()) {
+    return hit.items;
+  }
+  return null;
+}
+
+function setCachedFaqQuery(key: string, items: FaqItem[]): FaqItem[] {
+  faqMemCache.set(key, {
+    epoch: getCacheEpoch(),
+    expiresAt: Date.now() + FAQ_TTL_MS,
+    items,
+  });
+  return items;
+}
+
+async function loadActiveFaqsUncached(target: "home" | "faqs_page"): Promise<FaqItem[]> {
+  const cacheKey = `active:${target}`;
+  const hit = getCachedFaqQuery(cacheKey);
+  if (hit) return hit;
+
   const pageSlugAlias = target === "home" ? "home" : "faqs";
   if (isMysqlConfigured()) {
     try {
@@ -89,16 +115,19 @@ export async function getActiveFaqs(target: "home" | "faqs_page"): Promise<FaqIt
         "SELECT id, question, answer_html, category, placement, target_slug, sort_order, is_active FROM faqs WHERE is_active = 1 AND (placement = 'both' OR placement = 'all_pages' OR placement = ? OR (placement = 'page' AND target_slug = ?)) ORDER BY sort_order ASC, id ASC",
         [target, pageSlugAlias]
       );
-      return rows.map((r) => ({
-        id: r.id,
-        question: r.question,
-        answerHtml: r.answer_html,
-        category: r.category,
-        placement: r.placement,
-        targetSlug: r.target_slug || "",
-        sortOrder: r.sort_order,
-        isActive: Boolean(r.is_active),
-      }));
+      return setCachedFaqQuery(
+        cacheKey,
+        rows.map((r) => ({
+          id: r.id,
+          question: r.question,
+          answerHtml: r.answer_html,
+          category: r.category,
+          placement: r.placement,
+          targetSlug: r.target_slug || "",
+          sortOrder: r.sort_order,
+          isActive: Boolean(r.is_active),
+        }))
+      );
     } catch (err) {
       console.warn(
         "[faqs-store] MySQL getActiveFaqs failed, falling back to JSON:",
@@ -107,23 +136,31 @@ export async function getActiveFaqs(target: "home" | "faqs_page"): Promise<FaqIt
     }
   }
 
-  return readJsonFaqs()
-    .filter(
-      (f) =>
-        f.isActive &&
-        (f.placement === "both" ||
-          f.placement === "all_pages" ||
-          f.placement === target ||
-          (f.placement === "page" && normalizeFaqSlug(f.targetSlug) === pageSlugAlias))
-    )
-    .map((f) => ({ ...f, targetSlug: f.targetSlug || "" }))
-    .sort((a, b) => a.sortOrder - b.sortOrder || a.id - b.id);
+  return setCachedFaqQuery(
+    cacheKey,
+    readJsonFaqs()
+      .filter(
+        (f) =>
+          f.isActive &&
+          (f.placement === "both" ||
+            f.placement === "all_pages" ||
+            f.placement === target ||
+            (f.placement === "page" && normalizeFaqSlug(f.targetSlug) === pageSlugAlias))
+      )
+      .map((f) => ({ ...f, targetSlug: f.targetSlug || "" }))
+      .sort((a, b) => a.sortOrder - b.sortOrder || a.id - b.id)
+  );
 }
 
-export async function getActiveFaqsByPlacements(
+export const getActiveFaqs = cache(loadActiveFaqsUncached);
+
+async function loadActiveFaqsByPlacementsUncached(
   placements: FaqPlacement[]
 ): Promise<FaqItem[]> {
   if (!placements.length) return [];
+  const cacheKey = `placements:${placements.slice().sort().join(",")}`;
+  const hit = getCachedFaqQuery(cacheKey);
+  if (hit) return hit;
 
   if (isMysqlConfigured()) {
     try {
@@ -143,16 +180,19 @@ export async function getActiveFaqsByPlacements(
         `SELECT id, question, answer_html, category, placement, target_slug, sort_order, is_active FROM faqs WHERE is_active = 1 AND placement IN (${placeholders}) ORDER BY sort_order ASC, id ASC`,
         placements
       );
-      return rows.map((r) => ({
-        id: r.id,
-        question: r.question,
-        answerHtml: r.answer_html,
-        category: r.category,
-        placement: r.placement,
-        targetSlug: r.target_slug || "",
-        sortOrder: r.sort_order,
-        isActive: Boolean(r.is_active),
-      }));
+      return setCachedFaqQuery(
+        cacheKey,
+        rows.map((r) => ({
+          id: r.id,
+          question: r.question,
+          answerHtml: r.answer_html,
+          category: r.category,
+          placement: r.placement,
+          targetSlug: r.target_slug || "",
+          sortOrder: r.sort_order,
+          isActive: Boolean(r.is_active),
+        }))
+      );
     } catch (err) {
       console.warn(
         "[faqs-store] MySQL getActiveFaqsByPlacements failed, falling back to JSON:",
@@ -162,11 +202,16 @@ export async function getActiveFaqsByPlacements(
   }
 
   const allowed = new Set(placements);
-  return readJsonFaqs()
-    .filter((f) => f.isActive && allowed.has(f.placement))
-    .map((f) => ({ ...f, targetSlug: f.targetSlug || "" }))
-    .sort((a, b) => a.sortOrder - b.sortOrder || a.id - b.id);
+  return setCachedFaqQuery(
+    cacheKey,
+    readJsonFaqs()
+      .filter((f) => f.isActive && allowed.has(f.placement))
+      .map((f) => ({ ...f, targetSlug: f.targetSlug || "" }))
+      .sort((a, b) => a.sortOrder - b.sortOrder || a.id - b.id)
+  );
 }
+
+export const getActiveFaqsByPlacements = cache(loadActiveFaqsByPlacementsUncached);
 
 function dedupeFaqsByQuestion(items: FaqItem[]): FaqItem[] {
   const seen = new Set<string>();
@@ -471,6 +516,7 @@ export async function upsertFaq(input: {
           input.id,
         ]
       );
+      invalidateLocalDataCache();
       return (await getFaqById(input.id))!;
     }
 
@@ -478,6 +524,7 @@ export async function upsertFaq(input: {
       "INSERT INTO faqs (question, answer_html, category, placement, target_slug, sort_order, is_active) VALUES (?, ?, ?, ?, ?, ?, ?)",
       [question, answerHtml, category, placement, targetSlug, sortOrder, isActive ? 1 : 0]
     );
+    invalidateLocalDataCache();
     return (await getFaqById(res.insertId))!;
   }
 
@@ -498,6 +545,7 @@ export async function upsertFaq(input: {
       updatedAt: now,
     };
     writeJsonFaqs(list);
+    invalidateLocalDataCache();
     return list[idx];
   }
 
@@ -516,6 +564,7 @@ export async function upsertFaq(input: {
   };
   list.push(created);
   writeJsonFaqs(list);
+  invalidateLocalDataCache();
   return created;
 }
 
@@ -524,6 +573,7 @@ export async function deleteFaq(id: number): Promise<void> {
     await ensureMysqlFaqsSeeded();
     const res = await dbExecute("DELETE FROM faqs WHERE id = ?", [id]);
     if (res.affectedRows === 0) throw new Error("FAQ not found.");
+    invalidateLocalDataCache();
     return;
   }
 
@@ -531,6 +581,7 @@ export async function deleteFaq(id: number): Promise<void> {
   const next = list.filter((f) => f.id !== id);
   if (next.length === list.length) throw new Error("FAQ not found.");
   writeJsonFaqs(next);
+  invalidateLocalDataCache();
 }
 
 function renderHomeFaqCard(faq: FaqItem, index: number): string {

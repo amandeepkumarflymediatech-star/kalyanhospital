@@ -1,5 +1,5 @@
 import React from "react";
-import { getSiteGlobals, rewriteLocalUrls } from "@/lib/site-data";
+import { getSiteGlobals, optimizeHtmlImages, rewriteLocalUrls } from "@/lib/site-data";
 
 function stripOuterTag(html: string, tagName: string): string {
   const openRe = new RegExp(`^\\s*<${tagName}\\b[^>]*>`, "i");
@@ -46,14 +46,38 @@ function sanitizeFooterCopyright(html: string): string {
   );
 }
 
+function ensureFooterBlogLink(html: string): string {
+  if (/href=["']\/blog\/?["']/i.test(html)) {
+    return html;
+  }
+  if (/<li[^>]*>\s*<a\b[^>]*href=["']\/contact-us\/?["']/i.test(html)) {
+    return html.replace(
+      /(<li[^>]*>\s*<a\b[^>]*href=["']\/contact-us\/?["'])/i,
+      '<li><a href="/blog/">Latest Health Blogs</a></li>\n                        $1'
+    );
+  }
+  if (/<ul\b[^>]*class="[^"]*footer-links[^"]*"[^>]*>/i.test(html)) {
+    return html.replace(
+      /(<ul\b[^>]*class="[^"]*footer-links[^"]*"[^>]*>[\s\S]*?)(<\/ul>)/i,
+      `$1\n                        <li><a href="/blog/">Latest Health Blogs</a></li>\n                    $2`
+    );
+  }
+  return html;
+}
+
 export async function SiteFooter() {
   const globals = await getSiteGlobals();
-  const footerInner = cleanFooterBottomInlineStyles(
-    sanitizeFooterCopyright(
-      ensureFooterDeveloperCredit(
-        stripOuterTag(rewriteLocalUrls(globals.footerHtml), "footer")
+  const footerInner = optimizeHtmlImages(
+    cleanFooterBottomInlineStyles(
+      sanitizeFooterCopyright(
+        ensureFooterBlogLink(
+          ensureFooterDeveloperCredit(
+            stripOuterTag(rewriteLocalUrls(globals.footerHtml), "footer")
+          )
+        )
       )
-    )
+    ),
+    { lazyBelowFold: true }
   );
   const mobileStickyInner = stripOuterTag(
     rewriteLocalUrls(globals.mobileStickyFooterHtml),

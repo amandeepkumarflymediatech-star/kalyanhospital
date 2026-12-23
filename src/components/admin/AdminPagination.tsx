@@ -60,6 +60,7 @@ export function AdminPagination({
           className="adm-btn adm-btn-sm"
           disabled={page <= 1}
           onClick={() => onPageChange(1)}
+          aria-label="First page"
         >
           «
         </button>
@@ -68,6 +69,7 @@ export function AdminPagination({
           className="adm-btn adm-btn-sm"
           disabled={page <= 1}
           onClick={() => onPageChange(page - 1)}
+          aria-label="Previous page"
         >
           Prev
         </button>
@@ -79,17 +81,23 @@ export function AdminPagination({
               type="button"
               className={`adm-btn adm-btn-sm ${p === page ? "adm-btn-primary" : ""}`}
               onClick={() => onPageChange(p)}
+              aria-current={p === page ? "page" : undefined}
             >
               {p}
             </button>
           ))}
         </div>
 
+        <span className="adm-page-indicator" aria-live="polite">
+          Page <strong>{page}</strong> / {safeTotalPages}
+        </span>
+
         <button
           type="button"
           className="adm-btn adm-btn-sm"
           disabled={page >= safeTotalPages}
           onClick={() => onPageChange(page + 1)}
+          aria-label="Next page"
         >
           Next
         </button>
@@ -98,6 +106,7 @@ export function AdminPagination({
           className="adm-btn adm-btn-sm"
           disabled={page >= safeTotalPages}
           onClick={() => onPageChange(safeTotalPages)}
+          aria-label="Last page"
         >
           »
         </button>

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import React from "react";
+import { Montserrat, Open_Sans } from "next/font/google";
 import { headers } from "next/headers";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -11,6 +12,20 @@ import { getSiteGlobals } from "@/lib/site-data";
 import { getHeadJsonLdForRoute } from "@/lib/head-schema";
 import { getTurnstileConfig } from "@/lib/turnstile";
 import "./globals.css";
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-montserrat",
+});
+
+const openSans = Open_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-open-sans",
+});
 
 export const dynamic = "force-dynamic";
 
@@ -36,11 +51,12 @@ export const metadata: Metadata = {
 };
 
 const CRITICAL_ABOVE_FOLD_CSS = `
-:root{--primary-red:#b31b1b;--primary-red-dark:#8e1414;--secondary-dark:#1e293b;--secondary-slate:#334155;--border-color:#e2e8f0;--bg-light:#f8fafc;--font-sans:'Open Sans',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+:root{--primary-red:#b31b1b;--primary-red-dark:#8e1414;--secondary-dark:#1e293b;--secondary-slate:#334155;--border-color:#e2e8f0;--bg-light:#f8fafc;--primary-font:var(--font-montserrat),'Montserrat',sans-serif;--secondary-font:var(--font-open-sans),'Open Sans',sans-serif;--font-sans:var(--font-open-sans),'Open Sans',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{font-size:16px;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--font-sans);background:#f8fafc;color:#1f2937;line-height:1.6;overflow-x:clip}
 img{max-width:100%;height:auto}
+.fa-solid,.fa-regular,.fa-brands,.fas,.far,.fab{display:inline-block;width:1.25em;text-align:center}
 .container{width:100%;max-width:1240px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px}
 .site-header{width:100%;position:relative;z-index:1000;background:#fff}
 .site-header ul,.site-header ol{list-style:none;margin:0;padding:0}
@@ -119,9 +135,27 @@ export default async function SiteRootLayout({
   const search = reqHeaders.get("x-kalyan-search") || "";
   const headJsonLd = await getHeadJsonLdForRoute(pathname, search);
 
+  const asyncCssHrefs =
+    normPath === "/"
+      ? [
+          "/assets/hospil-v2/assets/css/fontawesome.min.css",
+          "/assets/hospil-v2/assets/css/odometer.min.css",
+          "/assets/hospil-v2/assets/css/swiper.min.css",
+        ]
+      : ["/assets/hospil-v2/assets/css/fontawesome.min.css"];
+
+  const asyncCssBootstrapScript = `(function(){var urls=${JSON.stringify(
+    asyncCssHrefs
+  )};for(var i=0;i<urls.length;i++){var l=document.createElement('link');l.rel='stylesheet';l.href=urls[i];l.media='print';l.onload=(function(el){return function(){el.media='all';};})(l);document.head.appendChild(l);setTimeout((function(el){return function(){if(el.media!=='all')el.media='all';};})(l),3000);}})();`;
+
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${montserrat.variable} ${openSans.variable}`}
+      suppressHydrationWarning
+    >
       <head>
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
         <script
           dangerouslySetInnerHTML={{
             __html:
@@ -132,18 +166,6 @@ export default async function SiteRootLayout({
           id="kalyan-critical-css"
           dangerouslySetInnerHTML={{ __html: CRITICAL_ABOVE_FOLD_CSS }}
         />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
-          precedence="vendor"
-        />
-        <link
-          rel="stylesheet"
-          href="/assets/hospil-v2/assets/css/fontawesome.min.css"
-          precedence="vendor"
-        />
         {normPath !== "/" && (
           <link
             rel="stylesheet"
@@ -153,7 +175,7 @@ export default async function SiteRootLayout({
         )}
         <link
           rel="stylesheet"
-          href="/assets/css/style.css?v=1795000810"
+          href="/assets/css/style.css?v=1795000811"
           precedence="main"
         />
         {normPath === "/" && (
@@ -162,6 +184,8 @@ export default async function SiteRootLayout({
               rel="preload"
               as="image"
               href="/assets/images/hero-award-proud-moment.webp"
+              type="image/webp"
+              fetchPriority="high"
             />
             <link
               rel="stylesheet"
@@ -170,33 +194,13 @@ export default async function SiteRootLayout({
             />
             <link
               rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/style.css?v=2.5"
+              href="/assets/hospil-v2/assets/css/style.css?v=2.6"
               precedence="main"
             />
             <link
               rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/kalyan-brand.css?v=2.6"
+              href="/assets/hospil-v2/assets/css/kalyan-brand.css?v=2.7"
               precedence="brand"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/choices.min.css"
-              precedence="vendor"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/flatpickr.min.css"
-              precedence="vendor"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/odometer.min.css"
-              precedence="vendor"
-            />
-            <link
-              rel="stylesheet"
-              href="/assets/hospil-v2/assets/css/swiper.min.css"
-              precedence="vendor"
             />
           </>
         )}
@@ -214,6 +218,7 @@ export default async function SiteRootLayout({
             precedence="brand"
           />
         )}
+        <script dangerouslySetInnerHTML={{ __html: asyncCssBootstrapScript }} />
         <CustomHeadScripts html={globals.customHeadScripts} />
         <JsonLdScripts items={headJsonLd} />
       </head>

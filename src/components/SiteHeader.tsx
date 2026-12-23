@@ -1,5 +1,5 @@
 import React from "react";
-import { getSiteGlobals, rewriteLocalUrls } from "@/lib/site-data";
+import { getSiteGlobals, optimizeHtmlImages, rewriteLocalUrls } from "@/lib/site-data";
 
 function stripOuterTag(html: string, tagName: string): string {
   const openRe = new RegExp(`^\\s*<${tagName}\\b[^>]*>`, "i");
@@ -9,7 +9,10 @@ function stripOuterTag(html: string, tagName: string): string {
 
 export async function SiteHeader() {
   const globals = await getSiteGlobals();
-  const innerHtml = stripOuterTag(rewriteLocalUrls(globals.headerHtml), "header");
+  const innerHtml = optimizeHtmlImages(
+    stripOuterTag(rewriteLocalUrls(globals.headerHtml), "header"),
+    { lazyBelowFold: false }
+  );
 
   return (
     <header

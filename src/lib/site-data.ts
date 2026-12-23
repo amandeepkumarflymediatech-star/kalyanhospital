@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { cache } from "react";
 import type { Metadata } from "next";
 import type { RowDataPacket } from "mysql2/promise";
 import { dbExecute, dbQuery, ensureSchemaUpgrades, isMysqlConfigured } from "@/lib/db";
@@ -174,12 +175,117 @@ let cachedFallbackSeo: SeoInventory | null = null;
 let cachedFallbackGlobals: SiteGlobals | null = null;
 const fallbackPageCache = new Map<string, PageRecord>();
 
+const TTL_MS = 60_000;
+interface TimedEntry<T> {
+  value: T;
+  expiresAt: number;
+}
+let cachedGlobalsLive: TimedEntry<SiteGlobals> | null = null;
+const cachedPagesLive = new Map<string, TimedEntry<PageRecord | null>>();
+let cachedCustomBlogsLive: TimedEntry<CustomBlogSummary[]> | null = null;
+const webpExistsCache = new Map<string, boolean>();
+const imageDimsCache = new Map<string, { width: number; height: number } | null>();
+
+function readLocalImageDimensions(src: string): { width: number; height: number } | null {
+  if (!src.startsWith("/")) return null;
+  const cleanSrc = src.split("?")[0];
+  if (imageDimsCache.has(cleanSrc)) {
+    return imageDimsCache.get(cleanSrc)!;
+  }
+
+  const filePath = path.join(process.cwd(), "public", cleanSrc.replace(/^\/+/, ""));
+  let dims: { width: number; height: number } | null = null;
+  try {
+    if (fs.existsSync(filePath)) {
+      const ext = path.extname(filePath).toLowerCase();
+      if (ext === ".svg") {
+        const txt = fs.readFileSync(filePath, "utf8").slice(0, 600);
+        const w = txt.match(/\bwidth=["']([\d.]+)/i);
+        const h = txt.match(/\bheight=["']([\d.]+)/i);
+        if (w && h) {
+          dims = { width: Math.round(Number(w[1])), height: Math.round(Number(h[1])) };
+        } else {
+          const vb = txt.match(
+            /viewBox=["']\s*[\d.-]+\s+[\d.-]+\s+([\d.]+)\s+([\d.]+)/i
+          );
+          if (vb) {
+            dims = { width: Math.round(Number(vb[1])), height: Math.round(Number(vb[2])) };
+          }
+        }
+      } else {
+        const buf = fs.readFileSync(filePath);
+        if (ext === ".webp" && buf.length >= 30) {
+          const chunk = buf.toString("ascii", 12, 16);
+          if (chunk === "VP8X") {
+            dims = {
+              width: 1 + (buf[24] | (buf[25] << 8) | (buf[26] << 16)),
+              height: 1 + (buf[27] | (buf[28] << 8) | (buf[29] << 16)),
+            };
+          } else if (chunk === "VP8 ") {
+            dims = {
+              width: buf.readUInt16LE(26) & 0x3fff,
+              height: buf.readUInt16LE(28) & 0x3fff,
+            };
+          } else if (chunk === "VP8L") {
+            const b = buf.readUInt32LE(21);
+            dims = {
+              width: (b & 0x3fff) + 1,
+              height: ((b >> 14) & 0x3fff) + 1,
+            };
+          }
+        } else if (ext === ".png" && buf.length >= 24) {
+          dims = { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+        } else if ((ext === ".jpg" || ext === ".jpeg") && buf.length >= 4) {
+          let i = 2;
+          while (i + 9 < buf.length) {
+            if (buf[i] !== 0xff) {
+              i++;
+              continue;
+            }
+            const marker = buf[i + 1];
+            const segLen = buf.readUInt16BE(i + 2);
+            if (
+              marker === 0xc0 ||
+              marker === 0xc1 ||
+              marker === 0xc2
+            ) {
+              dims = {
+                height: buf.readUInt16BE(i + 5),
+                width: buf.readUInt16BE(i + 7),
+              };
+              break;
+            }
+            i += 2 + segLen;
+          }
+        }
+      }
+    }
+  } catch {
+    dims = null;
+  }
+
+  imageDimsCache.set(cleanSrc, dims);
+  return dims;
+}
+
+declare global {
+  var __kalyanCacheEpoch: number | undefined;
+}
+
+export function getCacheEpoch(): number {
+  return globalThis.__kalyanCacheEpoch || 0;
+}
+
 export function invalidateLocalDataCache(): void {
   cachedFallbackIndex = null;
   cachedFallbackRouteMap = null;
   cachedFallbackSeo = null;
   cachedFallbackGlobals = null;
   fallbackPageCache.clear();
+  cachedGlobalsLive = null;
+  cachedPagesLive.clear();
+  cachedCustomBlogsLive = null;
+  globalThis.__kalyanCacheEpoch = (globalThis.__kalyanCacheEpoch || 0) + 1;
 }
 
 export function getFallbackIndex(): PageIndexEntry[] {
@@ -243,7 +349,11 @@ export function normalizeRoute(
   return cleanPath;
 }
 
-export async function getSiteGlobals(): Promise<SiteGlobals> {
+async function loadSiteGlobalsUncached(): Promise<SiteGlobals> {
+  if (cachedGlobalsLive && cachedGlobalsLive.expiresAt > Date.now()) {
+    return cachedGlobalsLive.value;
+  }
+
   if (isMysqlConfigured()) {
     try {
       await ensureSchemaUpgrades();
@@ -266,7 +376,7 @@ export async function getSiteGlobals(): Promise<SiteGlobals> {
       );
       if (rows.length > 0) {
         const r = rows[0];
-        return {
+        const value: SiteGlobals = {
           headerHtml: r.header_html,
           footerHtml: r.footer_html,
           mobileStickyFooterHtml: r.mobile_sticky_footer_html,
@@ -280,6 +390,8 @@ export async function getSiteGlobals(): Promise<SiteGlobals> {
           navLinks: parseJsonCol(r.nav_links_json, []),
           footerLinks: parseJsonCol(r.footer_links_json, []),
         };
+        cachedGlobalsLive = { value, expiresAt: Date.now() + TTL_MS };
+        return value;
       }
     } catch (err) {
       console.warn(
@@ -309,10 +421,18 @@ export async function getSiteGlobals(): Promise<SiteGlobals> {
       hospitalJsonLd: raw.hospitalJsonLd || [],
     };
   }
+  cachedGlobalsLive = { value: cachedFallbackGlobals, expiresAt: Date.now() + TTL_MS };
   return cachedFallbackGlobals;
 }
 
-export async function getPageByRoute(route: string): Promise<PageRecord | null> {
+export const getSiteGlobals = cache(loadSiteGlobalsUncached);
+
+async function loadPageByRouteUncached(route: string): Promise<PageRecord | null> {
+  const cached = cachedPagesLive.get(route);
+  if (cached && cached.expiresAt > Date.now()) {
+    return cached.value;
+  }
+
   if (isMysqlConfigured()) {
     try {
       await ensureSchemaUpgrades();
@@ -366,7 +486,7 @@ export async function getPageByRoute(route: string): Promise<PageRecord | null> 
       if (rows.length > 0) {
         const r = rows[0];
         const isBlogIndex = r.slug === "blog" || r.slug.startsWith("blog__");
-        return {
+        const rec: PageRecord = {
           url: r.url,
           finalUrl: r.url,
           slug: r.slug,
@@ -414,7 +534,11 @@ export async function getPageByRoute(route: string): Promise<PageRecord | null> 
             scripts: parseJsonCol(r.scripts_json, []),
           },
         };
+        cachedPagesLive.set(route, { value: rec, expiresAt: Date.now() + TTL_MS });
+        return rec;
       }
+      cachedPagesLive.set(route, { value: null, expiresAt: Date.now() + TTL_MS });
+      return null;
     } catch (err) {
       console.warn(
         "[site-data] MySQL getPageByRoute failed, falling back to JSON:",
@@ -429,11 +553,14 @@ export async function getPageByRoute(route: string): Promise<PageRecord | null> 
     entry = map.get(route.split("?")[0]);
   }
   if (!entry || entry.status >= 400) {
+    cachedPagesLive.set(route, { value: null, expiresAt: Date.now() + TTL_MS });
     return null;
   }
 
   if (fallbackPageCache.has(entry.slug)) {
-    return fallbackPageCache.get(entry.slug)!;
+    const cachedPage = fallbackPageCache.get(entry.slug)!;
+    cachedPagesLive.set(route, { value: cachedPage, expiresAt: Date.now() + TTL_MS });
+    return cachedPage;
   }
 
   const filePath = path.join(DATA_DIR, entry.dataFile);
@@ -454,8 +581,11 @@ export async function getPageByRoute(route: string): Promise<PageRecord | null> 
     viewCount,
   };
   fallbackPageCache.set(entry.slug, enriched);
+  cachedPagesLive.set(route, { value: enriched, expiresAt: Date.now() + TTL_MS });
   return enriched;
 }
+
+export const getPageByRoute = cache(loadPageByRouteUncached);
 
 export async function getCustomBlogs(): Promise<CustomBlogSummary[]> {
   if (isMysqlConfigured()) {
@@ -669,6 +799,69 @@ export function rewriteLocalUrls(html: string): string {
     );
 }
 
+function resolveWebpAssetPath(src: string): string {
+  if (!src.startsWith("/assets/images/")) return src;
+  const cleanSrc = src.split("?")[0];
+  const webpRel = cleanSrc.replace(/\.(png|jpe?g)$/i, ".webp");
+  if (webpRel === cleanSrc) return src;
+
+  let exists = webpExistsCache.get(webpRel);
+  if (exists === undefined) {
+    exists = fs.existsSync(path.join(process.cwd(), "public", webpRel.replace(/^\/+/, "")));
+    webpExistsCache.set(webpRel, exists);
+  }
+  return exists ? webpRel : src;
+}
+
+export function optimizeHtmlImages(
+  html: string,
+  options?: { lazyBelowFold?: boolean }
+): string {
+  if (!html) return "";
+  const lazyBelowFold = Boolean(options?.lazyBelowFold);
+
+  return html.replace(/<img\b([^>]*)>/gi, (_full, attrs: string) => {
+    let resolvedSrc = "";
+    let nextAttrs = attrs.replace(
+      /\bsrc=(["'])(\/[^"']+)\1/i,
+      (_m, quote: string, srcVal: string) => {
+        resolvedSrc = srcVal.startsWith("/assets/images/")
+          ? resolveWebpAssetPath(srcVal)
+          : srcVal;
+        return `src=${quote}${resolvedSrc}${quote}`;
+      }
+    );
+
+    if (
+      resolvedSrc &&
+      (!/\bwidth=/i.test(nextAttrs) || !/\bheight=/i.test(nextAttrs))
+    ) {
+      const dims = readLocalImageDimensions(resolvedSrc);
+      if (dims && dims.width > 0 && dims.height > 0) {
+        if (!/\bwidth=/i.test(nextAttrs)) nextAttrs += ` width="${dims.width}"`;
+        if (!/\bheight=/i.test(nextAttrs)) nextAttrs += ` height="${dims.height}"`;
+      }
+    }
+
+    if (!/\bdecoding=/i.test(nextAttrs)) {
+      nextAttrs += /\bfetchpriority=["']high["']/i.test(nextAttrs)
+        ? ' decoding="sync"'
+        : ' decoding="async"';
+    }
+
+    if (
+      lazyBelowFold &&
+      !/\bloading=/i.test(nextAttrs) &&
+      !/\bfetchpriority=["']high["']/i.test(nextAttrs) &&
+      !/id=["']homeModalImg["']/i.test(nextAttrs)
+    ) {
+      nextAttrs += ' loading="lazy"';
+    }
+
+    return `<img${nextAttrs}>`;
+  });
+}
+
 /**
  * Normalizes known structural glitches in migrated/DB page HTML:
  * 1. Strips accidental embedded footer / sticky-action blocks (prevents double footer).
@@ -726,7 +919,38 @@ export function sanitizeMigratedMainHtml(html: string): string {
     out += "</div>".repeat(mainOpens - mainCloses);
   }
 
-  return out;
+  // 6. Fix YouTube Error 153 ("Video player configuration error"):
+  // Ensure YouTube embed iframes and #publicVideoIframe send a valid Referer header
+  // via referrerpolicy="strict-origin-when-cross-origin" and avoid empty src="" reloads.
+  out = out.replace(/<iframe\b([^>]*)>/gi, (full, attrs: string) => {
+    const isYtOrModal =
+      /youtube(?:-nocookie)?\.com\/embed/i.test(attrs) ||
+      /id=["']publicVideoIframe["']/i.test(attrs);
+    if (!isYtOrModal) return full;
+
+    let nextAttrs = attrs.replace(/\sreferrerpolicy=["'][^"']*["']/gi, "");
+    if (/id=["']publicVideoIframe["']/i.test(nextAttrs)) {
+      nextAttrs = nextAttrs.replace(/\ssrc=["']\s*["']/gi, ' src="about:blank"');
+    }
+    if (!/\sallow=/i.test(nextAttrs)) {
+      nextAttrs +=
+        ' allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"';
+    }
+    return `<iframe${nextAttrs} referrerpolicy="strict-origin-when-cross-origin">`;
+  });
+
+  if (out.includes("publicVideoIframe")) {
+    out = out.replace(
+      /document\.getElementById\('publicVideoIframe'\)\.src\s*=\s*'';/g,
+      "document.getElementById('publicVideoIframe').src = 'about:blank';"
+    );
+    out = out.replace(
+      /document\.getElementById\('publicVideoIframe'\)\.src\s*=\s*'https:\/\/www\.youtube\.com\/embed\/'\s*\+\s*ytId\s*\+\s*'\?autoplay=1&rel=0';/g,
+      "var f=document.getElementById('publicVideoIframe');f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube.com/embed/'+ytId+'?autoplay=1&rel=0';"
+    );
+  }
+
+  return optimizeHtmlImages(out, { lazyBelowFold: true });
 }
 
 function firstString(val: string | string[] | undefined): string | undefined {

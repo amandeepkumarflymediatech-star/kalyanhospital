@@ -17,6 +17,18 @@ export function PageHtmlContent({ html }: PageHtmlContentProps) {
     const container = mainRef.current;
     if (!container) return;
 
+    const iframes = Array.from(container.querySelectorAll("iframe"));
+    for (const iframe of iframes) {
+      const src = iframe.getAttribute("src") || "";
+      if (
+        iframe.id === "publicVideoIframe" ||
+        /youtube(?:-nocookie)?\.com\/embed/i.test(src)
+      ) {
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+      }
+    }
+
     const scripts = Array.from(container.querySelectorAll("script"));
     for (const oldScript of scripts) {
       if (oldScript.dataset.executed === "1") continue;

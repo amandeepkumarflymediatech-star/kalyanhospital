@@ -100,6 +100,9 @@ export function AdminOverviewClient({ initialStats }: { initialStats: StatsData 
             <Link href="/admin/pages/" className="adm-btn adm-btn-dark adm-btn-sm">
               + Dynamic Page
             </Link>
+            <Link href="/admin/videos/" className="adm-btn adm-btn-sm">
+              Video Gallery Sync
+            </Link>
             <Link href="/admin/seo/" className="adm-btn adm-btn-sm">
               SEO Center
             </Link>

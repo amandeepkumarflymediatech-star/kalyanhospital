@@ -126,3 +126,22 @@ CREATE TABLE IF NOT EXISTS faqs (
   KEY idx_faqs_active_order (is_active, placement, sort_order),
   KEY idx_faqs_target_slug (target_slug, is_active, sort_order)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS videos (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  youtube_id VARCHAR(32) NOT NULL,
+  title VARCHAR(500) NOT NULL,
+  description TEXT NULL,
+  category VARCHAR(120) NOT NULL DEFAULT 'Orthopedics',
+  thumbnail_url VARCHAR(600) NOT NULL,
+  published_at VARCHAR(40) NOT NULL,
+  is_featured TINYINT(1) NOT NULL DEFAULT 0,
+  is_active TINYINT(1) NOT NULL DEFAULT 1,
+  sort_order INT NOT NULL DEFAULT 0,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_videos_youtube_id (youtube_id),
+  KEY idx_videos_active_published (is_active, published_at),
+  KEY idx_videos_category (category, is_active)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

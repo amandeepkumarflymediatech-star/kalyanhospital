@@ -1,6 +1,62 @@
+const fs = require("node:fs");
 const http = require("node:http");
+const path = require("node:path");
 const { parse } = require("node:url");
 const next = require("next");
+
+const UPLOADS_ROOT = path.resolve(process.cwd(), "public", "uploads");
+const UPLOAD_MIME_TYPES = {
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".png": "image/png",
+  ".webp": "image/webp",
+  ".gif": "image/gif",
+  ".svg": "image/svg+xml",
+  ".avif": "image/avif",
+};
+
+function tryServeUpload(req, res, rawPath) {
+  if ((req.method !== "GET" && req.method !== "HEAD") || !rawPath.startsWith("/uploads/")) {
+    return false;
+  }
+
+  let relPath = rawPath.slice("/uploads/".length).replace(/\/+$/, "");
+  try {
+    relPath = decodeURIComponent(relPath);
+  } catch {
+    res.writeHead(400);
+    res.end("Bad Request");
+    return true;
+  }
+
+  const target = path.resolve(UPLOADS_ROOT, relPath);
+  if (target !== UPLOADS_ROOT && !target.startsWith(`${UPLOADS_ROOT}${path.sep}`)) {
+    res.writeHead(403);
+    res.end("Forbidden");
+    return true;
+  }
+
+  try {
+    const stat = fs.statSync(target);
+    if (!stat.isFile()) return false;
+
+    const ext = path.extname(target).toLowerCase();
+    const contentType = UPLOAD_MIME_TYPES[ext] || "application/octet-stream";
+    res.writeHead(200, {
+      "Content-Type": contentType,
+      "Content-Length": stat.size,
+      "Cache-Control": "public, max-age=31536000, immutable",
+    });
+    if (req.method === "HEAD") {
+      res.end();
+      return true;
+    }
+    fs.createReadStream(target).pipe(res);
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 function getArg(flags, fallback) {
   const args = process.argv.slice(2);
@@ -61,6 +117,12 @@ app.prepare().then(() => {
     if (isInvalidSpecialPath(rawPath) || isInvalidSpecialPath(origPath)) {
       res.writeHead(302, { Location: "/404/" });
       res.end();
+      return;
+    }
+
+    // Serve runtime-uploaded files in public/uploads/ directly so Next.js
+    // production mode does not 404 on files created after server startup.
+    if (tryServeUpload(req, res, rawPath)) {
       return;
     }
 
